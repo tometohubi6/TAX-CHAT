@@ -25,7 +25,6 @@ local TOGGLE_SOUND_ID = "rbxassetid://12221967195"
 -- STATE MANAGEMENT
 local IsFullyLoaded = false
 local uiToggled = true
-local WasChatFrozen = false
 local IsChatKicked = false
 local unreadMessageCount = 0
 local renderedMessageIds = {}
@@ -2011,7 +2010,6 @@ end
 local FirebaseTypingURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretTyping.json"
 local FirebaseModerationURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretChatModeration.json"
 local FirebasePresenceURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretChatPresence.json"
-local FirebaseGameCommandsURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/Commands.json"
 local LocalChatSessionToken = HttpService:GenerateGUID(false)
 local ModerationCache = {}
 local PresenceCache = {}
@@ -2041,13 +2039,6 @@ end
 local function isCurrentUserBlocked()
     local record = ModerationCache[tostring(LocalPlayer.UserId)]
     return moderationApplies(record, LocalChatSessionToken), record and record.Action
-end
-
-local function isCurrentUserFrozen()
-    local record = ModerationCache[tostring(LocalPlayer.UserId)]
-    return type(record) == "table"
-        and tostring(record.SessionToken or "") == tostring(LocalChatSessionToken or "")
-        and record.Action == "FREEZE"
 end
 
 function addMessageToUI(sender, text, userId, isSystem, username, messageId)
@@ -2320,11 +2311,6 @@ sendSecretMessage = function(message)
         addMessageToUI(nil, blockAction == "KICK" and "تم منعك من استخدام TAX CHAT في هذه الجلسة." or "أنت مكتوم في TAX CHAT حتى تخرج وتعود إلى السيرفر.", nil, true)
         return
     end
-    if isCurrentUserFrozen() then
-        addMessageToUI(nil, "تم تجميدك في TAX CHAT؛ لا يمكنك إرسال الرسائل حالياً.", nil, true)
-        return
-    end
-
     -- Validate before checking the send lock so an over-limit message always shows its warning.
     -- Sticker asset identifiers are media, not ordinary text messages.
     local isStickerMessage = message:match("^rbxthumb://") or message:match("^rbxassetid://")
@@ -2557,8 +2543,8 @@ function buildAdminPanel()
         local modal = Instance.new("Frame")
         modal.Name = "ModerationChoice"
         modal:SetAttribute("TargetUserId", tostring(target.UserId))
-        modal.Size = UDim2.new(0, 270, 0, 330)
-        modal.Position = UDim2.new(0.5, -135, 0.5, -115)
+        modal.Size = UDim2.new(0, 270, 0, 175)
+        modal.Position = UDim2.new(0.5, -135, 0.5, -87)
         modal.BackgroundColor3 = SecondaryBG
         modal.BorderSizePixel = 0
         modal.ZIndex = 100
@@ -2591,58 +2577,58 @@ function buildAdminPanel()
             button.Activated:Connect(function() modal:Destroy(); action() end)
         end
 
-        -- الأوامر الجديدة فقط: أوامر داخل اللعبة، وليست أوامر كتم/حظر TAX CHAT القديمة.
-        local function sendGameCommand(action, extra)
+        local function applyModeration(action)
             if not canModerate(target.Name) then return end
             task.spawn(function()
                 local ok, err = pcall(function()
                     local presenceUrl = string.gsub(FirebasePresenceURL, "%.json$", "/" .. tostring(target.UserId) .. ".json")
-                    local pr = request_func({Url = presenceUrl, Method = "GET"})
-                    if not pr or pr.StatusCode ~= 200 or not pr.Body or pr.Body == "null" then
-                        error("اللاعب غير متصل بـ TAX CHAT.")
+                    local presenceResponse = request_func({Url = presenceUrl, Method = "GET"})
+                    if not presenceResponse or presenceResponse.StatusCode ~= 200 or not presenceResponse.Body or presenceResponse.Body == "null" then
+                        error("المستخدم غير متصل بـ TAX CHAT حالياً.")
                     end
-                    local presence = HttpService:JSONDecode(pr.Body)
-                    if type(presence) ~= "table" or not presence.SessionToken then error("جلسة اللاعب غير متاحة.") end
+                    local presence = HttpService:JSONDecode(presenceResponse.Body)
+                    if type(presence) ~= "table" or not presence.SessionToken then
+                        error("جلسة المستخدم غير متاحة.")
+                    end
                     local record = {
-                        Action = action, Time = os.time(), By = LocalPlayer.UserId,
-                        ByName = LocalPlayer.Name, JobId = game.JobId,
-                        Id = HttpService:GenerateGUID(false), SessionToken = tostring(presence.SessionToken)
+                        Action = action,
+                        SessionToken = tostring(presence.SessionToken),
+                        TargetUserId = target.UserId,
+                        TargetUsername = target.Name,
+                        Moderator = LocalPlayer.Name,
+                        Timestamp = os.time()
                     }
-                    if extra then for k,v in pairs(extra) do record[k] = v end end
-                    local commandUrl = string.gsub(FirebaseGameCommandsURL, "%.json$", "/" .. tostring(target.UserId) .. ".json")
-                    local response = request_func({Url = commandUrl, Method = "PUT",
-                        Headers = {["Content-Type"] = "application/json"},
-                        Body = HttpService:JSONEncode(record)})
-                    if not response or (response.StatusCode and response.StatusCode >= 400) then error("تعذر إرسال أمر اللعبة.") end
-                    addMessageToUI(nil, "تم إرسال أمر " .. action .. " إلى @" .. target.Name .. ".", nil, true)
+                    local modUrl = string.gsub(FirebaseModerationURL, "%.json$", "/" .. tostring(target.UserId) .. ".json")
+                    local response = request_func({Url = modUrl, Method = "PUT", Headers = {["Content-Type"] = "application/json"}, Body = HttpService:JSONEncode(record)})
+                    if not response or (response.StatusCode and response.StatusCode >= 400) then
+                        error("تعذر إرسال إجراء الإدارة.")
+                    end
+                    local actionText = ({
+                        MUTE = "تم كتم @",
+                        UNMUTE = "تم فك الكتم عن @",
+                        KICK = "تم طرد @",
+                        UNKICK = "تم إلغاء الطرد عن @"
+                    })[action] or "تم تنفيذ أمر على @"
+                    addMessageToUI(nil, actionText .. target.Name .. " في TAX CHAT.", nil, true)
                 end)
                 if not ok then addMessageToUI(nil, tostring(err), nil, true) end
             end)
         end
-        choiceButton("☠️ قتل اللاعب", 48, Color3.fromRGB(145, 55, 55), function()
-            sendGameCommand("kill")
-        end)
-        choiceButton("🔒 حبس اللاعب", 89, Color3.fromRGB(155, 95, 35), function()
-            sendGameCommand("jail")
-        end)
-        choiceButton("🔓 فك الحبس", 130, Color3.fromRGB(55, 135, 100), function()
-            sendGameCommand("unjail")
-        end)
-        choiceButton("⬇️ سحب اللاعب لمكانك", 171, Color3.fromRGB(45, 115, 145), function()
-            local root = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
-            if not root then addMessageToUI(nil, "شخصيتك غير جاهزة للسحب.", nil, true); return end
-            local pos = (root.CFrame * CFrame.new(0, 0, -4)).Position
-            sendGameCommand("bring", {X = pos.X, Y = pos.Y + 1, Z = pos.Z, JobId = game.JobId})
-        end)
-        choiceButton("👢 طرد من اللعبة", 212, Color3.fromRGB(155, 55, 65), function()
-            sendGameCommand("kick", {Reason = "تم إخراجك بواسطة إدارة TAX CHAT"})
-        end)
-        choiceButton("💃 تشغيل الرقص", 253, Color3.fromRGB(115, 75, 165), function()
-            sendGameCommand("dance", {Off = false})
-        end)
-        choiceButton("⏹ إيقاف الرقص", 294, Color3.fromRGB(75, 75, 90), function()
-            sendGameCommand("dance", {Off = true})
-        end)
+
+        local currentRecord = ModerationCache[tostring(target.UserId)]
+        local targetPresence = PresenceCache[tostring(target.UserId)]
+        local sameSession = type(currentRecord) == "table"
+            and type(targetPresence) == "table"
+            and tostring(currentRecord.SessionToken or "") == tostring(targetPresence.SessionToken or "")
+        local isMuted = sameSession and currentRecord.Action == "MUTE"
+        local isKicked = sameSession and currentRecord.Action == "KICK"
+
+        choiceButton(isMuted and "🔊 فك الكتم" or "🔇 كتم المستخدم", 52,
+            isMuted and Color3.fromRGB(55, 135, 100) or Color3.fromRGB(160, 105, 35),
+            function() applyModeration(isMuted and "UNMUTE" or "MUTE") end)
+        choiceButton(isKicked and "↩️ إلغاء الطرد" or "⛔ طرد من TAX CHAT", 96,
+            isKicked and Color3.fromRGB(55, 135, 100) or Color3.fromRGB(155, 55, 65),
+            function() applyModeration(isKicked and "UNKICK" or "KICK") end)
     end
 
     local activeUsers = {}
@@ -3240,91 +3226,7 @@ task.spawn(function()
     local messageFetchRunning = false
     local lastPresencePublish = 0
     local lastModerationRefresh = 0
-    local lastGameCommandCheck = 0
-    local lastGameCommandId = nil
-    local activeAdminDanceTrack = nil
-    local adminJailSavedState = nil
-    local TAX_DANCE_ANIMATION = "128156281604243"
     while task.wait(0.8) do
-        -- تنفيذ أوامر اللعبة الواردة لهذا المستخدم من المطورين المعتمدين فقط.
-        if os.clock() - lastGameCommandCheck >= 1.8 then
-            lastGameCommandCheck = os.clock()
-            pcall(function()
-                local commandUrl = string.gsub(FirebaseGameCommandsURL, "%.json$", "/" .. tostring(LocalPlayer.UserId) .. ".json")
-                local cr = request_func({Url = commandUrl, Method = "GET"})
-                if cr and cr.StatusCode == 200 and cr.Body and cr.Body ~= "null" then
-                    local cmd = HttpService:JSONDecode(cr.Body)
-                    if type(cmd) == "table" then
-                        local sender = tostring(cmd.ByName or "")
-                        -- استخدم أسماء Roblox الفعلية لحسابات المطورين، مع قبول الأسماء المختصرة القديمة.
-                        local allowedSenders = {
-                            TOMETO_OFICIAL = true,
-                            N_apoleon2 = true,
-                            AHDBCBMF = true,
-                            GERO = true,
-                            ESKANOR = true
-                        }
-                        local allowed = allowedSenders[sender] == true
-                        local fresh = tonumber(cmd.Time or 0) >= (os.time() - 20)
-                        if allowed and fresh and cmd.Id and cmd.Id ~= lastGameCommandId
-                            and tostring(cmd.SessionToken or "") == tostring(LocalChatSessionToken) then
-                        lastGameCommandId = cmd.Id
-                        local character = LocalPlayer.Character
-                        local humanoid = character and character:FindFirstChildOfClass("Humanoid")
-                        local root = character and character:FindFirstChild("HumanoidRootPart")
-                        if cmd.Action == "kill" then
-                            if humanoid then humanoid.Health = 0 end
-                            if character then character:BreakJoints() end
-                        elseif cmd.Action == "kick" then
-                            LocalPlayer:Kick(tostring(cmd.Reason or "تم إخراجك بواسطة إدارة TAX CHAT"))
-                        elseif cmd.Action == "jail" then
-                            if humanoid and root and not adminJailSavedState then
-                                adminJailSavedState = {
-                                    WalkSpeed = humanoid.WalkSpeed,
-                                    JumpPower = humanoid.JumpPower,
-                                    JumpHeight = humanoid.JumpHeight,
-                                    AutoRotate = humanoid.AutoRotate,
-                                    Anchored = root.Anchored
-                                }
-                                humanoid.WalkSpeed = 0
-                                humanoid.JumpPower = 0
-                                humanoid.JumpHeight = 0
-                                humanoid.AutoRotate = false
-                                root.Anchored = true
-                            end
-                        elseif cmd.Action == "unjail" then
-                            if humanoid and root and adminJailSavedState then
-                                humanoid.WalkSpeed = adminJailSavedState.WalkSpeed or 16
-                                humanoid.JumpPower = adminJailSavedState.JumpPower or 50
-                                humanoid.JumpHeight = adminJailSavedState.JumpHeight or 7.2
-                                humanoid.AutoRotate = adminJailSavedState.AutoRotate ~= false
-                                root.Anchored = adminJailSavedState.Anchored == true
-                                adminJailSavedState = nil
-                            end
-                        elseif cmd.Action == "bring" then
-                            if cmd.JobId == game.JobId and root and tonumber(cmd.X) and tonumber(cmd.Y) and tonumber(cmd.Z) then
-                                root.CFrame = CFrame.new(tonumber(cmd.X), tonumber(cmd.Y), tonumber(cmd.Z))
-                            end
-                        elseif cmd.Action == "dance" then
-                            if activeAdminDanceTrack then pcall(function() activeAdminDanceTrack:Stop() end); activeAdminDanceTrack = nil end
-                            if cmd.Off ~= true and humanoid then
-                                local animator = humanoid:FindFirstChildOfClass("Animator") or Instance.new("Animator", humanoid)
-                                local animation = Instance.new("Animation")
-                                animation.AnimationId = "rbxassetid://" .. TAX_DANCE_ANIMATION
-                                local ok, track = pcall(function() return animator:LoadAnimation(animation) end)
-                                if ok and track then
-                                    track.Looped = true
-                                    track.Priority = Enum.AnimationPriority.Action
-                                    track:Play()
-                                    activeAdminDanceTrack = track
-                                end
-                            end
-                        end
-                        end -- type(cmd) == "table"
-                    end
-                end
-            end)
-        end
         if os.clock() - lastPresencePublish >= 4 then
             lastPresencePublish = os.clock()
             publishPresence()
@@ -3349,19 +3251,16 @@ task.spawn(function()
             end)
         end
         local localBlocked, localAction = isCurrentUserBlocked()
-        local currentlyFrozen = isCurrentUserFrozen()
-        if currentlyFrozen and not WasChatFrozen then
-            WasChatFrozen = true
-            addMessageToUI(nil, "تم تجميدك في TAX CHAT؛ يمكنك قراءة الرسائل لكن لا يمكنك إرسالها.", nil, true)
-        elseif not currentlyFrozen and WasChatFrozen then
-            WasChatFrozen = false
-            addMessageToUI(nil, "تم فك تجميدك ويمكنك إرسال الرسائل مجدداً.", nil, true)
-        end
         if localBlocked and localAction == "KICK" and not IsChatKicked then
             IsChatKicked = true
-            addMessageToUI(nil, "تم منعك من استخدام TAX CHAT في هذه الجلسة.", nil, true)
+            addMessageToUI(nil, "تم طردك من TAX CHAT في هذه الجلسة.", nil, true)
             MainFrame.Visible = false
             VerticalToggle.Visible = false
+        elseif (not localBlocked or localAction ~= "KICK") and IsChatKicked then
+            IsChatKicked = false
+            MainFrame.Visible = true
+            VerticalToggle.Visible = true
+            addMessageToUI(nil, "تم إلغاء الطرد؛ يمكنك استخدام TAX CHAT مجدداً.", nil, true)
         end
         if not messageFetchRunning then
             messageFetchRunning = true
