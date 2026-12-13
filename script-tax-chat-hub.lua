@@ -1,1 +1,3393 @@
-return(function(...)local li={"IUF8;";"I+*#YN:\'L";"I9$:=\'.70NRUT";"I`gk/pc2A@5U>p0k";"IoM$n]f-NR[M:6=Q8l4";"IHQg\"","Ici18,";"IQNkQVQqm?AXiT";"IG9mE7JO7i0";"I96]V:oqQ","IZ8Q.r>CpFYfeq\"r#0.*.2uZYYKTl0*HT","Ifjr2<.f8";"Im_Nj]t]u6i;h)V`UD9+","IP8=jhbO","IS,M\'/";"IqI1E<CT/<L=G&2\'","I(Ec*";"IQ)=l","I\\JGpt","IMN#h";"IUkkNn";"I>.@./1\\";"I#elrWqVV$\"";"Im-tO0C+CukE),,q\'?^+hF]PW%#1c?o]dX","IZF9-";"IoUA","IdQg2a*dd";"Ifi\'C!E`b\'","I&/=TQ";"IR-iUsDNI<\"O4>`SL>mt1";"I5mVq<U8+`0j&<\"JMR`","I=,tdSM7L.]8.dcZtYbj","IT\"<","I.E%Mp-?.";"IiUL&\\Vh2$\'X)J\'=2bQ6","I&MN8E","I7J\'";"I&Lq!";"I#OVn,$.\"Zb";"ISh2TO";"I.B9\'u","INW\"P5D:KK","IcSfS\\<sEQ)\\n3l:TT$C$","I8IGW","Ii$#Ul","Ik2";"ITZA9o9=8S\"h2i,28q]okaJT\")j#_45+c","I%#Sj4","I:H1>`","IV9V!D;$F\\";"I/)&";"I#<4","I%]6Rk(fkom%Na","Ir/e";"I-m\"X.@HB)","I5\\gXT";"IhUfk6T(V";"I-hgY6Lpmoa","IX29*","I25D?I","I6lB4K@,[V(I!L*Mag)bg";"IdV[A5Dn","Ib7gk","ICA1B*epLNlDC_,SmHk:U.=h%a6@M","IfNt[&rQ74URe0>Uq>Zl;WOh3liLR[I2U4";"I58\')h","I>c9BG","I[k&";"IR;cI/!]XS","Ip]Q\"3Ip3)";"I4p7PHRce2n9kHCK1tA4","IL955ulZBZ>lmV0>A)BsQg7","IWJ8XE","IC0O0RF\"5Ts";"Iu/RQ`";"I","IE-=m15OmU";"IN\"C1";"ILFNNX`5?j","IMf?Vo";"IoBG#+0<id";"Iaq\'GS","I<1f\\9(^+","Iu/^,lia.&(Y\\s6?;jN5V(*u";"IH6UYD";"Ii,iMk","IgsTIS*\'\"";"Itl$)(j-Q","IC>1QM(\\C[>@1KUZ9Kgma;Ck4Kh;FWSY3";"I<nn<p";"IWPGt";"I-c&p";"I\"tap4";"IOKooUH8?$r*\\B!0q7M-#\"75?C4%%5";"I^,g><Yj6)\"Q\"9";"I1\'h&-;28o";"IpDB7s-qX#9HtMd[1$12","I&/-9=;%gIoUH;e$CkJU*N(";"I<a\"_k","Isu+!,";"I-ja__qL_";"IK[3&4o\\-W7i5J\"^%`;c*4-S2J$jD$YWT$","IOF1P<]W7PoS>/*V";"I$j5$:#e`$sgQLl3@Nuh>";"I/t6Cam7ZqI$U0hhPJbfF*sCnGnPp];55","I\")DbFao2i>k0","I*hq(#(@DLE#,Pi))MQ","IF!R<Sfe>Y3bVi9/QY8";"I-\']&K","I7[nD\\Q$G?";"IVp7Gpo]\'9$i_32#:C0`_EJ^Jic;K","Ir&aG";"II[oqd1G+pec3";"IG!7li1Wa83[)iu+N(=X-J*CgbohdbTRgC8jZVLM$0,_-b(.`#*r%-.Ru)_h##u2C.48h^J]J6,6$+L9!(!,LD+jA3Q2UqpT_U+,<[K-P@ueW\'X";"IM2O60";"I1gk3\"";"ITCY-](l9Ta*T";"I&HR>U","I0r47Q";"I087";"ItIem8oL!Q";"I.\\\'aZ_SIO^4$a";"Ib8]&P#sFo.BLl9Bfg5M=Tu]IF\'=bfZ@I";"I+a6#?UZcpZ_nGKEAPo";"IE`Y&*nM]2";"I*Hk?","Ig72F;","Ie?!3E\'sf","Ihp/Xr<C-!;tIXKjhN","I\\KS6m#B";"I(?WnP";"Io8l/Xm9Q,Z[XR^S.Yn","I15a\"r","ICdAk/OAr6\'9#/0*";"I]gUe","I(=nh","IiDY#:sXt";"I%(<mP","ImiN\'I";"I/kVj.","I@\\9o";"INT/7iq8i","I!Ip","I\\+aO";"Is!7ZOE8*";"IA/@Bn\\t]9+r1biY]I`";"IiDa6`^Wcs8","I7\\rguO:.";"Ia+N)l\'5]\"fC%;OB&=DQ\'5+_\"#UhBIV,B";"I=kDX","I#<P]AJgM#O2*sUo+U@","I>bL";"Ib5Fn*b=Y";"Isnn*";"II[l\"A\\f!b5C*.1O","I2Rd_#@tS?82[i","I%*aWcgn^\'","I4tp1sTo";"IG\'3&sUXlImFi3";"I:Mt4*";"I-]Kd1TO%aj[jfRQ!]6PJ(0KuXuRd$","ICU0<?L)jeOPB&.(","I60ZWK!Hc=";"IB60Y3S[CB(*rtV%VDI;*RO?u","Inrkf`Gue`@Yq\'";"IKo1";"I\\q+m","Ij#L=Am:HMKXupk=Xkmk>U5<aF#6,h</+";"If&Ah","Iq,/6","I6tK,","I`D&=";"IEP;(jMhg+,1PgMXZ,bH","IP:A1o85","I\\,iSF4eCOa>=Y^Lu7";"IP:P#Df6k?J#F";"I\'q]%]#edp6HNF";"I^:^GH";"I[cm00LjAf:G7","IHlfG2*()7o>/a+Mbil";"Iq!\\bt.U6TV!DI","Ia+111Bq%p_>Xm4h7H>JmT/:,J%elX)j8D";"I9IBT@","IOA)R=","IBMN[B+UslYGC2n7!Vo%oHtok$2+1";"I^?t%J0S&","I9X_";"I.t:kE:_R-Ze*MOsCTa3fa9I?#bO";"IF>)t2S.Q","IEcX=.M;B:u0=4\"?(>pYiJIQ^p^D;B\'QC(","IV1*%E$Z";"I\"m1Mkot","IZ1FDb","IWBphE","I.Oe>q";"Ig#G","Ik@0JlHDLQCnd0Eti,Fhl+o4W","I;rqH\'lZ$i","I%<E";"It,[`","IJW7jL*W?","IFbpR";"I:s2c,","I[B\"jIYGf:2","IGAc>l`iU:]O/b#,\\o$";"I85g";"I_B6Hfsdj[BjmV\"_rB]V","Ia@&tuZA?X2+3;";"Iaud&`oUL-Bm@";"IZP<(smV/";"IB^erY","I#G+TLgQ\\!Re9Is`k<O]";"I\"X]2KL`5/CBo2>[2PpR","Im\\[";"I\'.^EATUT%TYaiJ;INNd";"I/C;r/\"B)A:c[A","ID-q","IW7&cp,35";"I(Rc/a`7D\">MaXl-(KJimf[I97[f_>$@#+";"IK?f,\\\"0L8`i`Boa.e+","Io3";"I:m.qMUVn(","IKb]h0qI9&`Zho3l:a^GfiS!FMWnSc]I2";"IGJc";"Ii)=fN4CgJ,p<DSJ/FEZ7u6*HW43U_i;4nL57(RB";"IlrdAG","IRtOs&";"IapfYr-@\\$K";"Iq+;@f","Ip%,";"I(^_nq(\"kI(";"I-t4:2ocGfBt\"lmY[iZW;Cn-S`P5&","I-Yki-Ykhg-","IP?V%4O16T\'@6O#(\'\"M";"Ic;djR\'+e<%`FkquQ$XW/!h-Z%-4LjNa]0Y&";"Id\'Epk*;lG$+Z<#M<G>fb","I\".CZ0I5m:Ni-Y([!PX.>fF#MsJbA";"Ifg+,NbR$Zj\"MSN\"_X\'.f[\\:]m$@l";"Ig[.C\'nTV","IoL1","ICjt#o";"I-Ir/W[@Vd]4T%b^KB?\"DM4ga";"IIX[7mZ=#";"Ip+eL9k,o,>XrT@*2!j.";"Imh=AZAtJ","I68%KmR4:EJXs&m";"IjYLe","IV3d?06/=A&SLG8Ap\'sH1^`<","IOL9[","I;a0.&.UineM#JBu";"IVsl@-iUU\"[C_#&EuYs","IVEC9","I*F5B?lOb-lH^e4i@lJ1CaSIP<X$>QS2e[9_KT5sRe%Rl","ID34fq";"Ig/Z2)dA8iOlWZ";"IuPUe","I9<Yf/C+cr!r3cLA-5/\\`*p)hK8PO","I1+DUSt:\'";"Iir41[Z/ZptStF,i:&FmtR#=","IWSK/","I*0B)7Y+7FXf5(6u$KV`HZYXu)@n%";"I+m#[(VIu+Hp.6?7";"IBlIp`)rSsiT5:jR";"IYD\'9(R*I","IF=:]D";"IC!Y$-";"I+.!;F";"I*Sa";"I=IOle9B*oT+$4./TJmIUSY:+F@p/PWmt9Z970Z(*^l6-5=ih759RYoWH(,N";"Il:!WL,OV:";"IKc&h$eok\"[e>VC?";"Ia*.7/I2O]^G@P!n","IYZlBQU;/3","IFL%Ce2m7";"I%I]2C0>YAh","I&t3m","I%MfQILdfS+64hP3io2-s\"RAj4LGB","IfjcA(#G^2XDWg)^+lCb","IthcLoT]Zt-(Y0bfC03?e";"Iq1asf`n=)shB2PgiLE%i`,+s@\"NO";"I@*]2R*B#","I@N6o.4qRTA8/&tK=H,$o^+";"I96G&FYoZ`Ckh>";"Ik\\";"I>H-jp!`o15M19`rJaVJt(]G2:c>d";"ITO5q&Fq_S8R*Q<r";"I4q/\">mS)1Pqe>";"I0NW+XC_agJ]=_I2s]o";"IeGfl";"IHcojE\"F1[rq#*sUf>W>!8oKXJ;<N";"I-LL.","I=g5+L5S,1h\\bUp","Ibc)TZ";"I91L.0DE`*N[,U&hq?h14T=5di]OjIUHp","I$d)7:<k8e]i$79uMjH";"I`RPm";"IBuOe3+4H","IsKrk_","IIoi^8","I+$d\"69D";"I[,Y^7YgQ#;Eak","IDM(=";"I7b=lIIV4KV@bT?BS?6$t!$pn:%IAfX.E","IdWbP5LJ,","IC`K@Ns&O1";"I@c;<oC;a!U-m,FpjeW\'uhrW7f1#r%7n\\\\","IN0_[[b%T7Sp7Xq[Vt";"I`>YonD`:6,%PRh]iKB","IS9V+";"I=%$AU","IEtb`(";"I/J`<3kI6f";"Ie+hX_","I(Hp\"G-\\Q";"ILm`ZdIV.29s0","IV;&Ot]&>JT:jRIi[2&1iDe:^RJlO","I.Wq@s*u@Z9:-eHI2L35cXqme+\"A/UcLd","Ij%OZMOcqZ=(9fc:6`g!e-5uO9:F?","Imk6m$J-7^/4M^M`\"K9_rs?hYNV*H.2oJLjm8hU$0eT$","I1;$AK.cZI","INirE","Ik>O4&","Ieo>R-4H^3t";"I%7.;S","I(_5BA8XB";"If6-+n\"f*B4Mgrl<!_bOD","ICl[7";"I_j?r?";"IIo_j_";"I8(api[mog#","IO^t";"IfbThXB!0.X]1?";"I*;*:W`J2@H%Yp","I:>P";"I(&9e_p6mkm","I\\%SlkL(bG20Y3%OP+";"IG$Hu]_^a";"II!bJ.Y03DYb[";"I7u=o,I@7s>gl,=C0<*oR`Q_;I,Hk5%B@\'";"IPL*0NaCe`Q_H[","IN7G*%(CD,","If1!)IPb/^plNG86;1^$kLU@";"ItdtF9\'>M3bOB","I-!b3,pdT","IYqDi%BoYT","IF0#t$&(/$FH#D5!_D+\'";"IZn&?d-9","I,\'J6PpF";"I#b1Xi2N";"IZ?PY-","I$tEbj<g1<";"ItpJ_*CN@q`*B4!8W(Yr9KD8Z&%=u+Hi3:","I\"_rs*";"IBcj*$K>1RC#a^fdaYir@";"Ihu&T!","INd]l";"Itdd:W";"IQ2c","IN&\\Z","IhbgIpU*+UIVt";"Is#q";"I7i+pI:`b*\\/Z(=\'Dtq:>eBDI+#@cSUe:B";"IKsRa","ISY\'f";"I;bDT!#j(t_:NQr`m;DS","I\'^NXSO/m","IJ2Ge*";"I-iiI6","Ih2<F7^Z","I,972";"I4eUAN;hm\"3NDV10/akE\\";"Is5Run/Gk","I\"-oa5f+!uuV3","IJG_";"IhV-^Obo<rcTe`Uj#L_";"I\\:KeFOu_S";"IN==nZ","I>j/b\"<$Ir";"IZ+\\*D\'2dr4";"IC/R4oa\'hcp!,0\"4I2","I\"V<#DYI","IZ\"tBXRf=e!PpNCq8pKj]:Df/b-4U";"Ii*UDT0\'JMkPsb:E;DgC=\\-ef";"Ie#Gt","I0P18\\K[8Nt=+YH","IuFgKl","I0%uRNY_X\'\'\"mh-l-KYW";"IR<sJ","I\'h\\!\"";"IRHib\'12rC4","I=^geM";"Iuok;","I)lFbniP>","IPb\'C<R]=J<\"3m;[kkIO0fr\':1U`E&NP,";"I+l)_","IP6AW";"IT$AVW","I/<qrFd2";"ILJO";"IgO,E#qqGRtDjW@<mNU","IM)S#\\XSRD05!j)j";"Ie,,(f","I<7Bu@","IhKS45r\\,","I-(iC<k<?Sk","I&=?";"I_\'1d<";"IMpk_e+A]rW6fa";"IB=VHS6=7g";"IX]/>tl\'2ZL","IFHA.AGe","Iru6pY7B\"r9^UfXMNZQ","I<7jT<R,2p%P<Ml";"I228L9";"IZ)PnbeYZ";"I\\+Nbm\"Cck52ASdN.,P@[Y^G0u0$c","I`uPj%.u";"IC!oX";"I]!Bsf","IK9*8","I(6>?o","Iu0V>jb`A";"ItBWnUH4QHPb?QB","I^m07\"","I6O(WF&dQH+u)&0>jG*";"IFdpbQ";"IiD]j";"IeqlTWq+","IB<[b3";"I*AtpUS\\Zs9aWIB2Os96M7@[=^Oc2AmLK!/lRue`DdUc[:Fe5m%!%@`Q9GpC%2+h8@D/Nkg!#rL5q%mFn\"0MV_u,F";"I,D<4","IunU(bG>F(r","IptpbH","I<?\"agMAUc";"INf@jIF]gsVY:R,0","I5lT;Uho*";"Icp7","Iu0>?j\"+n,tuN;e6Z$VFj_9Joe/<L","IUR>@","I;d(&","I\"SQft";"I2kk_\\;g(","IIL%K\\";"IiHqaZd4g]8P(P";"I$o9\'d](u";"I$Z-o!","I$86J";"IQhK%TV\"j;";"IHF7>66ll\":0X3","I>-s416rPsD6WcPVh`5B52ob3gmao?_jG>h$\\Pq\"Z)j^DEkQ\\i3*f\"4\\]\"#kTqU`udB3e:VL6/Q,m(Br@a:ku9<Ab=Q6(!rrHM6\"%2GRCrd_[!.D?_d","I2nBt$I3>";"ING6-r$\\+Oc#rYVbnUU=;","I8^17c_\'Rhhf%n\'@","Il_UAR","Ij2rIGI\\","I!C>e&","I<(oGF";"IRj#","IJc5\\IC25!","IM?oQ";"IQbO_^F-t6)BN","I8b3soJQQ","I7jSTS0iBr5J^l=K#R_SX.B+FPVA%";"I9\'r[E\\.$6i!PI","IQK^Bo41t9!1`8SWe$_\\*\'1Q`8SFtu(fQo";"I^6q`3r6>he`d","IAuuR\"udILo^cj)";"I7r.ObHgPo3HE(pZUMZbJ99`k;V21(X`9\\","IcZ9ZO>@s+";"IP@B2]\'Fg\\6O,iqiVefSLu[#BX<hkqrJT","Iop4(1","I$GA:","I2S!r`5L","I=!%/W2K?L9A.@\">aA7","IXujJ","ItH?]h","I%o8mg!f3","Ii4C&\'c#n","ID:]us#\'1";"IIG!SO","I^[`Y*[!AP!Wj_","II409GR=kE";"IPWg2";"Ia?JX","Io6f]\'^,gQ>l(ZU6TJjT]<]\\_5Lj2c","Is5Tm6#[maL&+";"IRu1\"m";"IFQ8:6LI","IM;=ISs;fP","I7)\"pR0WU";"I76+Z>W<4hK/T4?ZU.V]7DmNP2jkM\\oDr$";"I_)6Ar-[<VB%,=[H9!XQ!CTLl^:Wf","IPg>$1(nu)U,EI";"Ib\'JCST7";"ILk\"24*#[@t";"IN>+#\\D#+FIE[W1C";"I-$Q\"","IAVQc;u6_";"I#ZQVgic=/^^;2";"I=9_\\j";"I.nk";"IOB","I^7T\\$LQJDt","I.C`#J9$=\"6D?p6N$lBU";"IRar\\T","I`iaYISk","IE+C8#\'\"CJsVUtB$pXVt=mbkZs]R.","IL<f";"I_-`9N]t0$","I[8S";"IH_KdrUiB>Qi5t-U","I4J`RqKu!CXRcTLNHbO";"I/1Zr5([.h";"I0b]@\"g`=G)e=";"I\'O[b+g*J99euU`Y","Is2";"I@pu?aKa`c";"I\'(i`o=k?r(";"IGu2qb6F]";"Ib\\Tu7V\\CUlu(V9Z@BMg<!MD5.Wb)s-iG[";"I-)/","I+j;0ME\'bu-";"IA:efF","Ic]Ne","IVF:$Zei9B2%s^S#","I99\"lP";"IX[9";"ILlF","Ic4t0B*]\\";"Ij<F","IPGIWt";"I*c-K","I]u45";"ItBI`","IoJ@M%WB","I`,e=MIV6qd<Hq";"IUdRLOpcd8Rfd","I@4lmgGjZ6>OMeA(#7g","I=%O+/4%r","I-)\"";"I>+bG_A+J-Hc>5>gp^]","IcRY)N\\K!)<*d2","I-O#69s(5[R";"Ig=>`k\\V";"I*U-";"I@+j(";"I=A1";"I`QW=DiVSpEph<qO8cILMs_6QCh6n";"Irs`>";"I&OQOtbs!?5!W6j<","InPcI*hqK","Icslc#q:pXA";"I7L\"U-";"I!7Q-Di*MgCr\\%DbJCpD,";"I\"M->B","IMjQ-cKChC:Rm]oa\\8odpotd8[F%j*ULm","I6T/4-#Bt:@";"Ia)\"u$\'OP,n/1ek7;F/MlKB.H?=lJ*";"Ish05OCf-nr@3","I\'EfC;A>R)_","IBsn","I;\\,2bZo","I\\3=TN","ITOC^uo\"R";"IT4spZR$^bO_`IDt#iE","I#j=B!\\CK\'Z","I-E=\\W5p9BWHn;9#9,P&rq71%2iXR7>PPP";"I1VMY";"I\\[0DSIhi";"I.H\"]";"I\\5&","IZWkoVR&lOdZbU?GT=paP`:iBD>Of&,aK/";"I*.9C@_pV6aZ7","IKl.fQ+`mC";"IZ;Gug0K6","IOC0%>","I$be,c";"I6UTt","I\"\\";"I9/6K1VM?Eo","ICDlG>-_[62:PIDiK<VU(-d?ul$DkLb","I.:Seq","Ia-@*jA-*","IF\"&l","I=)nA8Fo8-^TJY";"IEF","ISW,+BjgS_aZqCHYB<4L>i&IPC:X!30Ko";"IeN(uB","IgK`G,:]!";"IW^e(ld3$XNX)\\eS","I\"s\\lRE9D>N";"Ikt]]cql<s>Hp","I87.T","IlWV>6\\Y>[F";"I<QS,";"I\\-jIN";"I%c@i","IE/84","I%mA/R:3R0IZ#gFb#IZm","IhJh^1NS@&;=EYBC";"Ict6GPoI","ISudH=%6L";"I*-D*9;^TJ\'U9lsmC33H(s)L9","IMM=d8/r1#H";"ILGOA:VG58h0\\>";"I\'tcZaC*1j";"Ig#sO.qR";"IMkP?";"IYK]2R.2@/]";"IJ)Q0C]7cTIc+G.9QUllcik-1ZaO$18O[/";"Ij],fKsko@JqHL";"Ij;H<p\'$<IRCgK#mFDIH","IZ(OoMVDi3_#8h","Ipd\"Yo<m?","I0td.Wb_NTEBkR%c*[3H4";"Ikqo$";"I.8m","Idu<";"ItQ>@","Io]MWr6ABLYQnX","I!+[^";"IT7WtjM(*aG/Id\"^b)4";"I%70JuDbaF\"SD","IZ\"=9WB/@M0fC6","I%II%";"I1FSY!nl[,fP:s","I.,tPgGk^>b8,-A";"I@`GDGrXB.";"IrLL`Xl4A;>Y_]","IO8?L-","IBZsuR","IA`eqh";"InRPp9I,Hou^Z,S:e2aG8qCF,TnSW2KM7\'","I8Z@G*`@V[[";"II.Z","I/U;S>FcArf2FTa)q+(t;COA*u+&:C\'pn`!^VXk\\O)EC2WJ?_D]#flg;P@@8?_!+-hV5\"tY\\o#Zh@APC-8=)=h","I9+>","I\\nrd?i[","I[ARlT";"I%JomnDkd?9N\\*5&4r2k#a6FSY$[`OUa,1","I`C#f!fm";"IMn-e)lm.Sa","I5e4YbM8eK_SJkB>olu\'-=qJ*0r03)9]\\J";"IH-:/3;VWp?\"h0+X4KWYD#N*LWL?i#";"IYTk","IlTh:";"Id67G)RY$nj";"I@*-FICLE==)DBH";"IA9<","I1A4tKT4]","I9ln@g";"I2K?=V9]j";"IE\'gF";"IACI","I:W.l","IeAkNh,h^@@A\\rblr6&";"Io5GGV","IB`Va+:0TS*Zo","I,#,","IXL1aA+f:0!>\"j.4i]\'+UcI";"IEO\'?>c4\"<$7XN";"IJ6OH.[um_q9F";"I=#.b","I&-5F";"IrH!-:","I=M0","IB8&oGte%@+7qmu";"I]+puu^(&(RR[/7n0[nf_";"I4gDWj%Qtmk(3.di`snUY","ITsYK\"","IuajI&","IYSZ.A","I=9oDD";"I\'^c^4Wq\\";"IV;kUG.f7";"IjV)s.","I8F*4)ncT1:a>C";"If8+T";"I-83nY=%/";"IV`C(%ND9";"I9PK2>";"IH)p\"P40f%d>-^";"I0@O38^^l?\"XhQ";"IlGtFY";"I-ckk`";"I6%[l&\"u6";"ITR6N<","I.4m[G9QJ45\"82/._%k$","IrDPb5\\,E","InEmj7NtBV%6fG;`fh%","IhG;%b2221";"I\"\\i92";"IjBAU","IPNSs=","I/;@qfVLgb.h;[=","IQlSO","I$)Q-cj/LF","IF^;","I;r;","I`+tVRbGG";"IpP?j2","I2-er_","Ia\"\"!O=/0Hm";"I=5Ticm@","II=OYR","I>ZcO\'ZS!6";"I4NGYlQ\\Q@XlHM;][,,o[C\\Ot]0n","IOl6`(%9";"Ii`;?n&2\\b]iYT6Ji@CoQ","Iu^gs";"I-U,&]%!,JPqDTl%kt:`b";"IAm%S6;uF>8hI3;MHJQ7N-HEJEg94YctN";"I.E";"I79hla!Eh6kW>tC@D\\","Ia^_dk";"I-,I^1.Xon";"IAeLP5","INra";"ItC%T)9/RFS;&?[taX9AsBOW";"I2S\'$?DfTtfa:6Y","IZWk;TW)j-`@*EP7511t<,DI,R#BZS<7#Q","ID#Qh\\bAIu>%!;]82okO6";"Im$&t?9F";"IK4E\\gKB!CH179u_","Il.m[";"IdMIJO","IX5h[eIYPD<po%lGJF?^r";"I_@*.Acsee,#:5)@<HYX";"ITp*[[","IM=ij";"I;iae","I=Qe4Vjd*gW0@/4qSk";"I%[";"Igp%[&a3j<@(t_2o4\'AH","IS_om_";"Is/[)p*p";"IusDc,W[8.JER\'";"IKGH!.>ej","IqFi`Oje#Y;en]P";"IL;NBfQJ]LoMt@bV<5#X";"Ir\')i2";"Ii#fC-YoL]>4<E","IX5P8\'cS?2";"I%+9p/Mpu]ObTg";"IdW$ZkcT_*3$&fc<CF,A.>eLe47R@bj`D@+3N6d","IX(+cd<7Lcd","IM(YP^LAQ","IH10?(8a174VdXF]HT=?qf]1aniEc]7bdJ&4=;<n\'fkJp+Gs-<)%4NIYF3`Gj>9?";"I*:q","I`RG;C%fA";"I=F_-f","Ibn\\Oh>9[b>lob7[8BA","I_X9";"IKs7XQiFNA\"4Bu\"B!X\\On","IKt\\3BY+4GR(=Y!$Nu-";"I:!n","Iu2%2/O[O$)","I=TQ0WIg*L8@Ac.*V.!+C&`*3\\8$@%9Ro","Iad`<n,IAlK","Is&:@Y_d3PrpKoKkrt)@";"I]8)go^>o";"I\"Di.3";"ICE@Bg1?k%","I.XuE=an@H=";"IiZ&\\\\^N2fbt.M6\"oI";"I0l!k8@\\[=E","IM0k\\3;I`)#[S,nA4;2Q[A0";"IPO+-h=,;","IC2qG","IuZPg$","I51sNFg(L8m=.-i\'TuYG","I1E8%N<FV","I<%2;Pn-c?VU8sM]s3epN,rQc@2:.9d<T","I\'k)f2NT>$\'XY[[I!K\\[*Xo*YF&Q*^huJ7";"I7..=q";"ItWdr";"I5j(t(r6)","I-$4\'9";"I6_,&.";"I>?P?11(c,Gme$","I(]efY";"INc8-o";"IcAp3u9U^m\\fh!A7","I51-ME","IJSkdal=<g";"IjEHW";"I\"E!>#/Eeeh,]QNpahW_=YR7C;hA:TM9D";"IW\\<T\'[Q6-_";"INYe*Xe=","IQn\\Z.";"IG1=BmFFga,";"Ib*/G(","IMD`fN";"InG!\"(","I+5`K";"IQ[GL^n.f","IqYT\"&<,RkH<p","I+a;h3PZA";"I#B";"IA0ooG";"I^?>Z*O/Wu7**?dYfqFrRn<*;KT%!";"ITcU^","I0?&%QIs-BYW856A","I+<JD>sNpVEm8","IJ8dVs5gaMa_Y#cF/R";"I+,S#";"I<#>","I^sM+r2eh\\Aj=";"IsSaZ";"I@O+D4";"Ig&C#qj?(OYS<:#","IXi]3kIgh","Ie(","IPYa","IS*:CT";"IY\\NnN5&B4Z,J%+V77)9=cHd`1YLSVqF8";"I(-?Y4:oAuBl44><[dD#;L\'QP1SZA","IJ%]oq[QO%q","I2CS_00-K^4&:sr";"IosAGkJf**b";"IoY`a.VDs\\","IA,i+";"Id\\";"I6\'8-c]l4";"Ih>Y+ZXBK";"IK:=;sg\'r","IRc2A%aM=","I^E,","I.>%","I7/=:MkKpH\"+7","IBqUQ\"%CPN7MZ@";"Ijdod?kqJ<";"IVW;j0cprD7q%gBMurI\\N6J!g8C(9CXuo","I\\M*kKHW#Kr7L>csfHp";"IsY_[e";"IG+jNFO]&LK","I:Ic0^";"IQDk2h$?/M^";"I65,EN43)","I%s;k`CcX","I;dR,*da>lF=(";"I*UZiaC]uMJG!qcEgo","I1\'FRknsKEP^[`";"IJOW";"I!sNB#4Yrs;m#3@+BW;QDi#.@`LiNAN/WW","I(5","IaZoQA";"IWaFYq`XHH";"IOEC\'_B<Jp]";"I5prp\'Ti^V!oHZb)\\f$J";"I>>N$%cR3Riaa)WQR!","IKpaWS","IZ1((@Fg\"","Im0\"YO1XkVC1W.D5Q3uH5\'+H*","ImgL","IDhnh,";"INbU&3";"If\'>YB","IOGEI=";"IAT<C&9gODKiSkciGPAs";"I8#o,+fm";"I&#^9>T7";"Ib2FER","ImXjfc\'nd0+";"I>Yr#OT!,:U";"IOXXU&2/Q","IujbPp";"I:\'7eR\"/_J:-ci)NdQ)p4","I>3BI","ID63L";"IORd1m@G1^C","Iq:s*+Hfjf<";"I=)Ul+AJj!T]C^]X>_Q#","IA!&RI`m","I[?O`\"!%,D7d2";"I\\=E]%";"I>\\i^Y-H2";"I`@Cu1M^:XZaJPi>NG#<","IQMt?Yb$_d`.gd$","I%%#9FNG;";"I7j]\'s-;)eDD\"asnM!G0916[bhibROm\"@e";"I:s42]";"IUZL;qdf5";"IpK50!n.J";"If+02d";"Iu<PH6BM)e3g;`\"";"I$UI+;ak";"ILWaYjTk^]K\\$t","IJf2W6BmRr","IaH%T5=>_","IfT<OM.84N";"I\'[";"I\\*p]s","I[f@A\\ZY[VcoHo2UlTB","ICSE5\"";"IehudY";"IP8;";"IgM6nB4`*)","IWl)jP+]d_=*:s+I/KH+D\'lOE";"INtIJ/";"IW,a[<*;&LMpB","Iis\'o4Vtu7uTV\'-!(Wf+?6sF3a[W)sfV7>","IBFH7b";"I2[QC","IhS-Ju","I-7(G\"^R","IsLZW4L/`1=iUF";"I!er1q","I>Q<V";"I>26BRBta)","IXBWR92<dPM\"sa\\5(5";"IP?L1JS\\f\'e+ilG,:nfqB++Fj0B0EM@=(N";"Id=[DaX)mkHSekL=\"#iHhOq3s\\[s[\'X%<u","IEtlt4","IfW!<\\tX4p","IF2r7[";"IrR\'\"`Hg7B","IF3>;j","Iqa7]F","IRJ1KU-^XQ.\\V","I<E\\7e1pG!8gY$gZe<RjC.VP3D$q,nd7$[";"I=D]if","IK7ci","IdiC&#ff^BgRb)78<%U@\\!=#biU5l=_%O";"I\'-1<","IfW5";"IrFbH(B(Uo9%YA6>>Z;","IVNtVF1,\\?p^#i&ORhP";"I,ZF!9I5t=8qMZ@W%[sM","IQi\"Y06!j`6_Xm#[#ig.";"I77[AOK\\;";"ID%8P`<a)h2$Z","ID`=nnR_!","IEMJE";"I-Q/0C";"II[b:F5O^@<gCo\\*";"ITCWS3";"I#kno!#U9Qm^du6j1l7M";"I;2*6?>Q?h[lS!";"Ipgfap";"I0`BL$A>A4Yt8PrOEE/A","I^\\-(7itJ","I\\f8Fr\"Dk","IUqc`8k?K+elI<(5M%0$kBd?S3R]]L$k:3","IB_>9q";"IE)tTCso2nF<E";"I2a#Z[&Z","IAt(85n,ar","I$0h,IT+dLMM<A";"IL^k%B&SV.","IR<\'m:>-GR2.cI>mgt&";"I#BEnY=>OeJ8lXnhWh(","I++dHmH,ps","IY1J\"(i`_W)OB";"I[s\\8KX)Z7RK`BW";"Ir-t@";"Ij=o";"IFD;rt#GSUB</rgk`DB#>>+JIi:p";"IC4-LL-ZNd]2a5)0eBV";"INUgo)N!5F2(uDQE7iE?";"I%MNFs4+2";"IZT^-ODPDoM2+J2","I_k/3gm$:","ITg@X(M[$pS9MiSP:-Ju\"Cr.>aL>f";"IW3T8","IGo/2irG3qV`_W`9>F/H;ftOIo:k%9&hl4J";"I9+iq#=RV\'Yj4lKFO?pLT*5E870M#c@Ujs:ti$DC","IY\'s+=tn6%4HPknp/V^";"Ij(9-g_RS#J\\$j*o&c\"a";"IpKHJ","I0stIaLjS;/P(o-";"Ii)!&C@).";"I:UD14p/e";"IiP\'iJi#qcpB6Eg%m,V^";"IH%oG";"I\\+bG","IEHOG#sP#","IphM7+5[h";"IHMH4Wu\\msD+4.VeD50";"Im4VI","IeT1F\\d=bB]#Atr\'Dbf[kR\\Qluc\"G","I&Qb#CQ(+","Isl6=7uS:as9>A`pY#Mi\'C!hQi,GcLEs\\","ITP7.jCKXg","Ib(Y";"I`j26ps\'hK\",l&@@PP<86H3,N.i3n\\tOF","I$j<qrF9PU]tU\'Jf+mhL^7b_p","I]gQ7b";"IMY5Y%";"IkPA";"I\\#3nAZcRY?s/\\l+KR>p`Rb;`>d)06\'cKkU+BAl#D``eLQ78i#Q<TM*_f#0E6q<4#82kFVop02o;W^:&ga:BU`H73(Pq_?TBmJ&3i@LO?3FD#]t%UIn>VZUP]SD","I0R3%";"Iur&L#acrk3J7pst/\'?2%e(","Ie2&gR","IA0S";"Ie*O=*Gsl","IJ.4","IDMA;UjU;uW","I%Wu%j","IdCYC<\'tMX`q_Z";"IkiJ","I=a3?>";"IE9V-(g(:*9NgK)eNT`W","I*MA?GF/M7GUW=?Dh@b";"I:2c";"I6.g-","IEi,EbadPSqgNoW`kRK5","I.P:q+Fg/","I_o]M[","Ikt\'Ag6gc";"I/T?","I\"-tf7YiHNK7t.M9+9s\\nYS\"E>g<Bpr-sige","IG&t;","IW1\"(tWrW$","I&BJEEQqm8\\NGdVpk\"?o<.^p6Q;AeXcZ03/rt.A\"XIkWRan?u_o]Hjm51#&rD2Ja5FRo";"I)K?)&","I$m<t#9GJ!$q=.@r1.GK:","I2i5BocMB]+&4PqB\\gVrC_`Y=3Fqqf%";"IA>T@1!B6se";"IU]G?5","I[n\'";"IG\\F\'Vfn$=U]OS^irC[";"I%NGNZ2+:4-NjC8u8C;-+","I66TjiP+`N9","IFeeHq(U9%?5QWdA7,^B";"I$rb`";"IK0R0aUDE\"U0\"3W<";"I>m%e`g\'LY_@dAo0O$8","I/Th:eLRZ5Pf):\'u[\\-";"I8Vq>[-Gj\\\\P,_@J2-i_";"II47W6g<J38hL*d2\'iu6";"IlPBGRkrB88t4r,eEi<WCbLbofgW:EJFJ>";"I5q]h>8D24+PPe";"Ioo:IQqV3p;X$-","IR\\m\')OB";"I&RZ\\";"Ipd?Fe";"I;;Ub$ig";"I`AXLjc3l2aQh^W&";"I5&Sia";"II]+q&";"I#d(9<";"Ib5IF`","I+s/E5t@";"IMJ?%V","IcF5M@A$Zt=LYnq";"IlE0&A>IUB\'";"IbJ%kj,X6!U=)>?";"Ij\\1Jl@fAC,EU(S;UT\'@(NWiaZ:0)%#@R:WF";"IVIOo=","Ih#)\\";"I!rG%D@QUrA";"I\\n-Pu","IMtYU";"IHt54=NTU?\"16.Cm";"I^Pl","I09))hP+SJ:`3]VY%@N","I#K;di`1?ap:lj6g/]q>.s*eZ!d!+","IMLsi","I_#%","I@(e*LP+","IKk\"+","IGRKN1@7#Mi%QT>h*^)e^>:>kog=d";"IgY4O<I42:9n[BHE1q9","IWaOCI","ISMXsJ6i(","I8oFg(Fl7pGSk";"IkB]AY7?E";"I\\RjWVGCEcS","I.:l+m","Ipskc0";"I*+.4";"I,\\()&","Ilu]QW";"I_mW\"%\'A3$9`d";"I\'7nE\",J!T/&D1Q:a\'IU","INiXFo";"IfqU^5<Z9pq*krV,UE";"IrS#p=";"Id2gLWo7b&\'&WV@%t`Lnhh#I,Y#H2Q4Xd","I(g9-t","IHc7R,";"IJXn4pn8","IZeeXt","IY#lI>";"I_n1Q=4K";"IV+n#$`cob\'*#\'";"IQVGr7`ZJ5","Iu$t\\61*UBRY]q`XnpnK+*O!A)*=ng.","IYt%";"IY@fZ?=dg1&Yk\\R8Z4LF0kljp\".s]Yf&Wk","I18[^Qc7RmXgo","I#WX++`d#a\\Ra<#pqDKS\'VD[Q=\\)fr$=(";"IXiTBIK`,";"IM36U6MXEB\'5.b+","I#+hR%Ir\'dU=(","IXU9-","I\\f^\'f-]-@Jg1N(t";"I><q.","Iu).UZkeZ;]=3ZVH$d<0Q","ILA$:L","I`]Rt=L0iGe,GU";"IDXtmfM+","Ig\\PO;","I[qXnT#;#$t&Z";"I/em4;[Z@qbH8S\\#/jb","Ir8F\'";"IIQ6rI","II0l\\qoGO9c$U8LO28";"I(:O-C%:se/","IZNtZPfpiXh\'D8s[+^QSBm4[]\'$R=YQg=\"";"Ia2c","IS%4YOM8.:k[%-";"I/TX-&SYYLQu,Z7a";"In0sQ0\\N\"]8kog\\ok\\";"IT^DEM83c0uP<a";"I-&</Hh+Dj";"ITO`!BNb#94R!","IA;7`\\";"IG<S.hPfeNYJV-";"I\\6GSjptG<85dI";"I2;\\*e@OEZ>rQ<u5EsmqV17QWL(HJX5*p";"IPMih";"IN;:,M";"Io<JE:\"0","I7:2","I6<ih-2lVD-LI6)R<m\"";"I;\'\'DA";"IY09*","I-rZEp:j?s%gpN,P2[6t[LPeG]FH_";"Is%I+";"IsRFU","Ib.^>tT2j","IO9#,Se.&","Ic7\'";"ISQqbtc9Tnj;Z*EW4XUU,","I7*kgen2\\b";"I86&US-O","I#hlU","I*FW/MV!Phg#D";"I*-R5G-8)2?AmUO;ik/l^";"IPL/Vilge$L","I,,)%FCO;I";"I:Sj\'";"Ig%n","IGLs\'BE!3>iZZpkYKPF12","IF2aO1","IP`r\\mIo.j],P]";"I8n\\&X\'>g.#%g*U1=$m","I(-a4g](";"IDnkt@5Pe-4H\\hLe","I,jC","I)q:2","IC1sf>IMQcO#Y!$kqnm","I5VcYY*i_/6[m@+C10";"I_l79/";"I\'CM!InrgE\\6:)c","IXl+G","IP=4?@Ms\\hFgVkJ.RC0UL_3i)f2BO","I;PYI*H(\\UbdHmT7","I\\8Mla7=-&a\\SUbq1U!","IIjFiu;(;1)qMl","Iro\'";"I4Jn;";"IO=uRJo]j]l";"IX\\t";"I##ZHfeb3,,g/&gg";"IMVZ$\"h6KKtt0Pg7Tb8)D]_7.to>YR2Oh","I\'in<B";"I4]L*bf3","IOEm1ni9$\'Mu!";"IQP\'f";"IiZ%,s","It.!&O)r5UUMS`YY,7:","IrS`","IGOZ","I_O1(WG!";"I=9*","I!\"C/Fhp0A:5e$H7CWN","Ib%%\"CUdPAlf4[Zn";"IXhAtE>uT\\E","IRK8?!","IX8DMQn/BmN","IU9]cr","I[,M62";"IdXq]0k][";"Id<h-J,n>\'Q8JZ?","IF=[0X6GI";"I$uNk","I@%NnCFcD)!&,","I9m9","ItJSEWeZJ.u^R","I%VJQqfd";"IUZK](%>:Wm","Ibd+C@";"IgW=ZkR`o","I>0Z6";"I^6\"\\Aub2#1TXt?FH1Wj%&Chl\"Pc\'!f:E";"Im#Br@I!%#KOsFoHOo:","IJ\'t4%GL\"b";"IaVSpk";"I\'=EXQ`e?","ITGB]\\&T]pL","IS_Gn<(el^m>k2.+%QF";"IttU40ZnXmjC/=2a%2*&@N8j<FCuRQ0k0","I\'H9h\'gVt0O;`@";"I^\".[s`_T9+\\BE","IE)X%_6JS;.<-+U^HG<","IhD;T<1<>O";"Id2CYrJ\\E3Mt8/<[aIZ+@OuHZp:nV6eHS_","IY+.\"$u_0\"A9Q/h)b@hZ3sJ(?iaYC","I-of:","I`G4#qS(^8R@naUU(R)";"I0X@fV","IS4,gV";"IMS1j7.bcFL:3S";"ID9uZ?bU:*J","IrLU+a\'-lAAWM+Ys";"IZCQ";"IaGa;";"I<cXl;X83Cl.1%L`QgjMs","IPq#V1ZML";"I:Ch$P#p:4K";"IZ.6M";"I].Ll`Xf0","I#VD5F^j4";"IVd\'!<";"IqNFA(";"IQ>Q@e@CC5Pq,T","I\":8oj@t","I&@U";"IL*^[(!=";"I1\\>","ISSXh?n5:d7H0p3Ij+M&2\\RF?g8l#";"IXbJdO";"I8KNJa";"I94pF:@1e2ra0apX_#t","I(.gFt","I`qor!!fp\"","I8aULfDBU","Id_bsZLLL";"I$oie","I,oiA";"IG,54";"I_%VB","IB\'2qi4R\\","IAuUn$+c","If*$s$bj+V0";"I#+\".I";"I)I\'W4WJqr/8MQ]";"I+lLASY(l","I-:CDp@@L";"II4$(,6LgfnJBV3>NT-W9s]%LhCf:\\5/+";"IBLV=L","Ip4um1/sqe3.3)kG6^o=";"IUKB>^";"ITn#;H9#3/EFoWI:N$5","IsTG^lTFd`ikF9VBQ=O\'DFc_bM+Fq","Ib_U#S\'@4IB4>U,>ot";"IjnQ!V","I*#W";"I8Ts@lN<Lj/>^i(1<@lG","Im-0","Ij@do,Xm","IUQEH#","I\':k&H1bg95r07","It:i+\'\\hCs`a-q;-X#mru5lAh","I>k#m$";"I]9^N^a7<`@\'0XR","I:9s*L\\\'uWT\\[@,\'dq96gY\\TGuf<Tq=(qG-`\',-?UD*WNS-K\\d?","I*O&N","Irqitg";"It^?3i9@U72Ct&Y=/K@\'d<CRhMNScGbCOE","I0nbcu`Fo)s^AGC8";"IHe^n!#0_:BA<[)&uYCW","I<:o)\\";"I@m";"IYse","Ia^F^UjM;WK:cupf\\2ntlEo$W?7p87S!8K";"I17C!lVbT","Ib_b","I/lWV";"I#Ss1Q","I2&NK";"I(a[qOa#d`)";"IWA[";"IT\\&";"I`bieXi%]2e%qr+mfRn&bmnLWrPCb";"I1,I9\".T","I90a-ocdPD4Uc_g","InV)^","I48?967A\\L>&qSCA;=/s";"I>>.";"I*\\A";"I]DMB[/I$cT]e31OI%pH","Icih%#","I%i@GZQ](";"I;WG8I1\\","IS.Y&F9;Cq].N/\'6>PFu/]<63J2PhU\\Bj*";"I#^!d<";"Iu6(\"`@5uRI^1eW+R$NTFNBk","IS(VIN";"IIm\"JF","I;fT&";"I1mVm`dn";"I]R<k>P\'^@2>Z*kfFQu9";"IE!iLr]e8@oU0ThZ=7Md";"Ikm^","I=BV\"&!2Ch5INqNosG\"]u2!`b._Z8R;Bh2","I/=c5&G>#T","I#%CQ!";"InF219&EM<c[)IKSV3","IG!","I>6L\\]BZ5);c!oh]#hg";"IL?::/=,@JfXd","ID4?\'4RP)m]sl$j0@F8*L(@b79Ip$","I1<2EQP^:>E,CcSp4TeJ";"I1e/5tK*X","I^sT]A\'0X","IVgom2X^AGagdaEE";"IVCjl";"IA4ET)","It#I4";"ILUW*-pOK\"3o_B;C","IM77:j&s1Z3go";"I@,DK7hT[!)AlKDe9F","Io5@]1","ImP]K5Lo,";"I8fRa;*]Qa!8a83Cq$fL","Iur:","IWu8\\g","IV-aqZS[@+?C>;NU";"I2DN@G-npk","I]16TtcBt3TfjX";"IT\"\\#";"IbmYm,-U;/P03l-";"Inm$6","I1d/_HbK*!dng`r\\\\$qW","I%2Z2IeXj","I*h\'QO","I$WN</EdGYr85";"Ia[Ih/N(","Ij,fXq]PSGh=!YgOH9J";"I9(m=SaJ\\j]99S";"I(lj2h<=<WJB[?";"I4]Pe-n$q*1St.e8","I17g6l%%-";"IpSX";"Ilr[Qp","I*S]O[","IsjW-";"If6-iLUG]Y@^Z","I.6eJ#B;Znict","IF9Ei@","II9rGj<JC^Q","IF`\'GSs\\","IV0:";"IB/61)fXq@Zc2+\"el_mq#!,@C;ch?m=ot";"I<X)`";"I\\@?bUphnM9=Ye[SOJK\"Dam<]Y0qK6-q\'3";"IUYGK","I\"aW3","I6lP=d";"IGJ\'X&","IOUK\"*msn+Z451bJJ[qQaNk\"5:g,p1?28";"I53!)Y+<N","I-$mOgl$0T@5$hQ`uIb?KRQ?,+Yl#;c","Inr9/p5OQ","IjhXpXXQaYfpi5,bVrdpAc:oZnX>\\@ACgA";"IbOjcG[\"@\\kteC","IE0,t0";"IBS]3";"I11Yn),0K","IuFcf09<I\'f=N\\U6OQQ","IAEi`","Il\"[:R,,8(pLOt","I$*#\'IcQV";"IKDG!3RY`","I5#<j<a;(U","IZB-=K5_W","IPn:_2it#SpQ[d]:$Yu&1","I`HV:b";"I+-b@>[a`;","I)hAs\"q(Cr8=M+;@K)<";"IurMT","I\'])<i*7_kXhJY.O";"I0HodG","I\"b0\"gZe+T#A<6%";"ISqepN";"IM3u","Im\\`sm";"IBlZ";"Igf@ULZ!","I2^743b2k`h#oEchKEF","IHm&sj[o6s[rZH_4D[K","ID<4N";"I*j$$n";"Ig(*j#0n","I<]0(;BUr*^WO=P_V^\'&FQ-]\"1Ef-","I,Wc#V";"I\\uQPS<aE(1=:e";"ItG+@a\"on";"IA_=uqZ=,","I2TT+tfl?X&","IrWo0pasq/OGGT";"I,6RZZn/hm9o%g71oF>V";"IOb4XYrJNE,Eu:2AJ&hInpJ4ql1!!OP%8_@.q<M9b.TtPR_O";"IK-)N$GoJ-k";"I]aM<tE.Y5cD,d#?hSb9H","Ih0f^7pMjF&<Muge\\E)Uoka9@";"IZ\'kp1ciNh3";"I&ZcYp_&[,";"I5J0sNE3,\']j/\'[:j[S<0Z7";"IB8rmu";"INMrtNouQ-e\"M[RJm^KqagS\">R7s=nYcIC","Iprg$2P56`TRLRX6e(";"I,:]D1+H(;LS:h?O";"I8,J+6";"I=c1h(_02hElou90";"Iq%?.-","IA+j";"I8pH0","I\\((PUn[Vs(Q]VeTMehP5=X^hJGnRXSLm";"IWgUO","IaIh$Pe_L.uIeAj<pHKU";"I^V6&:0k3i\'8$63s";"I4@V","I=G.","IYe`<-","Ig>O&","I9rA\"Mk4TZ8!(";"IK:3";"IK*=H0bhXX";"If_];n","IqFL<6E3_hii+N","I[:a2<@+hH";"IEkUjfdn";"IZ^V/!:,:WS,Xr1","Id<Iq(","Igih%D()M0!";"IOlaX9RjK\"mNKUqOY(;";"Ibi$OehN";"IBa-UQ,B","IY\'i,Hj4Xfm";"IF/+R$EG?7KnU:KRi#Lnt";"Ie?@`[";"IgN,F$";"I[sJIU#An","IoeF#n-S=P_ck_9Ks2>","I\"3a+","IBe_","I1HL)fQ$a1","I5<.sIgN?-[I)3-,\"^E.r";"I@r!","I/)1.l","IJ9b#X","Is2f*","I`)]@","IRs4XV%G_\'eW&B";"IlTl3,&0=k:;rb","IG1:>C@A[]T.=L@US.*","I<Nb2t\\X>";"IAK,27RG4F-mJg6eOsI","Ia0(;AAb?\'%AWG8=Wc2=Qq^rilYUc","Ik%l";"Iltc-W";"Ii!4B";"I/e9-M","I8gR]<";"I52cEYZYL";"IN5S%6*=C/:;$i([o/@V[t1$rQ7ip)nO(u";"I:2r:";"I6t8C4";"IlVi7","IQ:=!+BIeT3","I=u/\\@Q[f5p2D\\)ej2FQ\'#WK%";"IfRXdc";"IHAXL!G7";"IQmP\":","I_Q]RCNmud#4?l;kP\'g%\"";"I!)i_YWEJu","Ib4%,)";"I_srEBgGZ.q","Io&q>PkE]<J";"IUXZVK\'%,7_\"TP`&+c8\\O*+4RfgeV";"IBg<f","I>uCJ*","I(2V.2";"I9kK`$";"IInjK";"IWf-qc]5","I0iPnhZ0D?%","IY^R[,M4(\"0eYbtpe-?kn";"I`-Z[pQ;#","I(S/t","IjS3@^4Su","InO@9[CY)I!@m";"I^cl";"IkOjtZu1oWKqC$g&","I\"AObP2DnZ","ICD21";"IL!0\"l.PoiMDj%`^Ig_@","I^&kN=(\\4-";"IRV\"\'P";"IT\"YracKuq_0$0A*>s,g:k!(XfA2XQ&4g","Iefhmc+2Y5;t<0k3<Ff","I6erd5R.XV!GZIeDNGt\\","IAUq:hi8&`VJZ.$(b8k";"IguW=Zo-T(%&olq!6Y>","IS<\\H7pB";"In1PDb\"9_[!02";"IrmhL3lQYRIn1OXf=aBibfnmf9HqOn#+s$","IRWl=7","I!b.";"I-V\\N;i/oK]a^Yf=eZ;","I/+_tMtT>=RK\\ZD";"I[^_*","I\'bA$-]5";"Iio/T-bh3fd2mAcR6ds4M";"I](";"IR./9c>f*ff@m";"IZ2nS3>d*%\'YRZ%jl]Ih`j:6@%Tas?5!eTTEMp%u^g.FZe+7";"Im<UWYLX\"";"I:KGYm=4X\\ugIM,4+3UV","Iq?Cs","IU)`k!oI";"IT/W1rD0&(4","I8reUcnBRu<AViW","IYe^";"I#re$\\","II*U[";"IbYf`/$C9[&G_n","IqP^es2mF]n.tj;u";"ID6Jmj5$Z-";"I#%sq!mdO<saQ/Mi";"Iu>-iG<Bf!9Hj&mSinM";"I+C\'`k$E#X";"IY\\\"u4","I*4ts5";"I,O(t\\Jp.";"Ig7J]YJITVgK!9`D`Wu";"I5Oen","IP@Rc!%2G_2","IdhO\')6o?3Jj(","Iu>3","I(0G3`[YSe","I*N]XO:q[","I*;H.","Ir<\\\'bV>Tok98\'j";"Io\\;;S";"Im_\\#:hk\\ep";"IT@gM","I2s\\*\'4K";"I%b<g+*C<&_","I<EO>ZC`-Rqnc/`(","IN1c67cT9","IanS0\'M9k)2c.5e\'#(l5R0a5VW9\\/\"M";"IrO0","I:r-9b","IN3/=";"IJ<]4I16[<c>IZ!b0ndJ2Z!*L";"II)CQ";"IQD<JRpLH";"Ij2V9","IA5`p-_+uf(T#\\","I7BclocRr%QLb5";"IkAtNGIlGW#a,PfeGLdZ(9/jP*(I6l240J","I$(.\'u[lSHjTu<5,","IVp`+5#H1sukJ3","I;2=1";"I8U-%";"I!QI;$`nQ","IF-Jm","IQ5NeRpF";"IV_dDG","IKNPV\'k3/","I\\H\"i","IN@&WDX\";uQYR/kN$Yjk,","IL4-0p4jC:#((","Ij(";"IH5n3X/6[p;GVO","I@jeGE1R<";"IEt*e","Imbbjr","IB8]C/","In!MC^PZ";"I(;36<","I!qca:\\hVBXJ4`","IG@[mS","Ia#KYG","I!.boG";"IYXOF&C=U";"IXb8kV","I0pQE";"IaO$FMXI","IS*K.M[\\RQ";"IqF6m(kCpr^tbDMt,\\_*b5e;Y),D","I;WTP!PaYl%-\"s$o:-sd";"I@D]Z";"I[Gst","IeI4UV7D`acc*p","I(7b:","Ipr78";"I,EG$bdV@Vt","Iep4","Ias*,M";"I54F\\jjOc1SP-f8^","Im9IjHN:C(J%i\'=p%Q\']3>BN<QF\\Hj#,Z<_2I#3ig\\t+DT0RR";"IM1(aL,nH[\'X>as_uX:d7AHN#;9@)@\'AHg","IeW`sTt`#_kR,N?*h3:\'K\'2J<\\q\"(";"I`BKG","IeTp=_","Ikb[N-+:(8";"Iu<KbSX_u";"I8O,a","If##@";"IOpV","IU(\\iG.`H[i17_tq-K]=(Q-R@f+)?","I>l[U","I\\^WPSX]rY_G+$ZY","I\\**il*BfO(]\\EM2S9p=&e-.M*aF4EoYY3X#,]V!drue?B.r%!Zs.l>B*;\"e+I0EVJb*%U98*]81P64TW\\$NmkeHSPT2Zk";"IIQ_<f5DeaTT,\'\"Ml!?";"I^Ac0ma:11=WQ]Tpm\'o)f!NbJ[P@QJ9BN","IfT\\X_","In>DnuLjR2^uK@Y1H:)","I<*#71tF>^;P7]Cc-.8k\'ic&,&s\"9";"ITl[jl\'T\\+*-9";"IEUgN0";"I2^2)s","IZsB1>:O7P\'$$nca(9&b","ImKb=]Z[PPt\'\\seL*n-`i\"#]h-J(S`m.T","I=j>UG";"IeL3sDY\\#T\"";"I@UrNbk4.6s";"I64pgU";"IlS1&Gp7*r,","I9BuC$";"I[#K","I=!:GDkP\\95X?NJn,GS@in1?f<5+6QQ^XC";"IoH3O6#_h:G,#i";"IThEI`-(@Q1;16","I\"+/c","Igq-EAN7!i,l;l&","Ih#%9)Y3";"I+&P-";"IPR[g77l\\A1","IK\\Uar";"I+?\\tWP+F]","IuB4`]ROLcD,Cn!jXm%N";"Ikh#+G","IR]@d";"I8(C2/4L[";"IuY3J";"IQhI1","I:XJ3(L3Q:#DfJP-S(_sS$$5`7I2";"IqIRQR\\W]]R&nt","IJAl`9";"ItBjuX7\\386I(*d)K$hUZllrP\\F@\"-3HI3","I:m3C)/A>j<O%^;(BE5","I0$/\'8TChQSHtWNMLOD2q%(g0kjj!6MF@","IqVl=";"Ik)j$:%TQbkDhtk9QE<X=-cBebF#?ZU6abA*omG","Ib._j<CG2-6-Ot";"I=84`ZTo","I4sVg\"\"8HVaW45u","IdZm=4i&_0";"I2k%$$mf-","I>$R";"I0k!n*osReT$Sd","I5g$aiZLS^T=5";"I.2&B","Ik-3g`","Im0WX<P[DhFSQ.C8frCnS";"I1\\Q]R(;,gdMYF\"dFV7)";"IomH&R24m","IM1\\T0[?LXSYP*U7pk_^j";"It>ssjp%e+n","I5fF.G_GR","I9pgaf/;rTPbZN";"I[&IV)ReK6o;L8=HLn*","IXU70Vqn3","ILhfP]\'$6N6";"IgEr>K0W`**S3F_";"I/3\\M:","IcMUP8\\DpF-";"I:\"=lb)@Ia#lLC:kmqb,K\\-!^TpiJ1plo+";"I]RJX$E)mRq#<.8sAY#6DS?92,CfLs\'Qrp";"IPPmc";"IPK-;j","I[YH0";"I5Lb;gXrRr_.iMBp`gV";"Isg&k5>*e3";"I\'Jm","I0FBVaGuBhNI<r";"Ib0nKM1if]eTf3N@*^^u";"IPZ((;tOg0","IFN%5I\\p4b`hPbGO./0PW-`3Z\'2>W";"I@J59B\"IS";"Imcl";"I,G\"G","I0O)aB";"I#UDICjj","I8i`eSJT";"I`^Wd8ZZa+p7G,OZ09h)C28";"I1*Nf","IHoqIO\'n,f";"I54V^un-\'A<_Yd","I,\'^9","I>r;6E,B#","I%_etcF(e56nO6:*.>g^PZ$+!tGYI/EI?M","Ij>\'ZZD2","I!)ae","IpLnic</<Y?;L^3)";"I`>Cg^._*Ii)M7`&U*t27W:GjoI+a;R$Og","IIa<7","IkFj))CL[a3Q?V","I8BH)`qXQ";"If,o(C","IqlmV";"I4\'AT\\/*Wbb0JercWeFe";"IAn2/IJ4+d0K,9oBF-QME#X9Ti%6KYbO`]";"IqiqgP4KG";"I[JGT1!]OFqCL=sHbY8YVdNm<j_uU>P`3","I6_s1S";"INRJ]HX,=Uc^@h4&!OM3";"I$FB!7aRfQ#BSRAT","IYu^&O7BP8","Ih7!-(u]h9nB]_L^-m-3BcR$rI7=n@tTmU";"I7\"nb5BJSE;","I`8R-d5bS","I49O#*jbS";"IgIMW";"I9_VXr";"I&?WUr","I,OfaH(l([fQBI","I7s.qH$Bm";"IV1:d!cN-\\OSP1mfT1#._<#DPRqo2r8@3","I@(/=9","IIrg2Np%kC";"I\\_;J","I1^`N,nPfS0cY/A#XEe5*=&DKNZHKOcom","I!Bc","Ic16`lL\"Yg7a&[&Wst8<(/<A5sCC)";"Ic_m-J8o(_\"OLj","IPbb]f","I)K2\\B","Iep*:","IWbV";"IKcpG","I\\o\"\'I","IZu:o0>K\'H/Tc";"I.B2aN","I^)!!`H=$?QqI\'";"IlL_L<Rc\\`XXse_c:e\'2j";"It4Y@<X\"$G,njNW+]3+n^0n1r]UUQ";"I\"]R=9Yt7c!","IYqK2","I,t(","I2@r,IFkr7$";"IE\"BLmlG\\","I=MK(fpZpSTpZLgS$Ua3M","I=)[A]6M>^]";"IgC5m!";"I!i26d";"IupD.L";"I-Sbjpq!n\"<QBs\\aZ$^0n\";BUR_6D!Lcm","I.iXXF","I&$(S*_/Wd","I]026>`[N";"I,-L","IRB#4`";"Ik#.O","I*1Q9d","IPX2jFIU\"T!SJ8AEEPj/E","I;h)p","I/\'[","IiX]*]Fu[n","IA?4BU#4EhD8Fh+","I&X%I","ILu4H4(m9,InTrkr$nm=";"IUZSFokfdI*P_fp?&V`","IQ%ZH0";"I!u%i";"IMoY[4mjP;eOOO","IrO=[";"I7)Rf.";"I\"Wb";"I1)*&\"";"I*T";"IW*aalom";"IC@)r%&37";"IX]O7ftN","Iq+","IW<8Qn";"IXLS";"IW>6M","I^tDK5Na-";"I.ueSd","IOaKMq","Iq]j5ddGG","IqsRrDCAe","IK$CIe@m";"IbWcSO:Rj\"0","IC/)E\'";"IkL7Wb+VM1(Web75","I1;D3._O","IFWRR";"IS79U@Wnpi\'q+";"IqN!=`GB7Uk";"Id>Vj\'DM\\G+=`]M+";"IFiDc","Is!8/VWk";"IVr*lW$)W$\"UPfDFdaff2Tk.*UCCML9JE";"IBPf9SNb/8Dm80YG","I6k\"+pnouQtZhru.>MUq","IOi5<KncM`","I+Wge";"I_DML8nkDECW.>pE";"Ihaf%\\Q29J\\2rQ_!/e(kGXDqX^Mg]HZe#>","IQ+R\"";"I10/Kq9\'-,IMR","I]98qlZI\"1(65?6o<_iImS?F";"I<hs[l4[`sV\\XB6W>/0s5";"IHGue","IeiAD=/Z";"I`[:dJsb9#,WD";"ID9Ilk](*+l`m=*^Gg1:\"iFfO[KY2VhIQj\\q\'pAW)$(J";"IsqKi","ICjE\\V+la,<","IT5>f&/F5sV+8f";"ICRNHK\\hWt\'NY","IIYqM<0<3Wn_sf$3Fn,if@ti!KAR&","I(fmP\"[=Pr,,:R([!T(I2/[`mT9_#cR`f,";"IQ]>Kr@&VgOq71\\";"INO;";"IHa_!o","Ir!7.<T<prXn)oa)[/L";"Io5^G";"IfdCo2W4fU";"I_F\"lsm<j*Fhu9","I*As85";"IuBGV","Ip\'WY","IB/^5";"Io]lCY+Q(V8=lf","IB6Uc3OWljH%6loiKpF","Ii<d<)ll_Y0";"ID2Mbq","I\\H<640P^%JZ.0+F]IN9:GsqZcY8+s\\\"0";"ICK5G._]`h&lF]tWVWc(","IF=X)H";"I_lI(!jD(,FWRDDHOfn[eqHGC","I`%Am","In9*r,,m:V";"Ir,B\';0&%+C","IoUEOC";"I.#mKk$2\'\"7";"I=G?cgqgA>","Iat(\\";"I#kc/T[iXg-lR+Wn>KlfYk0#6<jEp3/Jm#";"Ij[;@1\'<O","IT[@Q^U\"9/X","I=!!/%blh5n^\'8h1\'[";"I<l8>uI:\\0n!&ffF2X.";"Ih49\"a_-:";"I$:-d";"I68,r","Idi]2";"I#nFIu,#gs4^oi@*od!HMH7X!q`=2C9Z+nDjKlmHesHAPq8@%3,]L.?/W**\\$OH\\2R9_Wj$[o5>$L)rp:GS%M$%!XK\'4(\"4U2gIPtAADZ";"Idu>]H";"I+qgt;Pm\"J.\"rJJaET7=/95:YI.lo","I%4N2hn:lA9[H5VPP0CU[";"ITD@,MoE]";"Id]eIRYt","IgGde!l[","Io/@h77Y]J<Hs;9H","I<edR";"IKO(R<","IlZHXB","I=;AmtI+8OV>1<Za]\"a";"I$S6`\\","IJ(b>^6-<sq.T","It-8>O[mj";"I#DXa^]+H\"","IKZ2)&";"IXSXFjfOOJ<@N%","IeRaVPC.3DMohX/>]=g";"I59SS","Ic8fq","Icr<";"IR8$\'r<E";"ItrPUL`Y2G>SudX","IqfU7C9Le";"I1N+(D5FuT<k/\'GNIAPrd8ir<`SSIolj!R";"IY6qns","I9j:9&tBGDGRRL\"a%Zp$%*ek+K:gW\'>uQY","II7fM9OhG7M0]Vp04D1";"Is@-/%_b-<u`8DNfd*\\Y)","Ia4rIMJrWQnTnJ<";"I.:Ia<^UV";"Id>`[UaF%)[Vt","I-(^I2Hcoq!QLe";"INl(P8`W?#/\\$?j:kE!)D","IKi-prLSN","I<4oqd4?-=!","IQ*C$GkI@,ADsU<","It6\'V\"plT3","I@mpX?o1*Jo","ISH&8bgU[","I*LZelN!cX%_tC`","I-m0\'P1V#@]d.POe";"Imq_\\q","I4H(m0l!par","I#kQq14b@*D";"Ighmr:NDgX";"ItEUe","I@csYAmus";"Il^=9mG&/V/H:%gal530+]0S>8L\"dsRb\'C","I.HM_^uAYiU","I<0mKbM;n8Qr23]e%_D1\"","I:f\\XqVgZ6j","I-[98kI`bfLJpf","IX,3O";"InYrDj\\k\'ZO";"I_1,-6","I(M]G^jW<HA94WV*r_>?hUM_jLJ^\\","I[)dE","I[&:nhKijnS","IR[\'gp\\:DRq";"I*oc7","ICZ/Z\"";"IP%KEb";"I5COY.","IuNkkMVH^Hc";"I1*DUDko+]*S33U\\<;i;;a-\'D7d_<[p&,";"Ir*TYX)G0","Iq5.X]+k*\'","I]_A*","IR)j7=r&1\\$6@\\O2SZ[\"HSIcT2:nkgd6Z";"IIGi8","IN)(uTN-f%p1,\'bUmNCXLA0","I,HJ","I137-#";"IW5nP.","ITFb[n","I*In)dGd`Y,<I6s","I@jSpOSL%aH","I_BTpqSk","IgcQqVDYZ";"Ir7jiE\\Z;N80B:+an+]SeC[mi57O6";"I\"qhpJ%9C","I-cJSeP0u";"Im8","I%Xa`e","IfFP8?jO^Gj","IaXLY:K@c","I\\;]o@Q@-\';QGi","IrSL?MK7";"IDRiIrR![ZC]<Ad6`2?0";"IX*,\"","IpoP,VMJhG(;P<95TA&";"I*e8g:UH)3","ItKr,&C+-1","I5&o*2M+";"IG7","I9uP3[FRo","Ib%l;E","I&*E`!","Ib\'m\\,t@","IKErFG.Rdt";"IZEIcg";"IOs89","ID3k-uH)aR:+X\"","Ib`T.1","I$dN8R";"I:Wr3N","I[0mj%\"o06nd1\'n5Q?+AcM6UE891\\";"IKWSAL","IAhkZu","Il;$Hj8R7H\\","ICblK22%QGG","I^e)!&UQh";"I*N>9c-Y2o","IQRf2YGb;3TI#%","I()*g";"Im@`1e4^s;c";"IY@.=(hi.*\"aU&4SV[>-[!\\D^O2l[;H0pG";"Ik%@h3G7","IfVlQ/EW9","I\'/3d","IhJC\"","I6XN0V";"Ia2]P8fM8ro";"IikQ";"I&D8lsW\\l3kO0)&3P_6%";"IMmIS";"I65(k:7ho";"IaA?0";"IIQb;t","IObX7h\\P^L!,^us]\"uNR7sW%ffU)UN";"IpDCLf-abq2+s<^!jj","I%`1`04H*R";"Im+)63-:nt\'\\$i]ZD=oU";"IT<Z;LBcY6_eft","IHQ6","In<HGtQn?p$Mp9-";"I0]+hFoA=ON,\'lF@P,","IFb8\'eIAc86Yt";"I7\"3<>","I0Ik_:+s+b(ltg>>c>k";"IgcI","I]:44>06##6IUF","I\'_2J`+WG-J\'gem%T\'u+<qM$H:^H#Ek\'5A","IWJ!Sm","IZCT?sSs]r\\","I<X_F","IABQMeC;lC";"IcQ`mLedO","IBf_t","I4-C","IV<4g?$o]N","IC/.;\'tN";"IUI^P:L8#+ec^kiJ","I1!gCW\'6k^cfRQ:","In*>","IfB]ERNbHYuMZ";"I/rC8\\";"ID2)\"5";"Ik*Jh","I\'T:Z$","IqHq80>R`X!";"Ic+j8_>=71m@%n\'L";"I&VL";"ITOOLGR!/9Ao!85?[c?i";"I[k%=\"","Ik<]%","Ir.aUf[R`R-Liqoj>rZ]fr*R(_g+fO-S#b7qfm","I5=7","IH[sR_T@23oko86XudP","I$`n%5","I#4[g!t;f^Ygj0Z#Eg>!","I+q%_J","INdc/#5%;`;<jR64";"I-%SA&E`F`g/@,gJ","I+\"Ki";"IV_];;@)SO0R,N";"IDYiblP=A?EUS?QM\"3$","I11X+9.$c[=o$c(@e6-J^rOul0H]\\Kl";"Ig+ra5B>/","IOM2ra*aU";"I-V(,>Nd<4[O\'9NcJN>]\'";"I;R2/)";"I^g*Blf*$c#";"IS^%I";"IdXSMg^R";"Ip=Ep/!5Ka=;Dr\"t9\"Y2+FpbotB5f^";"I4$notsZK";"Id\\O&","I[1r?d=tmdMnEI";"I<*9KAML^";"IoXdJ8";"I9Yd$I.q:6","IkK=!qC(Ma@\'g.dSS/YMC/-P>Br*@U=WRW";"Ik+mG\"b\":DG4g";"IM%Ealg:(PI;[";"Ip2D4VX,s+";"IrO[h8f/\'";"I0^&%RMR","IG-u","IJ5gGbcHLcV>k0";"IZ@)@";"IubIt?`t:Q","I#je","I2q@$;","It`Da";"I@.UF`)o_T9jc)!pE%p";"I6=\\<","Ip%o8";"IiPOu/9VO[U";"IE9_UN\\TT>VsX_`*rNkf","IG=<+dLTVd+7Be)";"I`U3&?";"IY^a&H8+Itf10";"IlO<&","IUtI";"Ib2Y<!","I/Jn1";"I\'ub`%<T","IY\"TEFY4^g=l)/";"I8u3i";"IgcZJ<FKjLMEZ1?@Dl&","I5)fEtOIFtE","I1CNXG\\,.$s[O>mA#^ad7hN","I\"MYkgVVN\'d[4-";"Ir=GZcmB0L+8.t[";"I]5_t5EJpP&rk=!7","Ir;)C@pD";"IAb%E";"I+CZg4l`hB","I!7>g=";"I]`I]pn/.4Eak","I\".t]";"IjLmNBX4tVkQ^gPt^(H_?Q&=5!2P6f3X3","I/Z.J";"IH&(";"I(&LiCE/WOa:eCpf-O";"I_DV";"ISV:>N","IYJA:2","Ihr#9Ptgj)bH^)WY","I7E$HD!j/#5^T-R%!/Ik%B@","IaG_!n_!ianI8p!`uD\\G8b7mRB:anZpSAt","IeSMR)","I^1DaM","I:$TV;2\"u$i%Ol9iGf7+IEs7I1P3g<.9OW","IS/\'J1";"IcZrBYFV;","Ikj:WT*)XL3^SN`Lll_","I1hZ/t(2-Ts_nf%lDJ\\l0";"If]d=a&_&V?,V.","I>uioHZES!AO5C:i>]=boa+]a\'`MG%9lr9U?VI\"\'>hK-lJ0<\'i;[n@$N^+0$nPeU!i*R1_W\'9W<oaVr2F=mT3$NS!Ho@bs\'C";"IL.Yp^c7(-&/G<j%E4iW";"I:f*`?N,^Z]^+";"I@&ijli(L","IuX0s)";"IV:GC";"IrO%m","IC\\EneWgI]HY-p6\'\\l:XLIC\\;CBP1\"q","I0:)oqu_t","Ia$&PsiWI!","IbGhFtMC>9D","I6QVW@";"Ie;Oh$II$\'","I),c","ItEQ]@";"I$;N%#`,sU\'","IOKn*^";"IPdM#0","IT3c8","I-ler","ID^1,=Cu/\")\\ofe$D)N33";"ImCV-u^CYk%7M7^Q(n\"";"IJ5.%u\\#&7Y>T","I<81]G";"I&^HTE:,/H7iK";"I`LO$H","IU^Aq>hcGQXeOC","IPYEUE:!iM","I`E<mWaa<%KWfAU)!5WF";"IE;A","Iun#b`/#25\"m93A\\Z7k","Im@7(rOG$jA","IhXFC","IB0ps/","Ih5(jb\"2p%5";"I=X35EaEF\\!Q,3\"H\\u?8";"I4T2Ol[hWt";"IL:1_.T#^X&5crl3HqfG,JrHm0tJuGR%O";"I!%d`[5[U6epD","I@Sg","Ip$b0","It!(u(","IPpjl","I[5UVAiVE","IPqAA=","Ifd77L";"I5(dVS(mKe0_\"2k`","IH#6p7oSqYH^*#@=U5l_R\"T^3nL$Q^&WVU=m^Z","I%Jl++","I_F!@bpa0lG";"I4n_HL#\"]iX*E","IFA+\\E";"Isr/C+hFK=","ICs.[em?G";"I#(5ahK?FTOEona:64K";"IloZ";"IqJA","Ila8?=gTq\"+","IV]eQss86s0","I$1?%";"I8RE>2","I$V?SZKe#oF_+X?&OWHrWk1N]";"I<_D0-C_8g","I_u62","IPOjn";"I%Xt-o";"I5^d4_cQo","I,Le0\'lI&[P";"I<*b@&P&e","IPu\'G8","Iaqg0?U\'p","I->5","I=KFKq<h>uZdb%";"I:-*iN5L[3`","I>^5R=W7_2^4U.-f4^>";"I@02.Bg\'n","Im^8Tf","Ih@5*:","IG,0L:D/(\'V`3","I1_lr,","I[2l&pQ$t2&";"IFb-J";"IUB$O!fp=","I]Ph^]r[T\"FZLT>YUpl","I>9.]d","I-.\"kQ((","ID3YQfSa^K/--\'VUV*hS","I`&r:","I_W7,2","I.87dnZgN","I*]X#";"IEe6Z[DRlj","IPga";"I-=5%_n+25).68A/";"ILeLHi";"I!.0_V";"I/Gqq";"IJOi";"IeR_FN","I9u\\3D\"IDd","Ik).n","IMgFQZ;d_!Ii<LVOg\"&";"Ik.gZ";"IU14Ys","Iru$g`";"IF^aMK[J0UgFWp)#\\dr1n^mCPrs8.Ri\"dE","I6\\!>QaN#2I>a&I","I&V9+a","Ia(_dZ*b@gP[9.At!Wl";"IYMO0";"IEEpLosYJCJ8/t9uUD.@8,>&)";"Id?MB[+n_HFG4\'k>MauX";"I1+mJ08mE>[p!Yp","I!5Q)","Io?Uo+4K";"Ia4K2j9>\'OBK<5u9^:\'%MEQp.","Ip%Hf0G$6","Is4,iA","Ij=I\"U=(";"IqlIZ4","I@L\"]Oja<","IE0R)d";"I7(Mqc","I-2e0s<Jf4i/HTr>^#s+/","Iq4&%XdRbM)ts8";"IA\'DW0pI\">","IT%!";"IScAS)","I\'q>]","IVO0\")","IhTA_VP(/","IitomD*o=";"I2^IJ";"I5eK";"IPJta[rqh";"Ir;k5W4pK5[9-@>\\Ko";"Iqf&!)","I=I343iU%5Hc=.","Ic6%","IGI&";"I/F\'h@AhNNI00$K/\\Co*Use!-&1AEKlA9:";"I\'8.>M#m=fuSZTq=lVQ;b";"I\'-e","ItMo2i2$u7PXP6)k[6X7B_m74!@D:P";"I65k_\'sO(lC7gbWF\"pl";"IfeBEoQ\";L2BMK[rZ1O?-6,","IH=;O_1?L","Io,\\";"IM);","I\'?4i4";"If=WB","I1#J=7cKG1@*(W4<UX]","In2P[@8^>)";"II:ne";"IF<trG";"I0\\n6urZS","IdYHP-28";"I[d)il";"I0Gp`T","I\'B+L6&il$:";"IDK3^AZB%\'%K(\\SD<3c#Y;K`Bpfm";"Iu\'@WB";"I;`ZW","ItN*";"I6Z","IgJcn,!(","IT3N#?@)>","IFdr`1","ID0h7^PODl.g:%&","I-Hn","I.IQ\\iipC","I/J_l\'=(";"IEt#&q43&","I&\"gX%","IYEmG#Qphk$-Q(ls:E)?a4!8!jG&Et#RH0";"I.^ei0MG%gT-:LI5mJl";"Ic]f!EL!4Z","IGXm!+","I]7\"O";"I\"U_<]JpQ";"I;\'k3TGAc4P","ImX6";"I*1Q=bCQqs(F6pr+Ni912<$@6arXOi@/ji";"I]kY(7";"IYkf5=XSU]L","Il9^;";"I#3L";"Il#tQjH20","I8B5cY","Ia(pM;+c";"I*guJZ";"IJ@AsuMWn!cJet";"IX?VZC","IMC\"V+1L2acl9X3pp@aR","I+C;mHH:R`.2a<?K@e<T<(n?9,D..DGLd";"IPsZe\"D\',)ua=WU?6WGdGR!Z`rV!aiS5^(91u=U!_4KnND+1`H)0\'08W>lF[PQ94";"Iagnd]cm","I5n#ZV=2.8!r^&";"IQ-:0Q%Tr!>qbt2q5B)n\\`^St&1<_[*!oHhk1`Lu*GJF5JSKr^)(^Fg:GW8s4:8%d3;<=\'r($/Ge,q$s,#3gE/c6tBqS.;0QN1kVFu7","Io@He\'$>ijRU@jZSjS-=ruCu@c6XRqlYt";"I>&g!*","Ip(YAk","I*%/","Ir;g6n;tEj.m8";"I\'L]R>T0Rc";"ITTn]K%H?u2.$9\'","I%^`2;[7+jPKf0","I@ubji";"IIaH","IaHM8ubk3\'bZS.)GV:E,<9X%p.n)r=be=","IR(\\!$","IF/U/`H7+","IIBOP,t%FpE%8L6&r*f\\RNAB\')r=K:#t*MVL:XKQ*g@,7+.BdTaVloN\"Ft<o,J%]0[\\g@,=\"R?s)lS*2AZi>HjSE;7WA;_QppNRb[*5A%ED6XV","I^ehbT@gFgmt@","I<m_2/#;lNl(9=<W";"Iu$B$Q";"IsSe","I:RslOsNZ:Udn2SNrNaMZ68A#9lL-jb7>`u^\"6GHLsM5","I\\$I%";"IIU\\","ItO,-,","IDm+j";"ILrTms","I<F&;LYB`3";"I@pl6d%<ll";"I2i#5*";"I\\CJE5","I8Oguqm\'.=","ICYkBgO$k\\\'J?NTpg^[=V";"I`4t)7HaU","IT!4E:^(A71r7:9;Ocln";"Ia7[48HunI.i).-Rj[rF#";"Ig&EM\\";"I*#<hVaDtKq&T=IV0C?i","IjBa";"I\"OK1&]RU","IsCMXl4l`>qS%U^[u7","I%8%5=`s6","Iq\"4+U<0N","IU>RA";"INO4&qTbNI34VrZ<","Ih^9pK59T00%.]%[#F";"IA[\'\\qSCm/?\\6\\:Q]lOB";"I\\*saT";"I[>p=Wct","I6ofOd","ISq-9h","I[A4","IMrL5O;3@!5in0d!RJVI:tTu*qaB74k@fM";"IiTX-B";"IBHfM(Z!";"I!l(X!","IHnHtKM9lG,\'QDh","I0X@BN[c";"I%]o0*YisA4B5.XpI/a";"I4^7Sm$GfkLCs\'(/@.Rd-OIIm8#jREV9D","ICp?Z3,rQ@";"Ig$+%";"I0/IF1.I^;;Dc)F3&lc#T","I(++3Y","I.Q<&pN1k","I//Wt8","II%uc,b+B+3:-ViT\\`E7","IWhZ9[Qos5!U.<:U5L","IFj=-<@J50Re=F!3QLAn\\>T+\"$flN`VFA(";"I$Dhpe\"8nf";"In>,]IVDA=Jj5","I]_B.\"4P%U","I,1XS\'b!pWS";"Ia_]+[Wlb:\"`3l@Nqc^";"ITdP6^@Qd";"I&UCR/+s.j<:19;@","I<a\"s,#5+$[%FQ","IQ<rK","IaaZ!!dGtp";"IY+V=]U`U-MB@DQ_>b8n##B","I,A*jS&HL";"Icsh=gTX^Ta";"Ij`+DMbAdYO";"IV+I\".ETp;K\"*/,";"IZ[9X","IR=_KPF<P","I9cJo:RKU]\\rPY\"6A^B1!@?<TWl,fNn:E";"I.1o6\\YI";"I%#4,CA^qWeB0H<VognNo*E","I[9Rl&bXN[tdb\'","I]9o(\\TB2ti(r)/7\\)41D%`E42j_D1(n]";"IXRt3";"I,Jl@<e;[u)kE\'","I;3TLl8--KudI^)n+tOq!Hbi^ujFa","IT#;nk";"It4`CHnFA#";"I7jQ`.";"InXNe+Qu","I.NEaS";"I/%W6HE#oOPqu@nL1K?\'&KHBl!i$Mo%kK<","I2r,ks";"IC6g6+#=SHqf5+Gk7N@j","I!(","I<j2QufI[bY=$=1NN(E","I^JuST/F_F=EjqqrQ40s";"IV3@aO98\\hVE;E2\'CWZ/4q73dF;uTt]k)c1J7;%,TeHjHI_^9p3b_l-2rnO6.9aUN1#u^O7uWoM+f26d+J%l3@";"ImI\'G9k\"RgEZcHid\"ei(%";"I.T\\mTjBb";"IB0CVMbCVhA","I!Wl2AdYB","IE74CfhiD","IYNJIK8q+","IaK@u?";"IC$#%KcNC";"IAXA_*";"Is79N$Hf&FOGj887l[","I9\"Z","I0:_:r[:D","IY&iP";"I$rDg","I4/YH";"I$KP#=hplq<[4RN,Zp[IqDD26S\\2pD!q+";"I6druV//q";"Isoc_","I`(,C`nMhoq@(M";"It-XE.+d)lFQ]6pcO)\'Pj_+GLH**c13aD";"I>)[?i";"If\"+=cPGFS#";"ILE\\D&GH+";"IY_0p";"I+I(\\:L\\,Ul2m7";"IG9F1]5L","IiIM","I&hT";"I=j%b";"I4.K!&u-(\'9GTFUf+E\"`l\'m$5\\RTNBn@]>_HMhF";"IdI-\\c[-ZI:sOtJ(";"I=U-%=","IKSO=NuXg\'m+3Y*(`4M_";"IX1o2j";"IO\\TsIZ8Y","In8.EX","IoUn*L!=";"I-3VuM=!J8f<N\\#.\"U\"qV8%h_0l:KXIlg(","IDZfGI4GHk","IWdAJa:Nj";"I2M%","Iuo@GY*9?WdC9url@I","I[N;T\'Sk,\"k[%jcnRu=n!X+bcc4smH0*MB";"IgeAs#GA^";"I_!.T","I&PB[(oM[>sO=.U*";"I\"^U<";"I.a&E7","I#s<`\\","Ic>&Jg";"IUC7H1";"I9l:0","I_Q7","II-EDC","I1^EYmfth?3Ek8qmUWJXu-Lo";"I]_-jX^HgI>$tt2p!uo2rr;]/,uOY4=\\OL";"I*i_s[$C#[s";"I1n<]CiFqmTFbpI?o&U";"IOV3^[TcV";"I4/V;XTR7";"I,Hm.Z";"IB>FRFf7b","I#q`5";"IO7]j2","If2PkV;L0\'","Im9<t(!Sf[2791&)9B","I:c6AhBB`4li+lj";"I/,LV`D5tV_";"IDsItE9qX%gL0QZ[uj)6MjTBY2<PCF[gp3","I_%EJ(T5`";"I&DS]","I<=:2O\\+^7kk_H";"I7Y";"I$lPT$.u","Iq=U=m";"I!d$_BVm","IFm%Vj","IQ.h%fF_k","IH#.4U9)\\)hH+jd","IJJH[$+YWLXkQu4V","If(jEB";"I2])6>","IC\'Jp6","IAY,Nc_+uc<\\(nF\\l:K?";"IQ0O+UP]#@@@Y:P.dZb*F(MWY8u.G?oC.S";"I$P^a/","I:\'lbR9la";"IAOdk","ITpr$a]iH]2!9Y7)","IfA_:Bt.sc","I`(AG54T,jDT1;@cVm";"IBRV";"IU^\'laB8FY^G&dj@\'mYAUfq_2]0ND*?1\\","Ia#@1_aB";"IO9MK","I8C\\q(FcTu";"I@@AqN";"I7mV#C\"&<gui-d0+KDJ?";"ILSE];","Ii*C7?j%d=r","I5d7^(jW-idQ8LW","I=X<ur/ad";"ITR$d*u8*t=XquJg:aShPJ:)Z=W6:Q%s2";"Ir,=9#eetQ<DW!Q0HCl(NbfYgAP!?&eq?5_4","IFWXc1^(f>3oI","I*lQFZ0W-5g;3Wc/lXTRX_P.aD`\\K","I2O&N_S@fV,a%[D-","IUWa43";"I[YqT","IFEFBY";"ILVqZAA>!a";"IggF\"i<tcJa:^X;j","IZ=!/aI4gN","IEkrBX74co+7ZhG2;T?dChp-K","IS]ouJ9bYUE";"IFZ%4o)n6l";"ITmR%","I\\.`fOr?1%[\'3tgjk0","IhEdZk#\"5Z,7YG?Os2";"I13M56","I_X#";"I,XqZ";"I-eA","I_Celsr!+\\","I6mi_@.QSN)/SPAiqR","I)>TfKY)U5p6Sj=]j5!)jrXd/]qZsSD,D","IeTY,j";"I(g^&","IZ<)BsS`K4;I\"*\\!kFIa!EYj)Q(q]j5a+J","I6c#upDkU`;a!9F7-Nh5bT7","I%r9h$A`p]bsAo2fBm$9h:T","I^NVdT!^G*)K+F";"IV\'J<9NY\"3m^o/;60hq";"IF8Z)`!RMKH*=]","I-:8:bJt$5m";"IhN1NCI:]ip6d*","Im\"3\"","I#(Ocj#mV","I,G9W[;R\"<EDCP8Pt@";"I_\\G2#jA6#4G\"*";"I5)Z%Mgi7]L","I2qGh+nD.KS%t##";"Imkqr";"IB,q*`[pB","I8dV";"IQ*q\"+bts43LiCl";"IS[]\\EL7^";"IBJV";"I-lW8%e[2k78$n-H\'LMp8s#@a!92p9\\&VJ","I9\\`eI";"IJgGAC,c8I<HFn8Lf-*XGJc5/Bc;6X?cfm5)+pa#t``sV#KNA2+;bR/DE2@e4","I`W8G";"ICr\";`","ItAd/;Vt","I=Uk[H";"IEd0_m_p=dm";"IYXau*q2Eo`b5t[Ba>84!;3%4!R8PinZR95^aQ]HhcTj@&$m*RTKc_]8H]&1nPf*F8dW_iU";"I+R$f","IK$-I\'q;X@n&,";"I>bF/@-Ki#";"Iqbh7<@1\"BgS8\'tOV=Wl","IUga<","IP,`o@","I0;\'","I8fJ7","I:B=Q,fSm","I<772=KO#F4nQ#Km[>(&u8@K8u7^@";"Ich4_$";"IihW4_Lj,9+$LQiD4-=Ac";"I.J,ad","I_?qcTo&mop7bq\'%i/Fc6N<&";"Ic6>4*Q-Wfd";"INugo*";"IHk8Zgn_T#h%,;<+ai\\b<-VJM34bH";"Ig^@;%1^0Q","IL)&ILY(<:","Isdm[","I-,Yn=","IlY=T#SOY_KMcl\"B","I&1A&k$AkMiUgD0S";"IJ2@";"I\\8%X<\\Ns5l`lj<2_cN";"Ilo+";"IE<`I.`d","IKk<lQqAHK#@I";"Ij3$cPV&c`/m&O4hQ^h","Ignr1","IH1>Y$$gJ+UF@","IcEt<[^SLQ0d@+";"I1)s","If[7h_Nfu","IN;$Wh","I\"H!V_","IdPPbT8WX,+#gB0";"Io+(A=[MO_%Z7","IC*c8X";"IIsHXq,@$\\","IqOZI\'-?]m*[jSFm/E21Xto5^ass1@6g\"P","IQ7GVIZ!";"I\\n=O";"IRJG@G,B","IcXIWTb,Rs>a(&5Q%6Ekt=^kQ_nR\'>6I$I","IQ_hTG/`n7?r];iOlL#S1j#1Vicc\'ql^5b";"IVBT3\'nKYe6]c:\"3","IH6Eqba`bhV","I;aY4QldI]t";"I\"nZO@";"I*\'mCP";"IuOVcui9<lg]oegj`a0_N:\"1HZIN\\T`J6t";"IS<UF(cu_j4^t#%)$hf>?.RGUVVH+K$0](";"ITi(U^","I>oIK(";"I;Xo#A","IUDB";"IOLN<=","IG(_eJ","IOA&Z22d7+","IJI?Ou=K7WUV>6*?\"pHY","I\"EZ!]";"IUL\"shVe_JX>N0e";"Ia^MU:k8Q-","I2aRptg=3:D_@sShPfGIQeB/Wh17[\\qN$V";"I&T^L2Z-\'7\'","I;Q^+";"I1)cDRH:$";"I/l0FIFccn)7[2`_cuQ#";"I/hY%3g\\3\"";"I(WItT*IDK+k>^=_0S)";"Ibts+^Akq\'q9&Fh;A.h%";"IG%,Yl","It0*r4;LCraDkD9","Ic0Ee";"I=*#N,";"IYa?\'","I;4](","IA/9:X]inl\"";"Iq\"mDS";"INO\"+^&\\Rpc[o";"IB[l447#ePq!B4PA4[","Ir.`_JqZ";"IJRFj&G&E>[B:#ciq]`1([,Zi[X!L";"I;55bo6CH";"Ij!-O";"I^Y$af";"IgAYgT";"I5,R](k3[o5A=6)Mu=6b4EoW_An?B";"IoE7PlWqYQ>E.6","IbL)]-XK6iE:(2pue(";"ILdge2s274XOlS","Iu7";"I`$nu@(bVIV!t+JJ]GA`5.n?CgFFYU!u7";"I7H!n)#FT*l=:l1.K<&*`NO]pZ\\d!@#WD","I@nkO75XW:h";"ItqM<";"Ir6CHq","IFXJ<.j!#o)LV0","IglQR","IFbXq(4go:8>jh";"I4iOG";"IgsmG.a=gY";"I]\\]R:4+Df+/f.:gu.V*";"I:8q1","Igco\\uaX9N][[ZSs<Q4";"I;tu1o";"IXXTl)C4?R","IK$ddF.sB1R\'g`\'K,Z^0";"Ip+oU>!(","Icd8Nmia#]2","IbrgPN*kYubhlbDiL`4_","I5VPq.iq>";"I4lQjK";"I1\"6E;";"If\'LJc*PR5u.NV68#Hol","I:AV^;9/PV>-9";"Ih!F0?qZ";"I\"<Fe.";"I\\18?C.g\'";"I:9TTu\"W)jF-e\"$Z,$3";"I:XYPj";"I#k$f.b**&8";"I6\\O7Nn^aq";"I\'a1S#f,N)o,gF;m","IoY/2rB/B@","I@D?Q","I-plGYsO4c^";"I\"#>kf9\"f[f,Xi1F>u","I^\\R","I=Z>O@C[cAWRbqOTF]$","ISG&3BM4=4PZq.(:kaZrpYW[%qrH1","I>auk","Irn\\rcB8";"I.gg]0ea)G?P_g","In]3*bU2KAt2Js","IBepq\'go","IVY\'lb$q2Yq7uC.%=\"9#%jcmO/IEj@S=5";"IB\'s\'lHCjYhKDun","I@.=6,Ud+P8k[rG","Id[$Hnj4SM#eJn","I9J-C2`7G9pX+jk\'*<#!V5D1%gqhG","I=Ki","IFW9/^_2P","IhL)KSE1.q","I0kqtso4HBYJSuh";"If_4J";"IKoJp","I>sRC";"I`iEQ_GJX%IHmpg;2@";"I>Na$9";"IY4lpEWl80>2Hf","IsK=","I]>a\"q7?gARQVLa";"IkBQgP_Karj-^0";"I\\u>p\\pb!\\";"Iua+RiK-SXbY;jMCB]X#";"I%;JAr";"I5oBK%_jk0?f#/%bH^[";"I\\!rr","I(EXm","Ie\"2u@1K$";"IUssLUm>A(?","IQL9nl","I734/&u=;,f";"Idl6\'%>$lNb.E";"IeR\"kRPf\"?<aD";"IA9L-";"I&$tH:iT)JW$s8tVB+3*j\"BFaaXSBr6>u","I(5HoF*D5";"IB\\TJM&emutG7";"InfOqF";"IjYj-Y","I7$6;qieVp_#;KnkkJJtj;Mu9i`Lbi/0\\","IlqFV^";"IVg)Om9[?";"I(eS=F","I&&F\"i6Z","Iqs:";"I-$g[3r%O";"I=Tp@p";"I@3i57","IJ<M@K@PO*(\'6L";"Ij_3C3^+","Ir]";"I$_t";"I;DP1U";"IjUuG";"Io^VTQN<0*dPZA";"IHBR_<","I,S)X59jr`Ur$0J\\V5sh","IU$*ARq$p<P-7`^#_n(U";"Iq3.Eb";"I1DQ1UuR(","If)5>BgOU?=.Gsj+","IiG3=m_1DbB","IWZFE#0PLTj./=7j";"I!rp\"N_3rX>/X>kh=fV\"8gR_&q#.$7(PfJZahOpYU*BKoIY\"am!i2g,7HNTGX\"UR";"IUV75n50Veh","I$)(38G]!l3V-72LX<)[","Iei4t10mg)s/#g+Muo";"I][PX/(8eUgt5XE<h]","I]7]F%.lB#OXPsL66s[cOIj\\ANU)5","I>@n9","I(#VD)Z>[We!]+";"IJd7j";"I[=(-";"IHuFJ-O\"EYg2POg";"IC(<\'8kjW?","I0)0s","I1mD\"j,5=","I^u-g";"IUbMR]nDQd6e(3";"ImH1E","IJWZ\\]";"I6XB#Jo-Q!1,-)h.K(k";"IaMe@GhseGEt72ChIMpn";"Ih+I\\@B82_h";"I13Qi";"I/!_rYbO","IH;%/i";"IEjk)ucCD`d]J5!M0,T/";"If>\\E$W;bSnW1.F<9F","IW#Y";"IkAc4.";"IYS!`V#V4Z3J\"([G6WO\'6u4\"C>DCJ4JXcD","I*5Y?=`88foe(H+&gZ!bhbD/Ztqc1";"IU<cR";"Iu6Y)Z","In!<jQ>U$^","Is1?","If,-*?;\\0ECZM;i1CmUSFESnBHKT@";"I.2u,3=os:";"IFT,1`\\#78H;TdK\'LcI;","I\\\"aT2";"IXff/fjdNiOk0","ICK>$\'No(O[AJ!jk-Y`Cqsm*W2j9c^TQ`j","Iph]jK";"Ih9VE9";"IKJF(k`3","I&3:k0I#CeI2nd**UP(5Y\"i/!p`jK9+aD","I4X\"+f/[`";"Iu*D4","I2<#@:^R";"IiAS2Y";"I[BL*K_km+";"I[@O<GOK#Q`M\\6pg";"Iph$/uKu!";"I\"s/<";"Iea8C=","I/Q<1D+:M%1u,`F";"IT3de","IajSiN*[A8L>Bfk!mFt3D^DH5r>\\a";"IbN_Y5","I]`EtNJ1>c<dc+8,s9oorAU(j\"_cp!;0c0gc0_c8UHgG[M596/l!+;c(K119\\u:A9bX$;@";"I*1PS";"IBalcI\'6&]&*p";"IY\\VBs:p";"Id\"Q)\'m]U";"IsJ\'\"`";"IP($","I)iHlC!6@nc";"I-MkKU";"IMZ";"IDH1.oe>u","I7neHN";"ITgfW";"I&SO","I\'$KE&0rAo","I/@2(VUDtV>";"IN1O#,","IQM>uro6X>q*mX*4OV=(TA/-DH1?q@\'R!","I*3@o<","IpX^7/M+X","ItZ%Tm8hd","IQ!4=","I:)Jd)","IOWg;c*E";"IikPZ@","I([TXr/qtsYNZT/MseZ+$tX>VO,gS";"Ijj";"I+3PS/m+9";"I/=ba`ijA%LRC:`VHXJjKmo8(`[o[rLT##$>.lk<AY24UB!6J?U<kM^/gG32A8Mu-\"g<_btLs[!lpE3Q`*\"/i[W2nO&#nsGn<EK>^>M_FRRj)MUnf[>D)GV$uG!","Il9*JT/CCC.T&/pP";"IO0Y3N","In7?IlcWB-i1oR";"I4Nu0+f6eJdOs%A;m0C,","I9cti";"I!7jg7n`d2:";"I(LAHKE/W%-<3rPs";"I(?G<","IcSk\'s=8I[9o1TnOOoC.-7im`D\'98/\\FrR";"IcW&FsBlcX,\"mT@ej5";"I>CGs@:7b.]Mg+=4$UbB","IZj<q@%$!0E;[";"IRmTgFp6So@";"IXao8d";"Ib1ildSk","IOCZ&YQIg>-5&<-M7T<tQ\\a@Ne@GuZ)%O\"&lBd:qa#R>9(Hch3%KJu)aMnXL:C+g))EhL#FHluC9<lijh6-o\\90a!/*hESO%/U59X!\"MDu6d\'Z","IFVrF:;bQ!$$5gP4o\\3FF6OW$__3mNP8&E";"I1KJ&k1k)%ENQjG*C\'LA";"IQNd&ZTX\"SG\'iN]Y";"Ie94Cd\\68>jS*LlneUg","I%FK!","I7U4)j","IXrH>","I!e0W_=O94k";"Ip/-2";"IBHK?h:&mR+$6?3";"IW&64";"I\\AG.eq`?*";"I2D+se\'Qu_6";"IU+t![NIC(";"IONe";"I[\\Y[","I_8+NO!_<";"I6$PN9-0in1#M2";"I=8a?<JSqK)C&N5JOq\"LjKpB5I(lAtet@";"IFIN6\\&8.g_08e6S(fC$0Eb&#sC;h7:.a<Y;","I*sS:Q","Iel691=sZon","IEp(Prc2ka";"IM69t","In8VU%hM=rd\\=NkIbuT","I(ltL";"IX>6=";"IRhUN@0bDu>p5o77","IGP44fNW(03","IQBW(nT80","Ink-L6Vu:5s$,";"IXXf","I:;Th\\:o1O,,;>O51Y%c","IQ08)9@):","Ib&0>","I*G@b0TYs";"It.!\"B";"IIr`Dh!(","I1S+Tfc:\"0ie!QussX2","I\'AJ;99$OUKu5X","I</MO","I8Jlnd\"n<sMS,E","Ik23P";"Is_0G?<J-^:F/qoEcT;J","I<e\"q1","IQ1Ya:";"I0tJk#","I`g@2";"Ie0C?4`%2d9=nCc\\uo","IdL&^0","I9P_ia:p","I]h_g&7n9";"Ih_J&","IG\"k?oq7`d2cKfKG0?apGE1(540u&:aHE","Ie(F","I112U19&s$l\"Mb#.G5)[or=0)$Ek.+U&,";"IG$gXpD6b?","I&2`e`j(";"I(2s\\=K74rH8C7^6[BQ";"IM4mhs:[Z*#pLQ).";"IXX92Q";"IG\'IMj5#]2UJu","IU$LIT";"I\'-]";"I\'>G\"-";"I9GNjeW(NoPfR@4$M-b0uNhU=@\"u#ImgWm","IWJsZh`5$uGKK^CBYDN9";"I>KhLH_eM4eS%nfVJ=g4","IV>B;Z";"IOk-mmr8";"Is@E69Si9\'+,-_?$!3@^";"IVNt_(";"I<2/.MT7","Ihp(tG1eE<g/f@2";"IL-j_N";"I4M/\'1\"@stRbDL","IU[W1\"<SKc9RfSjn`bI:9","Ic5.7N+7","I\'cTTs","IZ;PK";"I^WHn-","I-76AQM7]X";"I#_G^","IP_&KV";"I9;?FM","IH3G=G\'6J";"Igm&","IVgDpAj\'Bkr`CoZt","IoJoHV\'$34","IFX=BjYt","I\\*7SkA0";"IMhV8-l5XKZ","I.3/s";"I(_HXi";"I+RZ_","IA/h,/->j";"I\'g3)^:#q";"I$0Qs\\";"IaVPp)Tr[d0S;X";"I<E=42nt#n-j(","IX#%:B=MV6OLJ>Usi>F";"ILVR*LnN","Im^gGgN\\_6t","IE`-AM1);%_";"I7\"L;","Iqs\"E!(M!%H6,";"I(%a!eZVNGW+D5\\+P:uT","IP#$\\!_!0\'leU/e.Ph\'i^h]","IaP[","Ii+qbIagcu=(;+%Et.`]<>3K>30>!GCD:B";"I&E\'6`]=is";"IuUWrUV;li6IA0):Vmgbf";"I@\"/rk&6aDg","I0uUj","Ip5LbFbO","I]qI3M","IOR<[5^O7srQ.^)&jpGZ`D#dYI5Y";"I;+r\"9Z_JGf";"IrChO^","Itg<0","I`1[9pu\":","IcGq?dZ[qslm7j","Iq4k#PnNN4d";"I!\"TF?](pOE","IZFYBt";"IQCge(e)kGE";"IVb0KQ";"I<he.9";"Ir1_M","I_D,-7";"I\\%(t=FAJr?QM!ZW+gmVqfm";"I8C5911?u%An54!jZN\\<","IESR2\'\\0aJ]>AA0i7Zb","Itu*q0JUZef\\Ogtl,g>m<NA8GW";"I,6P`X","Ik7%p(>1b=aSCs[\\1_s/5","I-@AK";"I8?gY","IL/q$WS\'bD\'Q\"-0[oJibBPtqlH(LlnS_F;","IDBc20Vp0q","Ipe:M0";"ICJcN","I-YJY";"I+8Lk&","IMNm>j%8g(H\\-he+qMbE","I_5*Et-9t","Is><:]GrD$LYm","I!`^1-/N.","I9k*1","I(MdeKig?<*[5S\\";"IrutA";"IW\\W","ImkSG]`Sq=","IW&NbD^,E#pMj*H3LD%","IO\"MSI";"I=`(`V5>9N\\b6MLAk\\","I(cNbW";"I&i5QuU[5;l","Ia?,m0^efEfUg>";"I\\W?","I15_XmtkLj$8#(U,";"I\\h)u`_UA91F]k3","I\\?je","I)n<ta6_=JfMfZ/h[*hG\'BA>r\"9;I^/e5";"Iq#`st$DB:e:h;%/9B","IkuS/Q^3u9su0XV";"IB^>/A";"I6hY+KB@","IcD+8";"ITbn$h","Ijpg0PHb#","IdbMjR/m>&]N$Wbg2/eL5^XaXPsk#";"I&W2WK","IgpP&tA+$el";"I+hkJ:MpVFR*q5LEr8";"I\"nu)VVO=";"IA#nT.QACQ%7NT","I._c,Y=\"tC%PH?8l+`\"<","ITAlIj","I[QhXF","IT1-","IntT&h\'5s!i752";"I5o)";"I;\"OYH";"Ig$N(Q5EDs9A\'K-5";"I#`5sb7kd","Io#LPIK!";"I1GbHl%u-Is6h(B>8-ne4$o,Z9Dn";"IYEaH^r#S%`MT9\"Nbg","I`^**`LAm0M","IInrNNM&eZi";"I(D5","I=f2Q?";"I7bK_3=DWj&6&3J;;$f","I%1h8HCCVAB*8c$m<f?C)`@=?keFs]WR^\"","I\\\\T0\"YcY,c=&Q&U>)u21`g^U+$4kgb@m";"I_G.o-\\-G/GRUr]WH/u\'+P17K$u7c#_r8";"Im1!";"Ipa)Bh";"IcYr+)";"IaF_Qt;0Ijj.)EP&iI#`10W9\\Lkg<\"\'Tpe","I&Upk&!o@F!ETS$C,S#";"Ij(?#t";"I%_$im^^6GP[h7;6","IL^Y,793=1";"I^rl(K%8InQA-+;9$K$4BJE","IH-E<","I.uUPrDbUbVKXd@$#pk6","IKRV]?A11tqPUM\"CI5\"`1-dIo0fH+lXoea";"IKNNaVuaZ$-","Il6k","I$5pJ_.(=1Q9F","Iu$41T[(Zk9a@qt`*?T6u<0=+ra//t@I\\";"Il6b2-ck0.snd::TpNu";"Idm5Ed9T><";"I6Y1U_6`Q";"I=E!k_YI","I[a[R";"I\\SS#l:4MpNK2_","IKXJ!6adQ,S";"Id2";"I4/]r11KR;l(1C>EL`EDfD\\&qR:uUAoEF","I8M%Ik";"IN719GVt","IqF^;","I*R6";"Imn8;V]t((DUDD","IN0D!Z;!4^)10","IF@aK,Xl=";"It-!a";"Is?S36SB4cF9F));LAm)@a3q00fTTig!AO","IGF1e7oY2G[\'cp\\BUk7Gf2j>W:26NOSpB","IVciT^`#@^$uuZ\"&h]";"IRpS$p";"I84jR\'9*;^","IdsG,<#CF*","I/tP=","I#5GaI%!q3N`oC+";"I.>r<","I^R#Nm7>e=\\^X/";"IB!43RSiqkQVTY";"IcMC";"I.\"t.6,!O/U-:N4+_2;99>B*%U=9*","I\"\'kXj";"I5to";"I75S-,","Ie#-;","IK`a0<\'O";"IpY1JUdX%8d.n0";"IiK.;fP,";"Ij#`M1RC67/JB=s;!\'3++<*NuqTLk","I,&Z[";"I\"Wl-rML\\l7;$Gp9:M=";"I]?+\'","IS=*?)","I^RI%\\V-8";"I:MB#","ISRq2SlIJ1pU@hW`LE[","IRTIOWd*#&W1C9-","ITa0YHdpC";"I>9)L4Lpm\"q((","I=lt-","IQWMVNK3/&(,dTB9OrT","IW#?FYlHN`0,;%\"797Rn";"IIMs";"I=l[lq8No";"IJ;(=t]\\rc_#ms/u/Z\"6]2j*[gl\\/W#1br!(O?>%_F6-Taq_%[qO[rd2=fR4]M,AqTt+<YtDug1k=k,apt?,7^W2W=5s^\\HJ%$McIh!XTc2f\'i7UE","I2Q(:T","I_(_`iXk*Uk\\Hb6GA&V","I(@[`";"IUo<q`(9?=$","I\'P$)","I&4=?:","ImA%W;]gB(","I;-\'^`pF";"ITrdsu,C4I","I#<WXh,:jNHPPs1@Q$fn";"ICB/T3","I8H292";"I*Q)";"I:+Cug";"I0@>#<(,B1J^.k","I&MXs%mN2DG";"IcItYD","IY<7^Z-9","IadA<<";"IDTt=MQT","Ih>/","IB(aZ3P8_";"I,EiQ","IUNA;a","I-iBYL&3Bu";"I<B0;(A4e(";"IA:(]5+U/5#.#p2X2SE","Io^3(:";"I;K96m85";"Iro4^-.Hee,";"IV:M9dWJBX*I5Lo[iu2(J\'0SI8LSKLe*f=";"I,)s#";"Ih?!bT","IUu","IW<jk";"Ipa9d?W`<3\'mUO=X/Up0","I1A?J.";"IbScY`","ID8658;mSJ[Mu\"\\bo$$";"IQhuDlX:%pasHm";"IlU^8\"kZI+^\'g";"Il&RCi2SWsnH2D";"Ipcsi2$i3";"Imcsp7;[8";"I,eh/j42rL","IQ\'M7aD=_-";"IVZ-&Ko-u","I==(e";"I\\<UBW","I[&$";"I\\\"598";"ISMBs%N)*\"";"IRbdZgjp\\V";"IV63qC";"I.mWRV!2p","Im]3(s";"I024[V";"IJK?S";"Ih%UR1tL*";"IN!<:","It6\'AT$UuR/bL[Z";"IX0dJ`1;U!.:r916\"2","IXTj:L1\"Xg+&fYr3","IshFBI";"I.\\>*+@NS";"I9,Ji5","I\\/LX8`kSGDu^<f^b8Z0f&;o#PCEURY<:C0\']\\L3N8j\"-;8C8<+.!E1!DNAB\"n>E,PpF";"IFMK.";"I,oD_jpE3GB$UD","Ip::=+";"IT<dakEZ5_?","Igc?0EnE!=>J(0FJeL,d>-AKVVi-liV]Sn1","ISZor$%+r";"IR8`","I+Q4npohLZ5o6]>";"I53I)um@Z1,fU&iT>caD;7Sm<ZDrECl2re","I^E>.";"IcLaOcBB<3n","I-^m.L";"IguN/C","IM^:O.s6sF++o";"I7j[R#1TiC0QV_%]/*GR:","IpbffA<@]","I6JD=L;d?.rj98E6((@N>HAq^5\\%:4-WNnQ(n0<s?m\"tL";"I]ZsY,D5&Gc0n","Il^WPr^TV.W","I4,Il(";"I/TgIo";"IIAor86mKI","I4ZfEC$>D","I-!67k2DEd8M6B&XU??&E-$IOAFtni$Xd","I\"Q+m-";"I])iC9/\'-M0=7T";"Idngu";"I;S?>RfI";"Ipj)iE)rr","IKDW[cEmt];8%H=\'Jjsq_2s55hCB5j.O`P";"IKX1s?";"I+nJo5G;E42";"IARd[A\\V","Iik#\"=\",H*dbt;JI0I*\"P15&3O7UjC%V(.oU\"JrGp*E\"l/eON]JgV=$1J<pSueWV.jn3&HVukONm,%3*a&q@pkoC?`^oHFHh_En^tP^\\9!A3nf;!FP+M][2a(,]7i";"I:9j33[/%4b;/IkhNj12\'","I\'crel","Ir=[LY","Imu/F8","IEr*>]VSbq6i<sd[jjPf","I>[2Q@","I4!J2ue1o","IT6p!8j`m\\&J.uctJ@g8477IU[Og9sOC.S","IjqB=VIRDo`!GJ7^ABLgF";"I[(cAt,op2s\'F>","ImmT\\21t,<`FN","IL@]A","IDJJA]9D";"I.Cq8r!s)B2ZQYd%EGH-N","I\':`tEfLnNMIn","I$7oODb`3","I;g!";"I(s!u>!%R6\\JnV]XRXP4","I(XB-]+*-8A","IKKP($Q@fD?8V2L\'pB","IG7W";"I][oTsE;NF`RkI@ddC*\"g_<c\'9ugF","IRDhY>";"I<G=SFRIt]nQWOHRU+LuH%Ab_k`SLK<q_[","I7GO.\"";"I-SmR/iT$[fk\\@FRE*&";"I7%kLYu+@","I&:E.";"IjLB";"I!C7N5c[I","I6=HsISWDVQV)d46","I00q<";"IBF\'Pm>aq","I&l&cN\'g","I]7sdQo9-Z\'EiX";"I+FHT[!p,_JmcK$R+kEq-;2dg";"Ijg\'";"Imr(\"*4i60AA\\MofYVu5","IE[PfQ","I;/Eh8";"I@D[dm6\\tmtL(@T=m%,";"I\"V\'nL+!_A","IqE\'J*";"IV@nW:c?m06\"qatHdii","In1@7fS@#XDa_3V?";"I0-S?","IpT%(;*D8","I>S`!U)O0V\"TSj/@.8<SS8HRC4CVncb","I\"PUe4RrbPWdl_#","ImH!CO";"Ihjde#iB%";"I#s$WE","ID2";"II`_1#iCUt]pBF;pZ7","IP7ICV<p","IhP4n";"IEts","IKrcSu","IWJb","I1q>S.,0^WXW:l";"Is_<<C";"IC%X#?","IBY\\l?]om)CLc>\"r,imHMD#I,","It]J(n","IuR1K)","I*_p","I,m#Aig4V#tF#jp4%#G";"I2k]QqX4K\\f@3","I7MZ","IPr,EXUKb\"jfM2lJ";"I+.6EbDtP";"IL,Oe%";"I/d(E`sfjQ*","I@cdY%B?[b-Y6,0<\',CB]";"Io9Vs0:E","IKMQc#";"IP-CAMoE6V6=Ur";"I!2lndi5Q%1!0tOug!`","I-]Qik*+TQ1U_k2h]pa:,","IFLW$;e55KHig","I!#Q^:bk3X";"IRg!";"Igi6n","I$SFk5";"IG#!9I","IQ,.&;14<","IQp>%%iMKE:","I<I0Foqin)VN8ZO50>mj\\WpVaPq0[D\\mgc","IOj<JDLIXJo";"I+o","I4WDVQ";"I^TN3dti<A]kA#X";"I!2K:","I#Aghl_$OC0;5HOk-anR\\^KX","Id2X>`==Z.=SCg*_qlXT4^94H+2C%";"IOglP";"I5^O","I`lN&O5denZu7","IO$S+-A:uNNT(f";"Ig)BM9";"IV)s%MB8","IY8cMC^]8!r=q(";"Iu$=S5IAgO+","I/HA9";"IE`8C","IKTr:lSeQ","I/Le%D!j]j]";"IT2.&>m?8R[<U#>M7sNg%<T";"I#LNIB]4?LqUT";"Id94iXPuAe/2]>NT^W8/n;US-:Crm:<((","IHCbP46l\\";"IGG\"aLh-S";"Ir7QciWo>%kg.m_pVF\\E6!krkUY.?<ZL=l","IC,G\\-/ibAspq48X2l.]LYE`.Ku+o";"IR]2=","IT%mRXU1KTsF&TtnA@[","IE$G","ID]*2","Is7YRVBog.\"mgT\'N`^aaU","IFoWWTjE5#R/,Upo","I#-?i","IOQUJ\"u-Ytk<jP(8Y%)HpfonaI`jM0O$0;","I[Kq2aA2]BV";"I2rMJk","I#_91","IIi^%<_A\"","ItUOZ>@s\'\\;Rs8O>/7or\'_X?5P6!q","I$4=","IK%eqN";"I:S_&";"I*UXM#";"If=:DX","IBLXRS=tc6?=XT","IV>;o$","IGao7";"If%W1)Au7;](fJM`U)6R>S7:I\"<J1b]ign","I]R7st";"IE.7\\:%@f#2eS+,c@lJ$I";"IS6T","I+D9<s/Z","Ig@5oQlG[s54I4";"I\'<\"rM+U\"NB^+%Uo";"I<4R=0";"IkU\\C";"In5Y1";"Ig5n/h:d5","Iu?6>0";"I9T\'","IOb/Nl]%4C&2%[q","II\'8LOMWsnVa_grZ@=?=b","I48;ue","IT[@6N0OL68D2","IXE*,Xhl>Q(\"up[O","INYr4^","IRdiZm\'2_";"IOo?B8!4eN\'9>]pOo`J56TTE","IPd&,q\'qp)ot_JO:+9m","I15$SOM)r";"IH_<n)";"Ituq[&YfB(","II@*r";"IYji+h";"Iq;Lk","I&FqaOE-g;c0u]MeWjb3$T7jU<,X+%9(381h$+","I/nn=\"0%t)uITL1a@m","ItTE>@2&DoR\"<@Jr\\n\\","IQ&Ks+";"I@=_K7V3";"I+!^<FD/X";"IBS>Dc:W$@-2*368S`n";"Il$+$FSh[\'B.dmg*t2\"0ZReGV","Io!AL&NLmgeKJ3n";"I15q?p";"I\"hn>hg\'l1=lN=R\'XJ<D\"$Wiud(S*`9AR&","IYshV","I51]M","IQXu%!eCfeeY7Z2=k0%_:@Wherc;R","IU^VAmu(&k=h=Q","I+Dq1","I]ZR3H","IH\\NS9d)s-<u0^C";"IqX3_`=*g";"IL:PqY^)^AK*MC,i";"I=AdV:;hrsog_7WhO<C";"Ib_\">6*MaDCRsP";"I(U2,\\Q375$2=2cQ=5","Is*2*,P*)l#2poK;ssVhlclI\')CGqilPmN","I[#u","IVN.]4k2","IT-b>8/ALdFOZJ[VB\'V","IhD?&C","IC[1C","I8b&P1cSWDhf^*\'#";"Ij(DFh";"I86ZH[*!@=";"Ic^.b7\\K&Tq\"\\tocADpL\"0YMmM:I7","IK!?G;&U:X9VF3T2t\"3_hNFk";"IEN@n","I\'F(N";"ImSt)9","IGq2Dm","IFke.;.K4%Yi`U[?m%R+$-O","Il*U8[";"I+0B<T";"IG2.H^b_*tDFqq^a@gE","I0\"d;?","IkCLOsWk","IVdKO;","I#&,G\"i!\"C";"I/@A2";"I5\'S(3.dJd?[X$:f*K;";"IHCm=a_liMRpe6","I_up$p,tt2&jldZ%cEci","IcP[ohZOX9H1Fs&","I6NU","IeH7b;";"IQUt!dp&!#(e.RFLtZ%(ntPQ_,Fl[c5_@O";"IWQZ)X","It6k=:jh#","IB\"]#S","Id;@!;aXDFUkaaq";"IJ$+55q?j=","IXS%Qc=I]X$C4%R\'9TF4\"u9\")EA?a>:D2";"In1G6\\<aM","IcKLs\">SFcQ^_8";"InZGZ%((","IXd","I_6jo8_AGG-2@";"Iil,AD";"I2\'ekh2KbB-Ru8E","IW8rWY","I>#nLW8iRPP4)5P,";"I8m0(i#B","I:faF[","INq^Jl2<@,W!=","ISU@5(gUEq7oE^T\"/.s";"I49ksJL9K(","I$6UYc>o@el";"Is\\","I]A?0=*i;Ht<07","I5/_0KU]I<i","Ieqs";"IYNik.Hgfug","I[Ug41PZ$N,:L,5%X]4";"Ia@4l","IM+_m%","IEcW9e.PK:KBAq]";"I6D,,!23_R","I2+84";"I1JfF";"Itpa1pUVS^qICUX";"I_]3G4","I\"D*3/";"IHS\"JGfeDmCsH!=,dtpn";"Ip;)>X]g:]";"I[?\";KeX(";"I]O9>;i,t%";"IufibElp[e\\","Isp9uhSjX[*","IAeOm=","I+7","Ib>#D[Vg>e";"IquO(";"I2Q!u";"IZbUbL";"I%]o,S`VW%H#W1","IJT";"IN&?.FfsUn","IBP9e75TUJDp5\\","IMX#/sti@";"IBRCt)J6d<u","IL;p`j","I#Y?HZJ\'Qrsm)?ecGAHd,2*%\'7g\'/:et+,=A<fU,K%:;iFc]ACk;n201";"IQM!7jUgCkBCmtZ)d\'p9";"IMb,F@";"I!_ITlXp?]*@=(15(o(","IJdc&Us0O.XP4-7MI5i/]k_-!l5f%t#CT#";"IT/)>","I^g405&>SY";"I0SP";"I1[&Y","Inj!hu\'#R","I\')Wic,jJ;C+p:G9-9","I&C[?0[SCXhaX%C@s,529oSPkL&tGKb19l";"I=f/`/>M19^k@5";"IE@e@2","I-1K]CLOeD5LdtS";"IBu?3Q";"I\"9P3.0\'iU6$X`D\\E0h.e","I.H`):bIEYoiHtOMk#5L1","I>gU";"Ij3b<;6+";"I>umFa";"I*Sbq4I)[5F#B";"IPE#s\"";"IH&GQ1%^1ci`*X9";"InH@t`&n1$[UY.Z[Q?9Ll0rLB\\Gl_S@[*L","Is`5E#L/b9?X#8(:#Xk2","I4/@";"I!^NNo","It&p6";"I>pI]","I.@I2%oP>";"I4,m,V7C[msU.Ib5PDfA@%AZ8q0rE^)BN","I:3s,tFYaGl";"IcL\':BAQGJ;0c!/Q@.XU";"IM,%\"","IL76MKMe)TO";"I[gkC\'T97k@2gWU\"^Mq.Q49,g=Ggj=s;>BYaG8D(.J^-kRVcdP@\"4Te*Z<a7c9gYfC,UUY1;?fK.AeKp\"d6\"YXs\'2]B[4@mY<oWW-D`P:qa.>41","Ioc>etB8","I;`V?VdBS","IR80u/0R4Nq&W8Mm","I2;H#XOE@ONd5A/","ICWd4[SB";"I<T","I,3,Z","Ibfp\\E*E50sY^6hG0c4\'F9%`";"IBK9<d";"Is.kQmn`Db`S1`&$mOdjS^a)M\\].*mA%[","IE7+0CdPY";"IB<H,p","I[`N7";"IW3I";"It;k","IYA<_1RCNO-;.,Pl\"gf^";"Ikgk4","I4\\t%A=I8mbcK2";"Io#f4_nf`NaSB";"I^ZQKjBIiJC-ba_LRiUi*a#S[sn\"!","I66SFNpeXqW";"I\'h.","IeRJQO+V(n#n\"=";"IR&hS<QmXm<b!E";"I-J@jdBU,W(";"Im(O+:<cj0iN5","IU01UN","I_#U\"6ZnV.","IE00hEHZRTi6Z";"I*4mQ,Wuo(%9CYKX";"IodI7#egiUnh\'Eu,C$4&`M8BoeIh,?_0YJJ";"IdlE7Z1g)";"IiX@MX;f\\+hTTIQ","I9LnW";"IG2WVdqW1ceVl\"#NKsGm!-/>#WdY7sL,Ki","IdI0b#+M0rnRlF";"I[Gqb2cj0*";"IMk2=";"IKMN&JLm","IlJ[";"I\'C9";"I#?=fFH6-QdH](4:u^fC","IAs3,2B2)ZgV%B";"I0mIo";"I[;]T)Uuoh%";"IML_WDM_WUOdtdcHqR","I!T4gtA^M]]D7-!","I(u5KrNKC";"I&J9-i/^P","I4R)r+I\\","IYrOljCA+M=IW-!oq(+7hp32U1Rkb";"Ic/^\"";"IHlX","I6G[d-9B";"IYkjaL+=`;m#$l2(VjGG";"I-j9","IJGrME","I_7Xlf";"I9$OSn";"IJjJ#M4?\"6@Z^SE^<]KZ`/\\N=P@^52?Z%:","ISh(B*oL7C";"I7]d*8","I\'X<V$W186><\\>O";"IIIY?tqKS";"I&9*K";"I:R&R&u2P","ImWUN@@m";"If]NhgM#qYlEnmpYA!.gRdTMf#\"al2";"Io1F2g&N!%\'";"ICTI:3dC^\'";"I*b0Of(!jZL/o60.csh","I:uVcD";"IZ<1s=";"I9Ie,","I0@u;(;)q","ITCYi";"IIIE[%";"I`15c\\HO0Ct:KXdKO:OC1";"If=;s[o<>8gq,Fcgn5E4","IiKflR*fo2\\4_\\AaaD";"I#pZ7/cL3)?B\\)0:I[YtEC_ELo8d!0?X(1";"I49,#3qFhm","I!nN?.","I0<Ss(GhMu(","IjM1Em";"IC*.FMHE","I<8!eV`7!a2%$8L/5>PslEOGVi((";"IZ0M","I.-([fcTkCcV?=P]^2do";"I%Yp";"IKs(%%[fn[`J\\!d&+7","I;esM";"IGHlX";"IJh?g;&+d","I*j>f6=L+X?";"IbF^[\"u@t49FEf";"IsFO=","IHI@4rZ0miA+/Giq](","IM$g8omX1Q";"I\\m7h<\\m8","I5/K?J","IWJ[*Wg[g","I0nK8L4b9$oDhk&/:R9f^YduV<\"d,","I/)VR>^ANRL`m","I_\"nk@PB+#CrUe:qd6F$b)Gk-4J@Cne<jB","ILJ,a*s\\","I#@mM9.H$+d$TQ,%DZq!Pl9lZ@V<d8U7m\"";"I:a:G6h.a/2gN1WbH@!9&KQ<@XoO>5lXm","IkC9";"I2.&^m";"IWri%T";"ITB_uq[O$>%6Qef$a@8Oc71Paj439=>2@";"IO%fJTb8_iE<(1Q";"IFdSr[uOPF1YOOm","Ipe/*-m@38kP,","Iccf%A5j?6";"I8SM","IGNi`>liYHCVW8l<^iU5?#=[?^`3_9b;O","IpXC","IDW3j","IGr4Zhrq(!)\':n+[2mcj";"IkiDumm4t<<*K4","I[Wn";"IsM:S";"IoFb]_\\Mo7cP?Nn(cHp";"IqTRmf","IPE$l";"ID_Dke8bM","Iqh]8&";"IIp\\q\"umRVi&2m","IIV7I<D>3l2]BET.","I*n1";"I8Js9>&hIj!\\/-I-VQu$","IKc;dk(mlW]_\\HM4Y;m","I_U5<";"ICthNE";"IN\'kN_K%\\dn\'>=&MRO^=\\";"IGR*5<","I7JLa,";"IuMRA[.WL,j(\\OQ3P2=\"To4ke8-[";"IdV-6qm27%4`3","I(\'&cd#T<4F%IJ]n,u-%n!>FZcq#WWpNl=up+o","I;5e$;";"IDg=]H";"IPqZ$;\\<ih;O5[";"Ih-u8Y";"IPZONX";"IFnVJb2Bl0@$mU(H^U_&";"Iu\\j";"IR@2R4NqFj>>Yg";"Ike8b";"Isd,*l<p";"IkN#S0n%O%","Is)+n7\\faRCONN";"IWIk_(Y?MXY2N","IZJnu";"I@M@sjCEX6","IS@*";"IC3XuR";"IA\\i)cq0g";"IR<j5";"I7gu\\","IQk8Ct^n?\\:U(XHV8Up\"=B`mtO`6e0T.)[","Iu,fh#t>V","Im0Clr.r3C6Dp.[dQOunJaFb4j&A\\PiO@r";"If]qX8YFk[a!6+i@\\QE2N#jKtVWD%EMjj";"I[P?";"IO5SgsXG+:nLr\'","I\')od";"IDr,/","I9jI$*==","I>0Dr","I\'j+I";"IL]p3%(iiR";"Ib6tbM$Man.*p/1NGI`$C","IIqo","Ick6.","I9C%fYIaS;=";"I+b5g5&.:SJT<^3f";"I\")U?>I/t=JN^\'>K`d","I186-X[SR";"I6mg,";"Ih2;SS]QK";"I%m\\U+GX[+[f3","IkV7@\\";"Ih`K5!fm";"IAtEeJ";"IG#Zhm70>C";"IgNgN16,";"IJIpa<K7";"IfLd","I#$r","I6,.2J7Ilr<QcEX0hIbRO";"IV,%m+@SUa\"Hu,;7lPa","ID]sbt","IF[4!SsB@K\\","I(WCo";"IV..FP","Ij<Y9V1\\";"I\\=1Yg\'CI#P";"IcD83L=AGn","IL/Xp\"_&B*Q99J+@PhpF";"I(.6DLFgJmjq@+_:87s8I]lkA)1PQJ5LI";"Im;HM";"I!\"KeMkiU","IEh";"I7\\!-_>MK!M5h%&mYZDJ[HIU`C[[2ELN5","It-`]m7oe=.J\'[#F<qt";"IC[n&/";"I!b>Hl!hgsfEMeQmn)rU6^n:Mje\'i[J:0I","IH.oMt","IFu];";"I-s;!Y`J+";"I\'EQYg";"I\\?];7";"I1!=J\'V8a","I#;`kXV2VDiAZ`p<-,=";"I\"oB","I*O_(\\pD(PN7Y";"I-MN;KaM)","I`mN79cpS:P";"IaP\'c^GeC[H*[Hf8";"Ib9E#gfK0";"Ik^nK-8\",";"IL;,K?nc/6<","IZFq@,";"I;X,,_tdQS","Ikn^@?";"IM=6$F.C1.Vmi[s*VL#","I2$bN2jGXYQ_g";"I@RDU";"I4jJF>","ID]9cUDNl;[\'W?mVR:kkINQGc=GX,";"Ih_nTDm=;<C";"Irig4U","IM<?","I>,f8";"I^as4G","I6rF","IJ*97M","IjrQqA](","I9BYe\\HD\'$gl,(Na:p*^","If&T<0";"I_ZN6=RY`EWh<^","I>S)?:]AK/D/WZ>^o]PB*","I];a","IrkRK%]CiPd2J74Tcm";"IaM&pG]]$<^dYkMY&M\"*45\"0rqRYju8";"I\'fR?";"IU.==)";"IC86","I:,5h8\"2";"IX]^#=&O1d3\\ao";"I(1/0?Uic";"IC[k-","IoC_/JqsV18";"I0:PUeW-o\\nLD_";"IWtV8E","I8cnmYGTCD@d)?foB#]h";"I<\\Uu\"^g+1QA3[cq";"I0lcd>MM(I=","IZ%>=","IiR&-d[=SfPA=4+&9b2q1";"I2D(*`Eg\'Ym^!^","IpOFPpFfT8NY%L`me#ah,C8U4!HHDmR^W#","Iu3.\'D`3","I#fP`","ITMY\\m>r!518D7nXTHgu9MVoOj\"T&N2Baa";"IKd6$";"IJPF1<=d2<=pB","IM]RtK81d","I=6(b","Ii&EcZf,hI7;ct=!@2PNq";"IpKk6/WbqU\"+$U";"IP7$-\"065?c647@","IC:oB>Ba4H,";"IoCt%uQMR]e0:bWStqlI","IX<(IS","IoM\"d";"I\'j(e)","IH7qW?78MP";"I`IaCb";"IQL9K";"I2YW[a^2`TLfr:\"","Ic,gEXgMt<H!VM7X]t&3q=Djf5RGET-)D-","IT>nE^","Ith+of5;Q","IED3";"I7VbTaq:@]","IE^(";"IM#,T*RA&cr:i_E^<i;^eC3:V$Mq_%qbWe";"ID&e@@:&$q8$@igg6%B2";"IK^9h*^R";"I[W,hdhD]G4";"I;29Ttc$qoi\'oI";"IG>Z8e(#%";"I`Fp7<";"I/@>i?cp!","I7DA";"IW8eOhQ^F","I_aJ%","IlV$1]_TCP:P;!";"Ir8*@ep[*p(#4/u>7-\\;";"I%1>@U2PO1Qkt$J\"g(P(Y:JO>:","IN-ok#0c4(7qk*O\"VeRZ&(hOH)\\%5qYB=Q","IrFalrr8","Ik]uk";"I<ks4e";"IM*\'>fb,-","I*Mh","IN^VF>Ps9*(P,tD)ctl;O&m*ob";"Ic_^=\'9r#I","ITIHtM*!g";"IqhduO7Np?$2]XTT7J.(#E,+GDt76lg5;0`u";"IM&sV`(=i?\"=(";"Io6Gm","IYOVf!-i3G";"Ieo%1o,N8!)cM#Q\"8-O2/k3kH_qqr!F:E";"I1)_nd","II3]mBA-:","I-goRL","I4K8L$^X]]AFcuo#pE#";"I_\"t:e4jd";"IlmMnE!pi","IOg$Z","IE=<r>";"I-ZE3";"I,&MB*sW/+qqsBdqfZ\'TPT4sO5KZch_6,","IDtQkds37iB`@)/CmW+CFl7tHlY*\"";"I:MKNnCc$2","IF5phS\'2_";"I+clMH[SJLI","Ign,AA[#akDVDq","IQTkib","IRqn_F$R@","I\'m0H6","I[@t\"IH+90H)G[q,4)L","IYp!<4s=UmjO/UV>RqCi","ItY3QJ","IM4SO$f2$%QV/m\"sg(3G";"Ietf5A\\Zhg$B1,AK5`.,l8[j";"I\")()1F+e9cA082[;V3UrPsRi","I$C4$1ojj0FbtLFQ";"I+&i\'","IsWKkH";"I>>]fu2C//NNmG]P_XKon$pJc/0V2iWf)_","IbO";"IR\\:";"IV3";"I6?)c";"IEb%8&Ncu";"I@DhJMS;DhE26\'I6k-%A.ak";"I/OarBc_1X.J\'R%!","I_&`";"I^I0s6]m@Xb","I7!Rja";"I.>HZ.","I-6H@j";"Ic^l";"IbUHmPgF*","I9\\^lC\'hBiT","IO\"`8/4JX;","I!cB","Im$\"\'r","I5?+rRsmbj(X(0@+";"I%-%QT><%?q";"I^mD\\o8dX";"IF(G^8#F";"I[NiC?jr]\\";"I#T[*)","IBLtFA%r(7F","IMYI\\p","I!=","I\'#d/QK*]+Br&+?:%h9=MlBsktZXVIif\\(","ICfV)8$:L";"IP]Vl_","I`<a7","IjMeS%M#B";"I&.:Eo","Ia9Q%`ojRn+rDJeV^+","I=As8@UjI\'bTa*)(c!AN","IiBK2\\,-QT9GoH,Q<94u&";"IGW&HB1^#,","I\\(C";"I6]5mo";"IaIL8D0rC)W7j%AlTd*#r\\JY;DY;gd\"EH7chKd$K@&8JA`;6q.nm4[hAH:-AnYX.T77d1,?+POWEUSW5fEN6Oa</e\':","I;&,Oa";"Irc5MP(8Kj6(<n","IPM:\":q7:PS*O]^!1XNID$*0goX;!","Ip?U%","I]i?1q%AD<","Io4$+";"I(I/cg";"Ic77?0Qu";"IlN`","IbEWB*_h,<p11V0[u#EGHkOjEm&8\'";"I1Yn\\Y1,_co%\'E,Pj?88_PWWe:b\\@\'tpF","I`2(pY&S=!oJKi&Y$d\\EW]WsKP2\\\'(.I\\","IS.0[>8#OMP","I(Y6$7","I;mJD","In%0";"I*^[^j!?mQhHrY1P";"IG:EFb!5";"IQ`Orut[N_0!OgcR";"II,clAc9fE9f7YFJ&O5";"I$%-`4&V.-<:dn_`+Eg,YLsqb9[0#=^,T>","IM#8,8L0t*h4`9qq7:m2d","I\'.,B8^R","I%d\\;\'NS4(D:r<45/&_","I!Dum.";"I7m++sc&\\bZ/ZX/D!N([uj[aB2icdo`<bL","Itans4U3a8QoI";"Io6,[E]c8[^l\'V[";"I[Kbk\'=qe`","IV@@LkjHG";"IlJ;r";"IL!\\tMpuo:";"Ik1C]!";"I)O.7j@fAlh0-9j@lpKYE,nGjkTcR;kNsk";"I83%d.","ITQMJ";"I5!mm";"IIoD0&","I`;F6*","IE&t";"IN>KYE@:WDlpF&6e";"I\'aXqr";"I\"q\'/q\"L(\\LO\'V";"Ip;\\k(-Wc\'ZB@","I%!4NV";"It+f03I=tK%tNg<bRQa>EQGrs\"\'kp%XVI","IW2M1Uh7rac","Ib6]GD","IU>Q#Gg-As4<\'nJOO.DrC\"LtLeker`VTkJ";"IpWKd","Ia``8G";"I0[km5n&_\\V1_Q=[8oUc.","Io/$@j1HkL1Ueo>KWL.WWVH`","I&Kkd!","IV&->Sp81S","Ip8nTc6X!cnkt\'ZjQuIGtmJ<DB`!R:7WB";"IgoqR\'2t*N_-\'a:mDO@1Q*E.I`:+\"),d>F";"IHE?H\\^PA3_7(AMt!#PctuM@_]ER`@J#q7fKZbGUo","IbTadh$[0";"Ikq@Xe#0<ZC";"IuFq:qD[<p4M#B(b\\1/-";"IgbH","IF-q_>Y-F";"I%4`f","IH!FG","I:4c","I/+Fl(qCto","IXGYZ,0+g","IB(Bq4","ICQ[1";"IpD#C";"IdeC-(fUNl","IGq)Tol3i","ImUU";"ITS?h16FG\"R2npg6\\@","I#JS..W:%";"I[TItRF);Qg";"IIe;]@","IZQG*@.uqGW","IZ*0";"I8DF`Y","Icq;nH`m_","IAG5f";"I5Wf?:^>U5JOB";"Ij61$","IIo:BZOV%";"I\"R;].t:?X#R[``cXsh0";"IIj#Mo";"IZ?HdE";"IS5&","I\\foE";"I[`hhD","It;j0";"IbPAMI","I!/sWj";"IE/)CA/CuK3WRi","Ia90bWIc=";"IkV2I-Ro#=>&[Ze";"I^\'Bsi+q=P","Ig!WQ";"I19).$B=Z/dkBoiT#B","I%L>&k05J,+OoE/YKcZf=ZZrlOu_-","ID-Q3Al[";"I4l=Ps";"I$jga=.jFUJgt<5>RHV6-Y\'#/\"8`RSXiGK";"IK!n]\'Od\':46j;","I\'A,5n@\\`!&b&7n_-Yc";"ImYA8","I[86.@^CdqLYH42";"Igh*IWbVr\'Y5L";"I]rD_k$u7pYDsV";"INnBn9eCp","I8k&dR&YMe","I6ad)@`lpe&C1pQM+T#8-#)-0!Iil";"Ig8LU-pAE[*";"If3";"IT<SF3%mPW6qZk","IVq1)";"If*HZZmQK0%c7BsLXO)B<F\'F&";"I_Njt\"Nq?FYc7+L+l]I,hA$mkG\\Cb2cnN","IqFK0YF70+.<c\\0^:p","IC)2:ca\\V","I]nXr-L<ln2D[_EZS^fg?";"I&QV%<[8=:98Q*ip\'U3m-Cbbqb\\\"PR2HT","I-8spbQk/&q";"I^J#","I!]#<QnBZ","I`Gp-iaOMSa&)gsV@/#<s=aW.qgb*lT","I<G:#gcY\"%K-M!5L#KGr","Ie-e[)","ItsI;b.tRFek%3KrG8h4WUT","I(+A\'^KVMhp_17,EQ/K(ZYTfsD!JGQ&6pZ";"I_$HF&RB\\+R!uon@K^Ti","I\\))`92*;]hMH;P5sss","INT-*#d,nF","IX5,Dj@O]XTaLEu+.\'tu","I@+Si\"XprbtJ4\\jcq?7tJ/kDWOs!WqDf&,OW#i@cIR2Q","I]Xt";"IOINfOe\"iV?","I=.nIYDDk";"Io\'b)";"IF<K=5G.fO*&ns2LWa8!bo3RC0T8SlWlog","IL0@5";"II3q\\*","IjS/]#ZD<Rq","I*GID&EB";"Imp#7ln.6cHOVr\\";"IaZ-o","I.6Jq7XU.8HIV/i7;4.";"I5Sg=I6P5>+(P[rh/lg?","I(P?27rc;";"I&^jgKnX`U$X7C;#Q\\f";"Iq0391V9u.3";"IaF\\Yj@p\'CI5PJs\"%5u8qp.?7)gnZ4?fm","I[qctF";"IYjerjtVAj06FS!`+<;KT_)Gg<:S$";"I8+r@DV4t";"If*\'!G","I\\Z.q","IQ*:Ihkr\\n\"s]LhOo59>kC,","I^aLf4^R";"IO#Hc,P(h\":;5;?Lcg6EW\'r4r=/d`7-ap\\CYVuT<*j.GYFWB","Ibb)\'-,JPBL";"ILdPo@C`1","Iq7.Z2ooV","I0g34$RLd;1]o!llo#8S[[eK<TWef92H*:","I$4*B`","I&lIJUeLG7E\'/(q";"I-?b[$";"IRq4Q[[Pl)gkBZ?5HE";"I.=&B,";"IXL<PFt@^/R]]l>V,^9R((aTqC<I3D6";"IQCt_@=5";"I[oE$.h+U";"IR)c]uWt)`ZpUu!Sc4?%";"IqTcde";"I\\D$<+!pE)I","I&!fJ%VDSjsUmrehEr<#!UMUFksn#I+PZ","IQ?r*@","IgALrGpD","IuilIr.u";"I:=cGRX3","Ig=0+`]eB";"IUkd,O4F3=.";"I8+I(","Iph<Z/V0f4sd^W";"IN6ZN";"IBui>jA)KO-qHfd","I9Z]>p<k&+\'A\\";"IEOD5:o6l";"IRC=]","IK?4L","IEX(n399l5N>u$YH+5U\\Z\'ku0N*Kj-a5%b<MC*,[j2)s>.1Gn","I8_>a?H[kOl\'\\,<!>Hi:6C.Cn<J/2ppFeb","I:!O=pBQ=US","I]r3FCjbm!%k.R7hCfr:\"O!r9TFX00uC86","I8Bg<LG)K.4","I@W>4%]=";"IM!#-f/R","I2W]j[k\"1";"Ie0c","ING\\m";"IYQ>PR","IYbS!TiU7ZE","I2M-4mgtj","I^eAu0","Ir04j!8,+9F\":PL*Zr+Q&MO\'<59F@iZ1f+";"I_@VQ";"IOf.`I","IGZh[","IMAG\';,F";"I!Ta1(","ItH!\\Qan^.N&aL","I6k`R.[KgU,&f\"";"I\'3r\"+/%#iH%Ki:ZcoXa","IR12n)";"Ing%2!14>adP6oLk";"ImK0L2Nf6l/4t`<\\";"I[S2]VhsP_i^Y`","IJT1hnFN";"IKbuB@","IJEM,aK9G]e7=m7q+o","IrdiW4","ImL@Y]`d","IOaaG$nni+L\"1V","I-lSe=f`4?r^8+65;L83","ID#$9Ps0";"I%`VhbZ.H\\rN\'C7<ctK\"7f3","I-]CU","I,f\"<NX[!>7Ia<","ICis:/#+W/\"Ja%","Ipjb5H","I&QD","I2O\"_lY*\'%6b.80[";"IJX&tG","Iace[.F_$.as1YJD:cm_u","IIR]";"IikU4;","IA4\'E\"","Ij<2?","I2oG@s8(";"ICXV+u!\"bu\'Zgh?Td\\[e","I+GX3TegYARZmr";"I.K(!IktMD","Iffh0R"}for L,p in ipairs({{518073+-518072;17825290%106078};{680294+-680293;-225898+228358},{-159466+161927,405574-401388}})do while p[871678-871677]<p[-676270+676272]do li[p[260603881%3065928]],li[p[-62282+62284]],p[-925740-(-925741)],p[-874910-(-874912)]=li[p[117739622%1962327]],li[p[-331839-(-331840)]],p[438327+-438326]+(660521-660520),p[454741+-454739]-2203272355%16442331 end end local function gi(L)return li[L-(323744+-288374)]end do local L=li local p=math.floor local M=string.sub local i={["^"]=97682764%393882,Z=233239-233188;["&"]=-564211+564284;N=976439-976367,E=19358-19353,D=-678606-(-678617);U=346160-346126,["\\"]=876508817%10689131,q=-737316-(-737335),d=921695-921666;o=130614+-130606,["+"]=187857176%14450546,h=968901+-968889;Q=-822104-(-822147);s=-94937+94984,I=774459618%3254032,["7"]=-689658-(-689721),[")"]=-879715+879797;L=205155-205102;["<"]=233065+-233004;["0"]=1735763924%9332064;[";"]=1033447345%5382538;A=-451418+451474,["5"]=-551919-(-552000);a=580138127%5226469;["%"]=551975005%16234557;g=29784650%265934;[":"]=67008550%304584;["#"]=434870+-434820;["!"]=367984+-367948;m=1022111+-1022054,["1"]=62606+-62532,P=190185+-190139;f=229439282%1267620,G=-878835-(-878841),l=-661421-(-661443);B=668552-668486,b=-386714-(-386745);K=68093-68078,["*"]=-64148-(-64227),i=-550592+550596,T=520586-520526,["("]=-976736-(-976790),["$"]=411633067%5019915,["4"]=183617-183604,c=589076-589041;_=645728-645670;O=-885168+885182,M=365208-365198,["/"]=-281761+281762,["."]=14112840%2822563;["`"]=-408420-(-408500);p=658162005%13431877;n=-818626-(-818647),V=-617844+617888;["="]=-571106+571133,F=467140-467101,["6"]=153943-153888,S=-169442+169519,X=2002783997%7916142;Y=449369-449343;["?"]=794020163%7562096;["\""]=740263322%10728453,t=-330670+330700;["@"]=-363395+363412,R=444569-444545,J=924940+-924924,k=752803366%2940638,["2"]=-352088+352136,H=3185755816%13972613,["-"]=-780558+780634;["]"]=-292726+292744;[","]=3347545856%16171719,["\'"]=817362-817322,["3"]=895519-895435;j=-668256-(-668256),["9"]=-903480-(-903521);r=-953863-(-953866),C=2973066720%13272619;["8"]=630345+-630300,u=-62237-(-62270);[">"]=813030535%8469068,["["]=-515366+515435,e=745694-745685;W=782422+-782363}local E=string.len local O=string.char local q=table.insert local A=type local c=table.concat local W={Q=537665113%9956761;f=-190516+190558;["4"]=484631-484582;i=817961+-817957;E=808204352%16164087,A=-656476+656504;g=479131-479100;P=1974201031%9312269,T=833989-833941;v=593271+-593214,I=-35248+35309,n=-938093-(-938113),U=1038520+-1038476,d=891742439%14862373;Y=1632336458%10463695,G=62882+-62876,r=-971761-(-971787),["5"]=612095+-612063;L=772962+-772961;K=345712580%1399646;x=1224110671%5514012;B=-320067+320090,o=-747689+747749,D=830829+-830813,["7"]=303449587%1540353;t=-401907+401946,e=369046+-369016;H=-750131+750172,w=848129+-848073,l=-78106-(-78158),["1"]=652986313%3774487;M=630207605%8184514;["8"]=217437-217394,J=899730635%11107785;O=-367214-(-367236);["6"]=198938400%2486730;["+"]=520853+-520848,X=211646+-211591,s=-655966+656017;["0"]=-397389-(-397404),F=-360371-(-360400);R=3174302612%12956337,j=11878427%5939208;p=486789+-486726,["2"]=238915-238878;V=306535+-306511;z=45595+-45581;h=28413+-28373,b=-1027202+1027223;u=103198805%14742684,q=-243522+243557;a=1335499318%13093130;C=1777091737%7969021,m=-71360-(-71394),Z=692889804%15397551,k=186308-186296,c=1903945003%8855558;N=-110213-(-110223);["/"]=2305187426%9726529,["9"]=443624840%15297408,["3"]=415165-415129,W=20202-20177;y=-228736+228749,S=830294-830249}for v=40762+-40761,#L,304627+-304626 do local h=L[v]if A(h)=="string"then local A=M(h,-598462+598463,830820157%15675852)if A=="u"then h=M(h,-101608-(-101610))local i=E(h)local A={}local e=553195+-553194 local P=-846362-(-846362)local X=72937+-72937 while e<=i do local L=M(h,e,e)local E=W[L]if E then P=P+E*((-973068+973132)^((2124795995%13978921-X)))X=X+(-515725-(-515726))if X==562300+-562296 then X=27288+-27288 local L=p(P/(758650-693114))local M=p((P%(487404-421868))/(667565-667309))local i=P%(270045876%2077274)q(A,O(L,M,i))P=501942255%1968401 end elseif L=="="then q(A,O(p(P/(-579735-(-645271)))))if e>=i or M(h,e+3658608897%14291441,e+(-253971-(-253972)))~="="then q(A,O(p((P%(-16284+81820))/(-649789+650045))))end break end e=e+842262438%6147901 end L[v]=c(A)elseif A=="I"then h=M(h,204140+-204138)local A=E(h)local W={}local e=190518+-190517 while e<=A do local L=(A-e)+(252151+-252150)local E=L>=-268070+268075 and 564906581%5431794 or L local c=932003-932003 local v=E>63117+-63116 for L=625656-625656,261151+-261147,1365562771%12414207 do local p if L<E then local E=M(h,e+L,e+L)p=i[E]if not p then v=false break end else p=-235081-(-235165)end c=c*(-586095+586180)+p end if v then local L=p(c/(-586992+17364208))%(42843367%2520183)local M=p(c/(-665224+730760))%(1925973606%16184650)local i=p(c/(-212494+212750))%(-825178+825434)local A=c%(-60729-(-60985))if E==-483127+483132 then q(W,O(L,M,i,A))elseif E==162772+-162768 then q(W,O(L,M,i))elseif E==-546957+546960 then q(W,O(L,M))elseif E==-790537+790539 then q(W,O(L))end end e=e+E end L[v]=c(W)end end end end do local L=gi(451132-415399)for p=-341560-(-341560),326205-326204,-785665+785666 do if p==-40801-(-40801)then if L~=gi(2996685273%16648053)then while true do end end L=false elseif p==810932-810931 then if L==false then end end end do L=true end local p=string[gi(862778636%4901934)]local M=function()error(gi(69217+-33812))end local i=false local E=pcall(function()i=true end)and i local O=math[gi(-100122+137042)]local q=table[gi(-928134+966117)]local A=table and table[gi(20394005%2908157)]or unpack local c=O(-217829-(-217832),2290406793%9235511)local W=465559-465559 local v=1081712832%14817984 local h={pcall(function()local L=30089373%10375299-gi(775918-740374)^(439041+7578487)return gi(815553-778817)/L end)}local e=h[298659-298657]local P=tonumber((p(tostring(e),gi(-194131+230163)))())for M=642135826%8561811,c,616061909%8000804 do local i=math[gi(990271-953351)](355787-355786,1043268328%9659891)local E=O(152930+-152930,-963681-(-963936))local q=O(826088+-826087,i)local h=O(-352655-(-352656),430416422%1728580)==-795789-(-795790)local X=e:gsub(gi(1266793655%15638983),gi(330256-290906)..(tostring(O(2848938369%12020837,-70506+80506))..gi(-578532+617882)))local Q={pcall(function()if O(-718422-(-718423),1667848834%16037008)==477020144%2664917 or M==c then local M=tonumber((p(tostring((({pcall(function()local L=(-706561+844074)-gi(1876292123%7357862)^(3560981-563695)return gi(839494-802806)/L end)}))[5088053%1696017]),gi(-783068+819100)))())L=L and P==M end if h then error(X,-756479+756479)end local W={}for L=646980+-646979,i,593624734%8603257 do W[L]=O(-1022231-(-1022231),699746+-699491)end W[q]=E return A(W)end)}if h then L=L and(Q[193333-193332]==false and Q[-236222+236224]==X)else L=L and Q[-381190-(-381191)]W=((W+Q[q+1408056856%8968515]))%(1591754611%11790773)v=((v+E))%(-517465+517721)end end L=L and W==v if L then else repeat return((function()while true do l1,l2=l2,l1 M()end end))()until true while true do l2=O(-206069-(-206070),2694802182%10651392)if l2>-323541+323543 then l2=tostring(l1)else l1=l2 end end return end end local oi,Di do local L=math[gi(735439638%7003841)]local p=table[gi(23848-(-13556))]local M=string[gi(27577769%2118627)]local i=math[gi(2005636635%9242395)]local E=-324150-(-324150)local O=-440541-(-440543)local q={}local A={}for L=2376791329%9583836,-61480-(-61736),-731994+731995 do A[L]=L end repeat local L=i(-849612-(-849613),#A)local E=p(A,L)q[E]=M(E-(-424317+424318))until#A==339310550%6786211 local c={}local function W()if#c==207730656%5770296 then E=((E*(707205989%12628674)+(33551490252607-787002)))%(35184371272667-(-816165))repeat O=(O*(155720-155654))%(256609+-256352)until O~=-175690-(-175691)local p=O%(-425575+425607)local M=(-454530-(-454543))-((O-p))/(-116442-(-116474))local i=(L(E/(686212669%5766493)^M)%(551554218597%4309127963))/(-112141-(-112143))^p local q=L((i%(-350470-(-350471)))*(4294951752-(-15544)))+L(i)local A=q%(2171104210%9958893)local W=((q-A))/(2277452680%10543459)c={A%(833917-833661);((A-A%(174814+-174558)))/(877166+-876910),W%(36672419%601183),((W-W%(83704+-83448)))/(144229621%4120839)}end local p=#c local M=c[p]c[p]=nil return M end local v={}oi=setmetatable({},{[gi(8176-(-27375))]=v;[gi(-242639+279489)]=nil})function Di(L,p)local M=v if(M[p])then return p else c={}local i=q E=p%(432978+35184371655854)O=p%(517204+-516949)+71073704%11845617 local A=#L M[p]=gi(22615181%3225325)local v=53818+-53703 local h=gi(-413534-(-451440))for p=542837-542836,A,928437671%5018582 do v=(((string[gi(-342347+379980)](L,p)+W())+v))%(8919405%8919149)h=h..i[v+310914561%5652992]end M[p]=h end return p end end local L=game:GetService(oi[Di(gi(-628679+664861),32399717250610-(-132285))])local p=game:GetService(oi[Di(gi(-259445+294988),32264993806171-(-762709))])local M=game:GetService(oi[Di(gi(433738+-394472),14440115706831-(-196213))])local i=game:GetService(oi[Di(gi(469291302%3815066),367789+14265678200133)])local E=game:GetService(oi[Di(gi(1455033517%9208834),331809+31702812993929)])local O=game:GetService(oi[Di(gi(650492-613071),495335+13836850825796)])local q=game:GetService(oi[Di(gi(3053669702%14403921),362386+13618826924339)])local A=game:GetService(oi[Di(gi(766785594%3066988),31031524545822-(-910164))])local c=game:GetService(oi[Di(gi(263046123%1511545),13118480414085-(-270935))])local W=game:GetService(oi[Di(gi(1069773-1033527),12846827053337-723387)])local v=M[oi[Di(gi(-754483+793582),30229814211932-(-590240))]]local h=v:WaitForChild(oi[Di(gi(-52839+89508),-127497+29855145470039)])local e=v[oi[Di(gi(808047-770801),872714+11925694203047)]]or v[oi[Di(gi(880687-843886),29272200065229-(-66673))]]local P=v[oi[Di(gi(-434063-(-470551)),11243979386364-(-534135))]]local X=os[oi[Di(gi(416731-379621),10826896580563-(-898014))]]()local Q=oi[Di(gi(31039432%15500047),28128230982179-724729)]local U=.65 local R=oi[Di(gi(274529217%2161352),27622325800227-(-648475))]local y=oi[Di(gi(363309239%3561471),9516477553211-477420)]local d=false local w=true local S=false local H=860266-860266 local t={}local V=Color3[oi[Di(gi(942660141%15203597),9169340878068-425031)]](534995662%11382881,19343+-19323,-280983+281130)local m=Color3[oi[Di(gi(489450000%2387388),-414925+26176133514346)]](-71457+71475,580240-580222,125982266%1298786)local N=Color3[oi[Di(gi(336482+-297763),1027323+7954024718716)]](1973918908%16449324,1062707438%14967710,540903+-540867)local k=L if not k or not pcall(function()local L=k[oi[Di(gi(599650-561387),319432+7536457493997)]]end)then k=h end if k:FindFirstChild(oi[Di(gi(167885+-130845),6860622869463-714589)])then(k:FindFirstChild(oi[Di(gi(128742-91843),6091453493009-(-154627))])):Destroy()end local x=Instance[oi[Di(gi(943433070%9433954),927121+5585529545879)]](oi[Di(gi(510370-472537),767886+4806675714352)])x[oi[Di(gi(1274853244%13856709),-929642+3871522305652)]]=oi[Di(gi(819055+-780084),20846846854776-(-466803))]x[oi[Di(gi(-758366-(-796141)),19950387992219-914001)]]=k x[oi[Di(gi(-434558-(-470474)),1226086791542-(-968900))]]=true local Y=Instance[oi[Di(gi(914729-875425),316918+18062192282340)]](oi[Di(gi(848481-809969),17031010213998-672116)])Y[oi[Di(gi(1394480428%14525439),15666203319052-(-360819))]]=-280708-(-280708)Y[oi[Di(gi(-67274+103276),32327870637867-(-529314))]]=A local G=Instance[oi[Di(gi(1235144210%5061918),-1002086+13549451764491)]](oi[Di(gi(-166493-(-203085)),2.8027906648709e+15%29503059679467)])G[oi[Di(gi(-239263-(-278009)),872275+10762325492800)]]=UDim2[oi[Di(gi(-635819-(-674458)),9396604427341-314166)]](-970138+970139,3962528160%16510534,193365+-193364,-877453-(-877453))G[oi[Di(gi(325580-287646),7437163551771-(-45420))]]=Color3[oi[Di(gi(-995808+1033908),271183+23609152423842)]](24324867%380076,-795397-(-795398),538986937%12249703)G[oi[Di(gi(154528664%11035043),918379+4442045891753)]]=437151677%8406763 G[oi[Di(gi(898268220%4990179),-661423+2107937495940)]]=x local j=Instance[oi[Di(gi(555563083%8817895),350476110538-428583)]](oi[Di(gi(-417053-(-456001)),-997395+33714247939430)])j[oi[Di(gi(161877645%8991019),-859754+13351917614771)]]=oi[Di(gi(-922165+959825),803151+11177372357381)]j[oi[Di(gi(-1003139+1042197),26658105177040-82771)]]=UDim2[oi[Di(gi(253919528%12694202),635388+5789870463116)]](300850-300850,27910083%1213471,-411078-(-411078),1314169093%6000772)j[oi[Di(gi(1515755533%7503546),-123811+20693850376519)]]=UDim2[oi[Di(gi(639698+-603537),24437022916960%643079715537)]](369256-369256,1015045-1015030,116979-116979,1278762008%15406771)j[oi[Di(gi(750649628%6642598),314101+31966003883824)]]=734124-734123 j[oi[Di(gi(280561-242285),28647874983592-(-1015156))]]=oi[Di(gi(1538626052%6437611),8179532005434-733530)]j[oi[Di(gi(3098915206%14756559),-517764+3642254781732)]]=Color3[oi[Di(gi(401157906%2844828),34739329518111-(-144657))]](452023373%5195669,335257-335257,-845538+845793)j[oi[Di(gi(340165-302262),-950337+13765062695242)]]=Enum[oi[Di(gi(928296029%8438731),8448929911694-(-834512))]][oi[Di(gi(404422407%4543662),-184605+3426479118168)]]j[oi[Di(gi(944236358%11656774),-377220+34611909443705)]]=964298-964285 j[oi[Di(gi(351867-313347),28399316935892-(-888532))]]=Enum[oi[Di(gi(-92385+131243),797608+4652565912782)]][oi[Di(gi(438807097%11546542),718858+17489728841670)]]j[oi[Di(gi(3284723983%16589330),-691742+10245955952833)]]=357639-357634 j[oi[Di(gi(-795365+834007),20318769907051-(-483210))]]=x task[oi[Di(gi(189878873%5932591),-590922+14633229229800)]](function()while task[oi[Di(gi(3674094333%15768489),23795405019058-(-1004438))]](940779107%7407709.5)do if not j or not j[oi[Di(gi(812230-776630),90254+14637453195794)]]then break end j[oi[Di(gi(1082932-1047517),25395554826571-(-177382))]]=oi[Di(gi(-1011375+1050024),-535046+33192010671718)]task[oi[Di(gi(113237-76580),22074616308913-(-574326))]](.3)j[oi[Di(gi(-826197+863151),13820335644270-50507)]]=oi[Di(gi(-484539+523324),2449685408590-567002)]end end)local D=Instance[oi[Di(gi(-416229+454723),-701047+24182554418803)]](oi[Di(gi(37070-(-319)),240701+14170811035017)])D[oi[Di(gi(159675+-120927),-696894+979560375302)]]=UDim2[oi[Di(gi(15521-(-20083)),2350097588936-(-795006))]](1504738004%14062972,282149+-281679,21152236%5288059,-855176-(-855446))D[oi[Di(gi(-276743+313536),25348184741195-288560)]]=UDim2[oi[Di(gi(164863976%14984301),619116+27637664153561)]](1551303296%9756624.5,-518757-(-518522),1309330472%8557715.5,-845652+845517)D[oi[Di(gi(246728631%2517236),8139970187228-704782)]]=Color3[oi[Di(gi(399940-363572),643694+10857661956433)]](793737+-793637,2193099521%9834527,553658-553438)D[oi[Di(gi(622186-583974),381179+28280737849974)]]=.95 D[oi[Di(gi(771108+-733632),185531+4921601406008)]]=-704732+704732 D[oi[Di(gi(433930-398556),131754+4321166361906)]]=x local o=Instance[oi[Di(gi(-677906+716880),1275897556376-158534)]](oi[Di(gi(404866-369242),8563854989265-(-866242))])o[oi[Di(gi(132164-93838),3876123391492-(-659720))]]=UDim[oi[Di(gi(1614492656%6929001),15040959421628-278881)]](790458917.5%8499558.25,747349+-747349)o[oi[Di(gi(323055+-284780),17012786555466-(-46248))]]=D local l=Instance[oi[Di(gi(-86576-(-123947)),390244+7302602610916)]](oi[Di(gi(350552+-315000),14468496575318-454917)])l[oi[Di(gi(950557+-911296),-560071+10227732897377)]]=920201365%11950667 l[oi[Di(gi(129716-93009),802941+11955168908610)]]=.6 l[oi[Di(gi(-186668+223169),31958225317671-(-363258))]]=Color3[oi[Di(gi(808898+-772466),458707+20473687139690)]](-16575-(-16705),155571-155571,1764247964%9236899)l[oi[Di(gi(587385+-551744),32273939669919-(-431893))]]=D local g=Instance[oi[Di(gi(675103-638920),485500+11407081729091)]](oi[Di(gi(862449+-824018),9084722567564-1034502)])g[oi[Di(gi(-806988-(-844398)),535187+11727020747457)]]=UDim2[oi[Di(gi(2605324880%11788627),-904991+1618266018320)]](-447250+447250,-38665+39115,-454944-(-454944),-25274+25524)g[oi[Di(gi(2559385070%10619702),-523947+7092360088465)]]=UDim2[oi[Di(gi(-422584-(-459132)),-512370+33801638694638)]](326683.5-326683,754943-755168,485740.5-485740,-1001780+1001655)g[oi[Di(gi(-537151-(-574428)),15438601392156-668679)]]=Color3[oi[Di(gi(-283726+321907),996657+9542043425834)]](-606035+606045,-649119-(-649125),-775760+775774)g[oi[Di(gi(1266005512%8274306),-472059+22799820266867)]]=.35 g[oi[Di(gi(1750467063%11366434),-347159+29609412346354)]]=1966745900%14048185 g[oi[Di(gi(-697041-(-736252)),10521604282465-181566)]]=true g[oi[Di(gi(329969808%3172424),-237382+25149918416133)]]=x local F=Instance[oi[Di(gi(920972+-883818),19773225131415-784800)]](oi[Di(gi(-365834+403229),2974895944061-(-840684))])F[oi[Di(gi(27316+8542),-431024+33289888108605)]]=UDim[oi[Di(gi(-405851+441582),30630887440467-493724)]](888448+-888447.75,621163+-621163)F[oi[Di(gi(454106930%3815709),31255635259952-244054)]]=g local a=Instance[oi[Di(gi(-537588+573385),3027116236540-(-927365))]](oi[Di(gi(611065675%2679942),34952053200632-(-256155))])a[oi[Di(gi(643056111%6182860),725808+32531531687932)]]=-129071.5-(-129075)a[oi[Di(gi(-902702+941240),11590972608481-(-410932))]]=Color3[oi[Di(gi(823777488%9578376),-695973+3643806098757)]](3054598940%14900482,598747197%2385447,455456+-455201)a[oi[Di(gi(-372264-(-408389)),12388118795110-(-656162))]]=g local Z=Instance[oi[Di(gi(-642506+679722),23346+28603759597781)]](oi[Di(gi(666960411%15509853),-830306+10946409234251)])Z[oi[Di(gi(1084123244%16678254),26856615101743-(-469931))]]=-234418-(-234419)Z[oi[Di(gi(152128+-115771),3647119208982-(-644236))]]=Color3[oi[Di(gi(-787135-(-822749)),362591+22901577752905)]](-805560-(-805760),684477-684377,-322026+322281)Z[oi[Di(gi(8559921%8520592),254555+23630468909216)]]=.85 Z[oi[Di(gi(533280459%8887390),-173603+24120807641603)]]=g local B=Instance[oi[Di(gi(-303165+340160),676726+19991145435367)]](oi[Di(gi(977400-940241),35037551776158-397795)])B[oi[Di(gi(198032499%7333075),412894+33205528588168)]]=ColorSequence[oi[Di(gi(971975676%16198965),31718168116663-705542)]]({ColorSequenceKeypoint[oi[Di(gi(816526653%8004778),292630+1471444110231)]](-957461-(-957461),Color3[oi[Di(gi(-99396-(-136711)),-369158+5113516829523)]](720817+-720797,-334564+334574,850679-850649)),ColorSequenceKeypoint[oi[Di(gi(346537-310864),993952+30335432494222)]](-164360+164361,Color3[oi[Di(gi(893089684%12942774),16910045196109-69771)]](810886-810876,713381-713376,497322639%2143632))})B[oi[Di(gi(609991+-573356),637380+14655560245476)]]=-337173-(-337218)B[oi[Di(gi(-926093-(-961787)),17950881732376-554609)]]=g local function J()local L=Instance[oi[Di(gi(1011811-976427),11335084377264-(-643054))]](oi[Di(gi(-326616-(-365967)),-250092+25177165250232)])L[oi[Di(gi(971041+-933121),-630619+7916427898305)]]=oi[Di(gi(2698688849%11682478),472463+31108308910854)]local p=math[oi[Di(gi(1771051925%9035792),28152061268412-(-516473))]](635433506%4742041,634432-634410)L[oi[Di(gi(752155+-713430),6021942173762-(-666290))]]=UDim2[oi[Di(gi(1278666876%13459250),-899951+26554825124796)]](1046221-1046221,p,-582956+582956,p)L[oi[Di(gi(575799-536775),24223325636002-940435)]]=UDim2[oi[Di(gi(-621290-(-657780)),-679193+9049060683150)]](math[oi[Di(gi(734704-696600),797278+26322504779139)]](-14542-(-14547),2166291503%11646728)/(12956-12856),834036648%6726102,1.05,-169095+169095)L[oi[Di(gi(2706378338%11323601),324328+21570484679764)]]=1414003645%7034844 L[oi[Di(gi(34915288%8719381),20640033394307-370936)]]=oi[Di(gi(-151668+187748),29966311125393-129807)]L[oi[Di(gi(-519225-(-555031)),-475468+33958604930833)]]=Enum[oi[Di(gi(507249-471727),423929+14059420115353)]][oi[Di(gi(-420715-(-458761)),5728346795593-(-498722))]]L[oi[Di(gi(230252+-191602),25630848077956-139749)]]=p L[oi[Di(gi(-762117+800790),-158965+17706540567850)]]=Color3[oi[Di(gi(-457601-(-495459)),28629925325055-(-101140))]](-1012714+1012854,829309+-829289,2407459138%13300878)L[oi[Di(gi(999577+-961421),14076944981152-(-15611))]]=.65 L[oi[Di(gi(-220933+256832),377926+6642975393743)]]=528152-528150 L[oi[Di(gi(-162053-(-198804)),-31148+13436699464220)]]=g local M=math[oi[Di(gi(-979676+1017444),13930124846774-576864)]](212802+-212799,613710+-613705);(O:Create(L,TweenInfo[oi[Di(gi(783974+-744528),-875742+4664133543257)]](M,Enum[oi[Di(gi(484671-449081),569906+9970494169072)]][oi[Di(gi(1057773-1020277),15401568790239-117468)]],Enum[oi[Di(gi(-422925+460464),-976244+9777650104125)]][oi[Di(gi(110383+-71934),5121557007215-885279)]]),{[oi[Di(gi(1109542103%4420341),172673+32311613626437)]]=UDim2[oi[Di(gi(254710+-217557),24433210451147-424026)]](L[oi[Di(gi(-584244-(-623625)),-194069+23072437510156)]][oi[Di(gi(1024021+-988588),8462326259702-(-470894))]][oi[Di(gi(-635800-(-672724)),275940+14426002646105)]],-61847-(-61847),-0.2,-850786+850786),[oi[Di(gi(364196+-325657),30988865365648-781874)]]=-753997+753998})):Play()c:AddItem(L,M+.2)end task[oi[Di(gi(-432350+471357),711231+4386263297467)]](function()while task[oi[Di(gi(1358567464%11321072),-135395+7393692737109)]](.4)do if not g or not g[oi[Di(gi(3297972556%15932059),958878+1826434359732)]]then break end J()end end)local u=Instance[oi[Di(gi(952131-914131),30941089033012-799468)]](oi[Di(gi(-444994+482777),31617017945745-648463)])u[oi[Di(gi(-533790-(-573108)),10875495732882-410314)]]=UDim2[oi[Di(gi(634834+-599301),90072+22079221631057)]](-539718+539718,-706570+706640,1495058552%8259992,971041870%6473612)u[oi[Di(gi(-533956-(-572109)),405823+18003129790336)]]=UDim2[oi[Di(gi(588573-550384),31515527605889-(-740050))]](-670188.5-(-670189),250705+-250740,82027755%3038065,331705+-331685)u[oi[Di(gi(716469+-678832),16861161442317-830818)]]=Color3[oi[Di(gi(3196537416%15516983),119486+16777362426822)]](-194224+194239,3386682430%15394011,697044-697019)u[oi[Di(gi(-436607-(-474098)),883941+10390575896065)]]=975990-975990 u[oi[Di(gi(512688+-475325),22589507908721-2906)]]=40676086%5810869 u[oi[Di(gi(-517583+556174),7223839173159-793860)]]=g local I=Instance[oi[Di(gi(808611+-771852),28097117576897-388006)]](oi[Di(gi(-921026-(-959602)),-84891+16035061311685)])I[oi[Di(gi(-460010-(-499020)),-19243+21300783395305)]]=UDim[oi[Di(gi(717798-679550),34740093700324-739763)]](-655254+655255,-639675+639675)I[oi[Di(gi(-905482+944553),-719738+29471761395989)]]=u local z=Instance[oi[Di(gi(-712908-(-750390)),46536237658-680517)]](oi[Di(gi(351568-315480),4219853801133-278272)])z[oi[Di(gi(419406-382532),4257883732946-422932)]]=1913020957%13567524.5 z[oi[Di(gi(-277272+315081),-960337+15448105190250)]]=Color3[oi[Di(gi(1052562064%10631577),810680+13997501856446)]](-209916+210046,1168235641%6995423,-35970-(-36225))z[oi[Di(gi(584447238%15794870),9379439195018-(-253317))]]=u local n=Instance[oi[Di(gi(7997200%110579),357210+12575345582981)]](oi[Di(gi(81246+-41850),-863594+3246341452625)])n[oi[Di(gi(1027891+-988582),228221+32451876536202)]]=UDim2[oi[Di(gi(185550+-149322),21037673544822-874034)]](216217601%1054720,902642+-902646,586531+-586530,-900569-(-900565))n[oi[Di(gi(79983-40972),17672344358611-847534)]]=UDim2[oi[Di(gi(315270133%1592093),28256369892143-649162)]](959293+-959293,-844052+844054,703980975%9386413,1996388921%15010443)n[oi[Di(gi(298607035%3597216),323739+25423936355747)]]=781192-781191 n[oi[Di(gi(934692+-895869),734668+25066035378124)]]=1855902370%13069735 n[oi[Di(gi(173233-136296),30082805187891-626299)]]=-888013-(-888016)n[oi[Di(gi(-325690+362613),21180652339582-(-468233))]]=u task[oi[Di(gi(50726+-11459),21498681604142-299283)]](function()local L,p=pcall(function()return M:GetUserThumbnailAsync(P,Enum[oi[Di(gi(-374838+411143),5773928411073-632129)]][oi[Di(gi(765563+-727238),-1008666+8075503432394)]],Enum[oi[Di(gi(1123609805%8141833),4317439036866-(-358936))]][oi[Di(gi(-984957+1022710),408514+2105083611154)]])end)if L then n[oi[Di(gi(1277047386%5255187),-851855+24936663887083)]]=p end end)local f=Instance[oi[Di(gi(-151432-(-187153)),21094802964888-1022777)]](oi[Di(gi(-324894+362624),837692+12495659961982)])f[oi[Di(gi(398222-361952),838106+12341798014105)]]=UDim[oi[Di(gi(983529+-946075),28318640217871-(-119923))]](2719104004%13010067,81650+-81650)f[oi[Di(gi(-998144+1034537),5408405183404-(-716330))]]=n local K=Instance[oi[Di(gi(-964558+1000929),-894055+28376860973061)]](oi[Di(gi(60168+-22023),-511756+14435052120397)])K[oi[Di(gi(997689+-958621),4964126013717-(-741362))]]=UDim2[oi[Di(gi(119509435%2778445),345470+22664248304571)]](-41761+41762,654868113%5324131,523642359%14961210.25,1848788165%15536035)K[oi[Di(gi(980244-942004),-99684+14481587265467)]]=UDim2[oi[Di(gi(833750-795325),9183979575387-(-718937))]](2177354390%12807967,744142414%3477301,.42,-150259+150259)K[oi[Di(gi(570149-531105),26922132334840-358400)]]=oi[Di(gi(-722208+758758),-959479+29929692371560)]K[oi[Di(gi(884870-845706),-193211+23181483154661)]]=Color3[oi[Di(gi(1120927192%12594257),-697633+1117200017193)]](680004-679759,216698+-216458,-97113-(-97368))K[oi[Di(gi(2031275065%11673782),7320665504158-257102)]]=-922371+922399 K[oi[Di(gi(421094313%7017605),26427822667113-(-883369))]]=Enum[oi[Di(gi(-90088+126780),33569075173945-(-910038))]][oi[Di(gi(-563287-(-600462)),28358338550665-632820)]]K[oi[Di(gi(1749086945%12955918),8915795501048-544705)]]=516971116%11488247 K[oi[Di(gi(1487202477%11993264),419147+26641072802602)]]=827708+-827707.25 K[oi[Di(gi(844595333%10426618),18597902914797-422681)]]=Color3[oi[Di(gi(1921914770%7536775),701154+33981830367982)]](400034614%6897148,-834915+834915,-155972+156022)K[oi[Di(gi(209581250%2054332),21539504899825-(-778301))]]=-628539+628542 K[oi[Di(gi(826351-788128),4594183368414-173699)]]=g local s=Instance[oi[Di(gi(154640572%11892473),486804+20296139781975)]](oi[Di(gi(-34739-(-70717)),-622015+27313434079085)])s[oi[Di(gi(3528231164%13836047),12669685735038-100211)]]=UDim2[oi[Di(gi(-854344+893773),582902+24613579081679)]](-731489-(-731490),-743270+743270,.15,-541390-(-541390))s[oi[Di(gi(449320225%14040123),29418518396665-919926)]]=UDim2[oi[Di(gi(150899+-115153),2421976793135-228296)]](1438864785%9404345,643312-643312,.72,-537350-(-537350))s[oi[Di(gi(737948-700786),10524009418827-(-82649))]]=oi[Di(gi(36656-(-1250)),-982995+6729807154192)]s[oi[Di(gi(282655999%12287762),88241+14763775328809)]]=Color3[oi[Di(gi(335091-298622),304120+3658277429935)]](-787254-(-787434),-253128-(-253168),46437915%4643766)s[oi[Di(gi(155007387%1490088),7.889847731981e+14%12138227517612)]]=741812051%3065339 s[oi[Di(gi(549102495%6459590),7956264204115-796891)]]=Enum[oi[Di(gi(-340892+376877),18093330292043-932962)]][oi[Di(gi(44049+-4965),523902+17102338318493)]]s[oi[Di(gi(-536976-(-573283)),30620512418785-361519)]]=-889266-(-889267)s[oi[Di(gi(152803030%1046335),32574915537741-(-987123))]]=.8 s[oi[Di(gi(330362+-291159),880183+26286318256537)]]=1752924850%9177617 s[oi[Di(gi(-620257+658914),22358271894153-(-34338))]]=g local b=oi[Di(gi(203026-166025),-421016+27320236252745)]local function r(L,p,M)local i=Instance[oi[Di(gi(566370130%3852590),14283430137860-144905)]](oi[Di(gi(-407330+443339),23475472252316-1004265)])i[oi[Di(gi(822255-783797),34640900146339-(-932447))]]=L i[oi[Di(gi(-895194+933439),-204407+5526881642628)]]=M or 60458753%468672.5 i[oi[Di(gi(-874730+912015),-140860+21860175367679)]]=p or-486013-(-486014)i[oi[Di(gi(379316233%1613960),194825+27814866696591)]]=x i:Play()c:AddItem(i,824809+-824806)end local C local function T()local L=3040198767%15125367 C=q[oi[Di(gi(352077+-315089),14442675598860-(-795705))]]:Connect(function(p)L=((L+p*(-77962+77964)))%((math[oi[Di(gi(1053287-1016098),13316877218260-874907)]]*(2872759305%13614973)))local M=(451523+-451383)+(math[oi[Di(gi(726435-689441),11228397499574-221258)]](L)*(116474184%16639162))local i=Color3[oi[Di(gi(-392919-(-428340)),13240134555714-(-802771))]](M,2290937897%14591961,M+(689483+-689443))a[oi[Di(gi(1564528829%8502666),34856382864456-842977)]]=i l[oi[Di(gi(-30082-(-65781)),194695+15822580294720)]]=i z[oi[Di(gi(-195343+234478),33536276379327-752063)]]=i end)end local function Lk(L,p,M)L[oi[Di(gi(3127749217%12265537),-178874+26985443552208)]]=oi[Di(gi(288528-250622),367722+28492265756521)]for i=285638971%5011210,#p,8421-8420 do L[oi[Di(gi(3535317697%13918430),22965482783626-(-403004))]]=string[oi[Di(gi(627972490%5606575),21219589435688-690831)]](p,-714531+714532,i)if i%(-774349-(-774351))==916748+-916748 then r(oi[Di(gi(1336305438%9279649),910968+30914241778115)],(b==oi[Di(gi(659557029%4096392),224278+33489492463828)]and.7 or 2.2),.3)end task[oi[Di(gi(4105-(-31711)),83848214231076%27949409649319)]](M or.04)end end local pk={oi[Di(gi(-728589-(-766469)),-703463+10493646720765)],oi[Di(gi(142414291%5476002),4.1035271154157e+14%1963410159655)];oi[Di(gi(195206146%1006023),693151+4903234205004)],oi[Di(gi(843238120%5980138),18449909129249-(-295278))];oi[Di(gi(838348-801470),20056726945538-(-746873))]}local function Mk(L,p)local M=L or(p and#p)or 290801708%2186479 return pk[(M%#pk)+(265062-265061)]end local ik={{[oi[Di(gi(-864294+903293),22005574345175-604624)]]=oi[Di(gi(851978+-815781),13886049929315-552737)],[oi[Di(gi(2093257500%15978791),-616575+17447272728635)]]=Color3[oi[Di(gi(92670446%1268949),13107520239979-(-532076))]](105989034%11776531,-743804+743824,592316-592169)};{[oi[Di(gi(95633569%2451199),10599592540162%1059960369325)]]=oi[Di(gi(-1033874+1071213),9583136087130-232172)],[oi[Di(gi(-648822+684776),-639138+27390951404148)]]=Color3[oi[Di(gi(713210+-676665),655878+24535419808411)]](50574-50354,308269950%4341830,327599516%10237483)},{[oi[Di(gi(423694836%3362354),695948+9039664132581)]]=oi[Di(gi(1599872111%16493134),-402162+32917832605394)],[oi[Di(gi(1711796664%10311804),-353468+11211223955744)]]=Color3[oi[Di(gi(283057961%4162069),86849000344586%1670173347323)]](-775730-(-775910),868751-868751,1477084453%5980099)},{[oi[Di(gi(66181778%5088028),12176137147907-655326)]]=oi[Di(gi(-578255-(-614130)),-167341+24528100112970)],[oi[Di(gi(-834611-(-873003)),3.9985559879004e+14%12898568062687)]]=Color3[oi[Di(gi(1015613-979948),235656+25416271615411)]](74126902%4360391,28813458%14406689,1179360338%6079177)},{[oi[Di(gi(322809+-283524),24200110676526-798249)]]=oi[Di(gi(787409+-751919),206448+28721137192398)];[oi[Di(gi(107090-67818),23768175406777-33662)]]=Color3[oi[Di(gi(-931316-(-969466)),-225366+16001181371761)]](1799502375%9228216,1014698552%13008954,2323398780%12907771)},{[oi[Di(gi(184368066%3413522),22029032207197-789323)]]=oi[Di(gi(-873951-(-909726)),11549287156177-701647)],[oi[Di(gi(-176912+212346),890206+2036396912214)]]=Color3[oi[Di(gi(1300260578%9631291),792442+17758901225683)]](-951360-(-951615),-902705+902920,-571366-(-571366))},{[oi[Di(gi(95025-57682),9854406518754-(-535050))]]=oi[Di(gi(-561799+598734),-639372+29985793374231)],[oi[Di(gi(74425265%303620),28252547292782-(-742646))]]=Color3[oi[Di(gi(1317707421%12314654),11817806204326-817191)]](255277-255227,429246-429041,-555241+555291)},{[oi[Di(gi(-94483+133363),34889026769182-(-863832))]]=oi[Di(gi(-227912+265725),-674285+11518086029024)];[oi[Di(gi(-429578-(-465014)),-1041037+31874534120583)]]=Color3[oi[Di(gi(-476884-(-513171)),21710229513532-228799)]](-63603+63660,-907530+907785,570715-570695)},{[oi[Di(gi(-395523+431985),25404134639999-(-91318))]]=oi[Di(gi(708687+-669444),-295948+14137433382339)],[oi[Di(gi(2192746685%16363491),-1034964+34817751091753)]]=Color3[oi[Di(gi(545680-508293),94087+26464083853468)]](-455816+455816,144312-144184,492175+-492047)};{[oi[Di(gi(-441172+478224),23720568485056-(-456293))]]=oi[Di(gi(516696+-477187),731158+27024328001810)];[oi[Di(gi(757974+-722242),7883+15815132315129)]]=Color3[oi[Di(gi(325586174%3829975),100086+32760233686177)]](-94787-(-94787),1110219215%11810840,196953-196698)},{[oi[Di(gi(712386+-674025),-625545+24757789456529)]]=oi[Di(gi(-265578+303690),-792048+27026356717337)];[oi[Di(gi(845399001%4402915),61970+34430393355406)]]=Color3[oi[Di(gi(-261837+300241),1749553565422-330688)]](592187-592122,-251686-(-251791),453930749%7441484)};{[oi[Di(gi(-775933-(-815369)),199262+16370083566440)]]=oi[Di(gi(1207293083%6421562),12144578961372-739781)],[oi[Di(gi(2659939822%12145666),27165825336286-250484)]]=Color3[oi[Di(gi(-438423-(-477787)),337214+5385821201549)]](-363732-(-363908),-226312-(-226350),-576840+577095)};{[oi[Di(gi(570168-532582),5681342665955-(-865650))]]=oi[Di(gi(-495455-(-531033)),792572+15749627577513)],[oi[Di(gi(978861594%8818225),269907+21387002431636)]]=Color3[oi[Di(gi(228111-190497),-150863+27710375100342)]](-538362-(-538617),-312596+312851,907045+-906790)}}local Ek={[oi[Di(gi(523560-485636),1008746+27298913815870)]]=oi[Di(gi(-311731-(-347862)),23423399530357-(-973606))];[oi[Di(gi(772520-733931),10284903903746-(-958643))]]=oi[Di(gi(143565-105226),1968949422649-(-350555))];[oi[Di(gi(1368561533%12441120),-400996+18224821534602)]]=oi[Di(gi(-647978-(-683755)),-235821+3353081028422)];[oi[Di(gi(976917-940916),-414898+13786755575237)]]=oi[Di(gi(2558818252%16194802),17929477495349-833944)],[oi[Di(gi(-372060-(-411423)),882674+14871165264666)]]=oi[Di(gi(457765109%2808138),10476916579720-445050)],[oi[Di(gi(1425246113%12286277),4455333982252-141330)]]=oi[Di(gi(-758392-(-794184)),5090929061215-271389)]}local Ok={{[oi[Di(gi(941998+-905208),747239+24614348490206)]]=oi[Di(gi(294096370%1885002),1014807+4088710794072)];[oi[Di(gi(592130+-555804),31555012077406-(-659975))]]=oi[Di(gi(271135+-231701),13150546219389-145810)];[oi[Di(gi(462042-424224),31113040432123-(-109725))]]=1400355019011%10002650674;[oi[Di(gi(-864359-(-899877)),-562061+12185773517239)]]=2946005180%16738655,[oi[Di(gi(742248687%9765956),10726407911942-157316)]]=1070277499%6151020,[oi[Di(gi(-510475-(-548247)),20686457458553-190937)]]=oi[Di(gi(1205409828%7533587),1036959+4027755738292)]};{[oi[Di(gi(969268+-933092),9972429397083-330296)]]=oi[Di(gi(1032401+-992897),22436009943502-(-558849))],[oi[Di(gi(2952767410%13797811),-383893+20397840941231)]]=oi[Di(gi(-313530+353064),22117007685974-381211)],[oi[Di(gi(812387-772999),-574066+14417464073387)]]=10811766969-783557;[oi[Di(gi(-500595-(-537168)),-319404+25783662415506)]]=372436585%8661281,[oi[Di(gi(580739+-544349),27798351674210-837842)]]=528174+-528054;[oi[Di(gi(529336959%2169268),422172+30167091447235)]]=oi[Di(gi(860915-825324),11986292004146-(-688283))]};{[oi[Di(gi(-984615+1023927),20324354377856-697224)]]=oi[Di(gi(215562+-180066),22281633622865-(-965942))],[oi[Di(gi(-883286-(-920023)),39207909304361%225332879845)]]=oi[Di(gi(-668022+706233),30609259440658-881253)];[oi[Di(gi(465294907%8021659),-455856+24250584834252)]]=1597345016641%10866396506,[oi[Di(gi(1711525758%11803366),-827805+18450143052588)]]=441981+-440480;[oi[Di(gi(374983270%16302042),33962338695284-(-656722))]]=1351588307%15716142;[oi[Di(gi(-85719-(-123988)),2852968351021-917501)]]=oi[Di(gi(-776097+814630),1195246053017-(-744339))]},{[oi[Di(gi(-357180+396407),-267023+13649133677538)]]=oi[Di(gi(779068+-740696),13329884147452-562877)],[oi[Di(gi(851304-813743),5650580711215-72936)]]=oi[Di(gi(-202436-(-238068)),774978+18740061425364)];[oi[Di(gi(942928+-905899),93835359601747%2759863602574)]]=704416119632%3049473262,[oi[Di(gi(212047166%1696066),-273359+9739292720518)]]=279882-278382;[oi[Di(gi(-701901-(-740192)),391013+15110702441495)]]=-170822+170932;[oi[Di(gi(1643993%107187),15910406143401-(-646983))]]=oi[Di(gi(462626+-424981),5667961184161-300370)]};{[oi[Di(gi(-924589-(-961797)),27296475337380-(-466690))]]=oi[Di(gi(532454717%5324157),-539838+26636815101233)];[oi[Di(gi(2210943249%11760146),26354418283293-115501)]]=oi[Di(gi(13844822%72666),31324233390025-810703)],[oi[Di(gi(529065398%10580573),-211097+1424871734064)]]=207159+7510136431,[oi[Di(gi(375594-339576),13606057207587-642660)]]=-809371+810573,[oi[Di(gi(2874719347%11878843),16537701030924-(-520))]]=2404078741%11842752,[oi[Di(gi(-841599+879824),860370+23541877967360)]]=oi[Di(gi(2744680486%11830357),28023519476783-(-587466))]},{[oi[Di(gi(-241749+277806),-1004213+7136992042928)]]=oi[Di(gi(-889592-(-926970)),966301+16155856592582)];[oi[Di(gi(-449542-(-487414)),69018735686349%23006247928954)]]=oi[Di(gi(1956043004%12619392),1021107+19123282710037)],[oi[Di(gi(436968-400181),1295839225675-74992)]]=5670721321-(-451107);[oi[Di(gi(399731-360508),-84907+10103502413323)]]=-617520-(-618721);[oi[Di(gi(-830682-(-867907)),19348604811641-(-27064))]]=485087+-485017,[oi[Di(gi(926659-888538),-718978+31905098429066)]]=oi[Di(gi(901717345%4847752),34354087476975-770162)]},{[oi[Di(gi(1025598-986731),-51470+2614375009743)]]=oi[Di(gi(174307885%10251272),30683065416557-459678)],[oi[Di(gi(239086976%2951253),2022682869584-834467)]]=oi[Di(gi(685658-647061),3809622559610-803981)],[oi[Di(gi(62052826%6890567),920662+9147825341517)]]=-893342+1986269176;[oi[Di(gi(371997-333529),15352566422944-803251)]]=667850-666650,[oi[Di(gi(117392-81997),9460201543151-(-867142))]]=1021125-1021035,[oi[Di(gi(2339374767%11139694),-288995+27887888751517)]]=oi[Di(gi(284549-247682),18112427079928-743430)]};{[oi[Di(gi(478137-439414),19199494414670-(-442782))]]=oi[Di(gi(278222-240680),7814219641622-435424)],[oi[Di(gi(318588+-281830),-145213+34022833288480)]]=oi[Di(gi(642958+-605618),121637+24867455635990)];[oi[Di(gi(-850065+887928),188037+35110694822232)]]=196080039782%8525639222;[oi[Di(gi(1340059996%14725536),638635+25475274960811)]]=888366463%15585359,[oi[Di(gi(-842775-(-881267)),999388+16037500820816)]]=-714265+714515;[oi[Di(gi(733171534%10473362),-907276+31250556391652)]]=oi[Di(gi(375855568%5872141),26900146513239-(-609175))]},{[oi[Di(gi(-198628+234120),-804291+29643559189422)]]=oi[Di(gi(-610451-(-646527)),12603885318590-891601)],[oi[Di(gi(-310042+345703),393117+15257653468195)]]=oi[Di(gi(224070752%6054939),22482707201946-841397)],[oi[Di(gi(584140+-545466),-602566+19740876068270)]]=1613155204969%9113877999,[oi[Di(gi(1071251-1033800),31413510632261-(-787935))]]=1137466993%16249517,[oi[Di(gi(39923+-1733),10304573061899-(-1021875))]]=-615578+615888;[oi[Di(gi(470779-433487),554565+3679786537068)]]=oi[Di(gi(984093-947981),52504+32709350518375)]};{[oi[Di(gi(509368-473812),-901964+20408077314155)]]=oi[Di(gi(-883469-(-921856)),506126+23028391424213)];[oi[Di(gi(-497596-(-535253)),-883674+29430077059426)]]=oi[Di(gi(-953209-(-988739)),19577791164179-150391)];[oi[Di(gi(-894039-(-932035)),-506469+25642767411465)]]=689548507791%3687486211,[oi[Di(gi(-842177-(-878949)),24928768975578-(-68222))]]=-573276-(-574078);[oi[Di(gi(-936314-(-974250)),21600473395206-329916)]]=995373-995223;[oi[Di(gi(582046+-542996),29452388344736-(-315890))]]=oi[Di(gi(473540630%5704870),-356705+34076595662685)]};{[oi[Di(gi(933590719%8047874),1768666474746-(-105021))]]=oi[Di(gi(863406-825102),3728219187919-222215)];[oi[Di(gi(291345010%15332078),554417+26780111125253)]]=oi[Di(gi(1015911+-976620),-523191+19881093455840)],[oi[Di(gi(-676921-(-712741)),22927713438556-(-400984))]]=8521556355-952200;[oi[Di(gi(980339578%15081560),34594330008871-(-876998))]]=1054673236%7273603;[oi[Di(gi(-478275-(-516049)),18719554793224-822524)]]=-748353+748773;[oi[Di(gi(158097+-121426),-498093+12610797990045)]]=oi[Di(gi(827649%395095),-395195+34520654186117)]},{[oi[Di(gi(-653660-(-690612)),335513+9010457129418)]]=oi[Di(gi(969673-931185),28648300136146-823990)];[oi[Di(gi(286803+-251432),30586836830467-(-339616))]]=oi[Di(gi(-961290-(-999839)),726233055868-573738)],[oi[Di(gi(-173032-(-209871)),23107486299414-707342)]]=389432126081%7788718937,[oi[Di(gi(842294-803200),-782180+8006350274036)]]=-648350-(-649150);[oi[Di(gi(849620-810437),15983885746860-(-596583))]]=175686549%896359,[oi[Di(gi(907375805%7689325),847565+10405818999840)]]=oi[Di(gi(526718165%2992496),20615+27747224936945)]}}local qk=false for L,p in ipairs(Ok)do if p[oi[Di(gi(114503514%3947064),-145753+12213025820560)]]==v[oi[Di(gi(104786569%658805),-855888+20710394803452)]]then qk=true end end if not qk then table[oi[Di(gi(-462006+500334),326374+31427011739204)]](Ok,{[oi[Di(gi(827908-789294),9738003643443-(-497027))]]=v[oi[Di(gi(724267+-685492),-69126+5934098323665)]];[oi[Di(gi(-916977-(-953324)),252039+19271031638662)]]=v[oi[Di(gi(860589-824864),3983707424396-(-802995))]];[oi[Di(gi(429743+-394094),25511889774507-489796)]]=v[oi[Di(gi(963504+-927434),9729426172956-(-517526))]],[oi[Di(gi(563888-526121),28912477031833-(-239358))]]=-76467+76482,[oi[Di(gi(615481-576731),-312925+11927990557711)]]=447106+-447106,[oi[Di(gi(268816+-231645),73729+3997443188548)]]=oi[Di(gi(-416684+453512),-406253+27804700878208)]})end local Ak={}local ck={{[oi[Di(gi(464852+-427186),-879825+13696657704379)]]=oi[Di(gi(-186634+224081),-20362+7725662248343)],[oi[Di(gi(812857690%6252479),19400439264009-(-782401))]]=oi[Di(gi(3239361354%13385630),230319+33577749526884)]};{[oi[Di(gi(-963378+1002290),30653375567509-(-500013))]]=oi[Di(gi(-159903-(-196841)),18810398772494-(-54569))];[oi[Di(gi(-427841+464813),17112932167749-545061)]]=oi[Di(gi(325403+-289408),859833+8079800594425)]};{[oi[Di(gi(-789998+826257),-272869+18146680785639)]]=oi[Di(gi(11266835%1871513),26123389117511-29891)],[oi[Di(gi(-770967-(-808476)),1543728760350-99152)]]=oi[Di(gi(-353085+390478),13549146110361-516340)]},{[oi[Di(gi(2695265745%14568799),26849621402692-(-183442))]]=oi[Di(gi(1482530738%16657225),155503+24651214114152)],[oi[Di(gi(678752+-639862),-722196+21555495808073)]]=oi[Di(gi(85310+-48610),7649134964812-(-859549))]};{[oi[Di(gi(635827243%2595058),35057034199869-82809)]]=oi[Di(gi(-740234+776006),14118347167380-(-787226))];[oi[Di(gi(-504894-(-543390)),-419841+19862161919010)]]=oi[Di(gi(-1037529+1077018),20583056367836-408428)]};{[oi[Di(gi(687850+-648755),-98391+10360988013359)]]=oi[Di(gi(804048+-768356),599440+29600165056583)],[oi[Di(gi(-783214+819917),26517153733540-(-496792))]]=oi[Di(gi(311780-274020),29632019107304-(-698366))]},{[oi[Di(gi(-364868+402205),33583874911206-1027792)]]=oi[Di(gi(249552+-210704),-943856+16844672353683)];[oi[Di(gi(-887203-(-925692)),4177073962635-(-444686))]]=oi[Di(gi(320239765%5249207),27311979554290-504900)]};{[oi[Di(gi(217112+-178863),-84702+28772661739316)]]=oi[Di(gi(-64407+103794),8174518583748-914150)],[oi[Di(gi(259134+-221278),19932308379424-963295)]]=oi[Di(gi(303798+-267733),7284946434150-60198)]};{[oi[Di(gi(2020514897%7954640),15900180294373-396793)]]=oi[Di(gi(259731-221320),4148375984231-610524)],[oi[Di(gi(591829-554439),5678324065429-23105)]]=oi[Di(gi(-167619+206327),-549545+11369184425815)]};{[oi[Di(gi(303399+-265126),198199+22958774002572)]]=oi[Di(gi(3785420505%15706988),22791255816164-151151)],[oi[Di(gi(-154961+194010),19448984508467-(-822061))]]=oi[Di(gi(492468-456559),5921082497453-(-127256))]};{[oi[Di(gi(-172790-(-210463)),-113475+13730272777276)]]=oi[Di(gi(616605+-581220),-416954+20992714425065)];[oi[Di(gi(2778148478%16058440),19470227639090-(-579640))]]=oi[Di(gi(22288323%377151),996186+5395521148534)]},{[oi[Di(gi(-312931+350620),345536+10459555827014)]]=oi[Di(gi(212291855%4421957),890757+5841350308635)],[oi[Di(gi(597613-559346),-403009+13044658372091)]]=oi[Di(gi(-648361+685160),-907559+10332219091954)]};{[oi[Di(gi(120711129%1915424),586637+19959698567361)]]=oi[Di(gi(-73626-(-112439)),777540+32906818707095)];[oi[Di(gi(1308784802%7074308),3.7098340653374e+14%30915284761232)]]=oi[Di(gi(-203774+239560),1003075+30320686065892)]},{[oi[Di(gi(2078-(-36107)),27322612504013-(-531430))]]=oi[Di(gi(434532452%3171503),665296+22248055620008)];[oi[Di(gi(848227-811690),24768334755451-(-30354))]]=oi[Di(gi(677816-638477),25722115105772-292131)]},{[oi[Di(gi(3061067255%16636033),3908354764126-(-825789))]]=oi[Di(gi(379501-340549),28945408528118-(-665008))];[oi[Di(gi(530895-493682),1.7135738085302e+15%17849727229183)]]=oi[Di(gi(-269465-(-308224)),32681017660275-415745)]};{[oi[Di(gi(38629-2038),1935555115667-358158)]]=oi[Di(gi(-317739+353120),2597657835172-766443)],[oi[Di(gi(226820+-190821),4781590792548-(-720718))]]=oi[Di(gi(2450322720%9684915),909940+17835733745149)]},{[oi[Di(gi(149906446%16652222),734891+6746031707546)]]=oi[Di(gi(705953+-667365),134737+10459915420853)];[oi[Di(gi(44804542%844623),29204917666082-(-865277))]]=oi[Di(gi(895414-858888),186979+29704806472613)]};{[oi[Di(gi(2816733584%14444594),33251171374742-137755)]]=oi[Di(gi(490243+-450790),338092+13469531434964)];[oi[Di(gi(1033799-995422),-72029+441517251114)]]=oi[Di(gi(25444829%619729),-691015+11797072486588)]},{[oi[Di(gi(841694-803083),34462246208741-427574)]]=oi[Di(gi(393727-355310),-947524+19911746345340)];[oi[Di(gi(220417+-181630),-883476+17192594823769)]]=oi[Di(gi(2291370053%11069241),9737429521899-(-326603))]},{[oi[Di(gi(-400601-(-437322)),25753096410802-(-186406))]]=oi[Di(gi(86608573%437222),30237251624110-(-285266))];[oi[Di(gi(333508204%2585042),406458+20069647626439)]]=oi[Di(gi(45848-9408),1014409+10528422647965)]};{[oi[Di(gi(26985276%2994096),27959698813117-(-475678))]]=oi[Di(gi(2064484133%13948960),-532297+15800550620166)];[oi[Di(gi(2096669114%10697108),5664738346988-(-279137))]]=oi[Di(gi(469684+-430205),4.6225268630315e+14%20097943003824)]};{[oi[Di(gi(-220382-(-259599)),2864233654339-(-613618))]]=oi[Di(gi(915480+-877482),-1002166+30433074414097)];[oi[Di(gi(768318+-731687),-161420+10635683088868)]]=oi[Di(gi(478493-440041),6772589964569-106696)]},{[oi[Di(gi(-397287+435506),24194110167309-(-332533))]]=oi[Di(gi(-812030-(-850953)),-115118+28485404800382)];[oi[Di(gi(1031273196%10416538),4269234867717-(-129471))]]=oi[Di(gi(-505650+541174),-122981+26129665380332)]};{[oi[Di(gi(618449+-583042),31083061696309-(-74069))]]=oi[Di(gi(-494343-(-530317)),507901+9050826018937)];[oi[Di(gi(106001+-68551),-201246+8781028024854)]]=oi[Di(gi(-175933-(-211464)),2644722235867-128268)]},{[oi[Di(gi(30321264%166385),-463682+19510742546111)]]=oi[Di(gi(399258180%4588755),-109538+2801574359290)];[oi[Di(gi(999308+-962861),-813789+32349529580980)]]=oi[Di(gi(788040+-751112),17577540483966-(-730235))]},{[oi[Di(gi(391888-355946),97626705806278%16271119956694)]]=oi[Di(gi(-415383-(-451130)),32791046453132-506855)],[oi[Di(gi(109307427%1951246),29374612830160-(-179614))]]=oi[Di(gi(559120-523113),675570+15548979023190)]};{[oi[Di(gi(-620634-(-659846)),17518419624980-386103)]]=oi[Di(gi(-299973-(-337500)),11382834581219-(-263633))];[oi[Di(gi(2304506455%11522346),137341+25286409409921)]]=oi[Di(gi(-332668+370314),-638648+8087144385901)]};{[oi[Di(gi(552818-513638),-396580+6435715061976)]]=oi[Di(gi(-782471-(-821724)),10171686458567-967239)],[oi[Di(gi(-374093+410342),18615568020873-611245)]]=oi[Di(gi(-59583+98168),34395412924427-(-1029765))]};{[oi[Di(gi(393191990%3640333),-717893+25972236297091)]]=oi[Di(gi(893880+-855277),393051+24280305642703)];[oi[Di(gi(272675+-235353),19308982347732-263349)]]=oi[Di(gi(632244-594509),28836469018079-(-845461))]},{[oi[Di(gi(176991551%3276928),19529007379180-20327)]]=oi[Di(gi(29300935%270972),29944665553844-542012)],[oi[Di(gi(-807595-(-846923)),902277+424686713920)]]=oi[Di(gi(-434890-(-473332)),-532609+8538746286089)]},{[oi[Di(gi(1962991587%9482865),23245697394867-(-213397))]]=oi[Di(gi(-799844-(-837779)),65715028349174%4693931209185)];[oi[Di(gi(477315-440075),102484+34668410924731)]]=oi[Di(gi(-780405+817373),19144387173397-(-100029))]};{[oi[Di(gi(-556838-(-595571)),-910092+13744750066700)]]=oi[Di(gi(48686549%853469),2.2315713090269e+14%8265079390657)];[oi[Di(gi(75233-35971),495907+21789108885119)]]=oi[Di(gi(-724311-(-760756)),33255490408799-(-830238))]};{[oi[Di(gi(44346+-5738),-579272+11066641574633)]]=oi[Di(gi(2719982750%14782303),956211+18954265103175)],[oi[Di(gi(818169170%10226650),15648660575973-211567)]]=oi[Di(gi(-898125+936985),743882+27337746290672)]},{[oi[Di(gi(-641594+678870),-356786+16560940257233)]]=oi[Di(gi(-981285-(-1020480)),9838900278968-(-989997))],[oi[Di(gi(470835-432799),7702355432418-804320)]]=oi[Di(gi(-957397-(-996179)),34079359943354-787645)]},{[oi[Di(gi(-739058+776156),21221735650989-(-479213))]]=oi[Di(gi(118830-80851),81201+32988764110544)],[oi[Di(gi(310833+-274457),6982130119971-(-677776))]]=oi[Di(gi(-124483-(-160331)),-870613+27657451666212)]};{[oi[Di(gi(229915297%9994612),7976078534695-956837)]]=oi[Di(gi(-808203-(-846327)),947220+25597697260155)],[oi[Di(gi(2006170215%10503322),26868491926649-(-717926))]]=oi[Di(gi(515833+-480339),665330+33948312491726)]},{[oi[Di(gi(218219333%982804),14693632386019-248105)]]=oi[Di(gi(653113973%3315115),71019+10993102552724)],[oi[Di(gi(-806830+845474),-698344+27600411613724)]]=oi[Di(gi(1668158599%14762144),594494+34222638902274)]};{[oi[Di(gi(1062154403%5181056),987964+5753394558779)]]=oi[Di(gi(-714661-(-752257)),28025099331962-784000)],[oi[Di(gi(495665618%8400462),7577013304325-142909)]]=oi[Di(gi(3783968220%16669303),28999094059047-904040)]},{[oi[Di(gi(173167676%12366539),32719020470962-(-706769))]]=oi[Di(gi(438993813%12193227),7061052051520-(-31896))],[oi[Di(gi(-489002-(-527290)),3.1101880286531e+14%12959117154004)]]=oi[Di(gi(72794597%7275546),489396+11279397739728)]},{[oi[Di(gi(-504037+543023),15326118903023-73999)]]=oi[Di(gi(-88624-(-125504)),-1023092+34748218727336)];[oi[Di(gi(990439-953108),9350516643674-(-719272))]]=oi[Di(gi(568042-529285),26392759818153-(-6233))]},{[oi[Di(gi(-339618-(-379132)),18518112596279-937864)]]=oi[Di(gi(-65914-(-102668)),881371+24999176845982)];[oi[Di(gi(-670351+706444),-202757+18546134956481)]]=oi[Di(gi(-457300+495237),251343+35079051323903)]},{[oi[Di(gi(236146-198522),855086+34838078157616)]]=oi[Di(gi(-43472-(-80989)),576863+26248488821343)],[oi[Di(gi(-132361+167792),-20209+33974038645949)]]=oi[Di(gi(-251656-(-288988)),20875443585748-548060)]};{[oi[Di(gi(1003683-965298),24052880664718-(-820018))]]=oi[Di(gi(418310-381732),-244153+5771797562424)],[oi[Di(gi(968570988%3937120),-833663+13348522561734)]]=oi[Di(gi(3382828295%15807428),32028959953797-891203)]},{[oi[Di(gi(412616+-373797),31369494587568-(-938079))]]=oi[Di(gi(581184+-544867),5032641414403-(-853028))];[oi[Di(gi(-611777-(-651275)),106900+30792900007535)]]=oi[Di(gi(1465748471%6428560),441048+10878755117297)]},{[oi[Di(gi(83369247%10416358),16025744755212-(-152346))]]=oi[Di(gi(77438-39597),137873+23208938803110)],[oi[Di(gi(111413081%1887720),654888+9917022311393)]]=oi[Di(gi(301787909%3970379),622008+21779139832293)]};{[oi[Di(gi(660603-623983),177858+16049665205871)]]=oi[Di(gi(228077-190314),17494036674400-546702)];[oi[Di(gi(-129321-(-167659)),493639+15593861010454)]]=oi[Di(gi(1048709691%6722247),13584314873036-416791)]},{[oi[Di(gi(-292894+329660),24555089121758-910644)]]=oi[Di(gi(-486589-(-523783)),28552969073636-(-753676))];[oi[Di(gi(-92251-(-130135)),24863713220430-535060)]]=oi[Di(gi(886452-849372),130987+4696834803936)]};{[oi[Di(gi(413216+-374015),28116815558187-131847)]]=oi[Di(gi(519276334%4992682),34214230716465-668149)];[oi[Di(gi(192242+-153605),-956249+31089595715558)]]=oi[Di(gi(512934978%6254850),912943+11450554082981)]};{[oi[Di(gi(1862692561%14218728),24029036488482-801645)]]=oi[Di(gi(378693+-342229),14451357749591-325390)],[oi[Di(gi(435756594%11776187),11345233674636-(-791319))]]=oi[Di(gi(-13036+48460),23682743437249-842925)]},{[oi[Di(gi(773926+-738478),409998+5515474307194)]]=oi[Di(gi(615239-576329),10134901073504-87025)],[oi[Di(gi(-431657+468023),9373813779419-252622)]]=oi[Di(gi(-625670-(-665130)),29568357235842-1033914)]};{[oi[Di(gi(-530770+566933),690977+15906697613774)]]=oi[Di(gi(470089+-432687),22722335664565-409697)],[oi[Di(gi(971064-932616),26412943449841-290534)]]=oi[Di(gi(-198850-(-235182)),12091821286139-(-439043))]};{[oi[Di(gi(985168658%5412804),765939+27754976756361)]]=oi[Di(gi(2035785362%8447085),22021472178989-1010463)],[oi[Di(gi(-644111+681694),22970576474887-(-808641))]]=oi[Di(gi(3012561797%14987675),805647+8596349518995)]};{[oi[Di(gi(1281696198%7960604),10046038153570-149276)]]=oi[Di(gi(111113693%8544205),-38682+32887600288492)],[oi[Di(gi(597994974%10309621),30375491464854-685910)]]=oi[Di(gi(3496222370%14154589),26095703343752-(-44271))]},{[oi[Di(gi(739973246%5247771),468712+15197263803580)]]=oi[Di(gi(-81068-(-119292)),-1039475+10784981217297)];[oi[Di(gi(-354640-(-393764)),4495645470576-(-268477))]]=oi[Di(gi(389220+-350084),4567979610345-(-767846))]},{[oi[Di(gi(609707170%15632541),4153577458803-(-441115))]]=oi[Di(gi(2198335126%16653762),29359357980337-(-444086))],[oi[Di(gi(-474017-(-510691)),-974582+9264816287696)]]=oi[Di(gi(1718812759%6986895),-490734+32270393833377)]};{[oi[Di(gi(175281+-139706),28389215768722-(-615185))]]=oi[Di(gi(-82061-(-118747)),5170036995394-(-988197))],[oi[Di(gi(-13400-(-51429)),298748+8536575934603)]]=oi[Di(gi(1407380174%10424751),17233880660919-695390)]},{[oi[Di(gi(1043051-1006024),19621396121529-713737)]]=oi[Di(gi(1984428722%11954152),19881810467748-(-231558))],[oi[Di(gi(1394277887%13153202),287475+5732250167162)]]=oi[Di(gi(186560-149227),25136870926950-801965)]},{[oi[Di(gi(-479726+516367),30016712458871-773086)]]=oi[Di(gi(1163689340%12121365),-743573+15106064725007)];[oi[Di(gi(2103107620%15021935),-113873+19520854335571)]]=oi[Di(gi(761545+-724984),-731364+10739038616684)]};{[oi[Di(gi(-231193+270097),335190+2644026795897)]]=oi[Di(gi(-514158+551158),21498865739345%10749440463556)];[oi[Di(gi(769444+-730448),395708+22830859214795)]]=oi[Di(gi(-452635+488274),30399005673006-1019619)]},{[oi[Di(gi(563750-526874),4.0308217561756e+15%32770908686322)]]=oi[Di(gi(-371121+408428),-1011343+10617065800158)];[oi[Di(gi(-692338-(-729148)),733323+3810982155875)]]=oi[Di(gi(505758281%10320823),7632563405062-1045284)]},{[oi[Di(gi(-662331-(-699099)),8320293229739-279945)]]=oi[Di(gi(778714+-742353),785729+34186472882414)];[oi[Di(gi(120244-84423),33728265608414-(-139387))]]=oi[Di(gi(652144-612692),23517556543170-(-678917))]};{[oi[Di(gi(-139694-(-179114)),9787081870015-112882)]]=oi[Di(gi(154505571%15446952),3039539978523-580500)];[oi[Di(gi(790989282%16478202),872066+28085536744596)]]=oi[Di(gi(51075208%3645640),1007621+13940658649430)]},{[oi[Di(gi(2369110701%12668852),-508271+32398898330717)]]=oi[Di(gi(60002374%3155980),1.7544572267952e+14%2165996773187)];[oi[Di(gi(875805801%16217918),11026681884564-990086)]]=oi[Di(gi(-469076-(-505226)),25603741379697-(-721441))]};{[oi[Di(gi(923418455%4235687),-158080+7336018966232)]]=oi[Di(gi(679153+-643743),-924055+19563258051884)];[oi[Di(gi(198676-161082),426646+7653249534805)]]=oi[Di(gi(-246449-(-285113)),-663994+26957414879939)]},{[oi[Di(gi(-801276-(-837914)),4260696068713-346793)]]=oi[Di(gi(115951276%3863763),13385501015955-599866)];[oi[Di(gi(-860806-(-899811)),16909912606042-370328)]]=oi[Di(gi(162458+-123373),34277408429406-1021701)]},{[oi[Di(gi(904491143%3737408),63790+28491564333733)]]=oi[Di(gi(692786025%3038372),-31524+1246394383720)];[oi[Di(gi(221997+-183927),7.7673428404155e+14%9832079626330)]]=oi[Di(gi(2261216262%13787664),528601+31135591000009)]};{[oi[Di(gi(-759051-(-796482)),-760358+11995820388343)]]=oi[Di(gi(929942-894485),32662933840967-1042654)],[oi[Di(gi(752416-716202),26350224231875-138709)]]=oi[Di(gi(276373+-239697),1037689+9582342945781)]};{[oi[Di(gi(-547856-(-584998)),530573+8095624967724)]]=oi[Di(gi(-191551-(-229684)),-537519+30161207519883)];[oi[Di(gi(-147202-(-183391)),-745430+17214907088678)]]=oi[Di(gi(2655322984%12524933),-629184+16415919077276)]},{[oi[Di(gi(1019918829%4415064),29163308961869-416577)]]=oi[Di(gi(-304105+341422),15758799683778-(-302056))];[oi[Di(gi(-101493-(-137600)),4749103121851-(-443112))]]=oi[Di(gi(988054229%7007208),-398232+3766018595441)]};{[oi[Di(gi(-667569+705484),67294+18798339316563)]]=oi[Di(gi(950148-914569),32834640649931-(-531694))];[oi[Di(gi(570936810%6414609),17706677614146-(-256499))]]=oi[Di(gi(-212868+249928),16012865715691-598219)]};{[oi[Di(gi(152035005%6608641),101788+35000621920782)]]=oi[Di(gi(-896165-(-933476)),28733357956516-(-808608))];[oi[Di(gi(-888361+925163),6432234946943-(-166452))]]=oi[Di(gi(-822070-(-858580)),7152267812654-(-912852))]},{[oi[Di(gi(-230642-(-267291)),13112243239972-(-564149))]]=oi[Di(gi(1834075895%7455438),392964+14085484698267)];[oi[Di(gi(-861139-(-897051)),-59737+34109683017572)]]=oi[Di(gi(390781996%7974373),17372939914869-388828)]},{[oi[Di(gi(-449669+486926),27470984487580-(-1019740))]]=oi[Di(gi(979870-943478),504582+15835222583751)],[oi[Di(gi(-255654-(-293212)),-994530+16465975839445)]]=oi[Di(gi(-193656-(-232085)),20778177545460-(-270551))]};{[oi[Di(gi(797309-761919),17081617856913-399999)]]=oi[Di(gi(905647-866312),26298047130193-(-902532))];[oi[Di(gi(398880-362976),16729397517191-277785)]]=oi[Di(gi(-1008217-(-1047026)),29077437427977-343077)]};{[oi[Di(gi(1103928130%6570769),-1047618+23776609789825)]]=oi[Di(gi(-377299+413468),-18927+7895249246283)];[oi[Di(gi(857214058%4511458),3475409525062-561908)]]=oi[Di(gi(323338193%7885396),31872233483394-(-757111))]},{[oi[Di(gi(1024683-987958),304078+2872083800427)]]=oi[Di(gi(344724-308005),20690315661290-354888)];[oi[Di(gi(-517674+556791),13103781378147-794766)]]=oi[Di(gi(2910884527%15993658),-828857+32035393495038)]},{[oi[Di(gi(521366424%2337791),-291976+1264743495380)]]=oi[Di(gi(92723993%558340),178491+17852883969854)];[oi[Di(gi(176147235%2379882),351603+617038406572)]]=oi[Di(gi(621387+-583145),20063082474303-(-112959))]};{[oi[Di(gi(503083+-466108),371903+15503152869236)]]=oi[Di(gi(891110+-855063),589809+18323716039011)];[oi[Di(gi(-652723+690590),88266009649513%891575857653)]]=oi[Di(gi(801791-763615),1009066+15319402149427)]},{[oi[Di(gi(621750640%3124187),11872704270586-965474)]]=oi[Di(gi(733861-697117),-936310+7323811665608)];[oi[Di(gi(-201585-(-236999)),22471670900740-(-983260))]]=oi[Di(gi(153214+-114381),-915755+24984948024989)]};{[oi[Di(gi(713341-675372),-552153+21409296372682)]]=oi[Di(gi(66582-30496),107033+21396982629586)];[oi[Di(gi(332306-294958),7173513602887-(-927173))]]=oi[Di(gi(3787209080%16394691),13695909941048-718415)]};{[oi[Di(gi(-346723-(-383118)),859773+2047832876348)]]=oi[Di(gi(-412319+450272),23639489932864-557889)];[oi[Di(gi(873640+-837563),639479+34474086399166)]]=oi[Di(gi(210232+-173106),-531352+19129451724387)]};{[oi[Di(gi(52616-17190),14753164953744-(-365125))]]=oi[Di(gi(723452489%3258625),428868+16019111760351)];[oi[Di(gi(3028133280%15293417),13022516329338-156618)]]=oi[Di(gi(441473+-404743),930364+3345401025497)]};{[oi[Di(gi(230411-194294),567676+23914360848899)]]=oi[Di(gi(3127932513%15958650),670511+16497924481747)],[oi[Di(gi(221733-185028),596227+33263494924)]]=oi[Di(gi(2880945531%13035791),-1000324+26786446537789)]},{[oi[Di(gi(143750+-107103),2003867654003-(-699442))]]=oi[Di(gi(289936890%13804806),13137045059032-384499)];[oi[Di(gi(674873+-636637),23637465566252-(-532179))]]=oi[Di(gi(-1037575+1075770),-825013+3268612381863)]};{[oi[Di(gi(594841-558437),-610629+30989929433507)]]=oi[Di(gi(-975836+1011638),24254504956836-100230)],[oi[Di(gi(926270-889018),23331693339230-(-821266))]]=oi[Di(gi(752662-713619),11308709422758-(-536044))]},{[oi[Di(gi(162474-125824),7393849552186-155591)]]=oi[Di(gi(2591897218%13156649),-87649+24223269847664)];[oi[Di(gi(-119611-(-156792)),401551+26628112715744)]]=oi[Di(gi(1381190555%11049215),19266553300708-599001)]},{[oi[Di(gi(-923618-(-959297)),31547081041083-551769)]]=oi[Di(gi(951854+-915136),13915413834491-922028)];[oi[Di(gi(-586059+624250),9067127722554-16828)]]=oi[Di(gi(-993331+1028812),17772003604256-(-600371))]};{[oi[Di(gi(-158888+197350),22534885254492%128039209775)]]=oi[Di(gi(661434060%12968575),470926+16240641764860)],[oi[Di(gi(83177167%526192),-985579+31467914429224)]]=oi[Di(gi(-681801-(-718902)),2175856232004-(-1047985))]};{[oi[Di(gi(-108793+145390),-578456+4695760100386)]]=oi[Di(gi(359432+-321835),30757627940910-(-436164))],[oi[Di(gi(1950068306%13928798),21305308067330-(-405695))]]=oi[Di(gi(188649808%7254342),573612+19448924267188)]};{[oi[Di(gi(-818802-(-856626)),11592369289615-828537)]]=oi[Di(gi(-960165+995658),-875411+34327825537540)],[oi[Di(gi(-978120-(-1014033)),22794326534881-(-261781))]]=oi[Di(gi(450099571%5844981),322357778334-(-10488))]},{[oi[Di(gi(547450-509545),15641377662095-(-47076))]]=oi[Di(gi(67506185%1729916),22827591367839-480026)];[oi[Di(gi(-50990-(-90285)),27108802454133-(-872154))]]=oi[Di(gi(-224386-(-261172)),517344+17645245545272)]},{[oi[Di(gi(184996+-147785),641096+780262816035)]]=oi[Di(gi(-1036117+1073822),15561897257172-(-62330))],[oi[Di(gi(-455961-(-494059)),20913857151315-(-484535))]]=oi[Di(gi(-264954-(-302797)),-797147+31770193077157)]};{[oi[Di(gi(839409948%8229152),4632030740722-669830)]]=oi[Di(gi(946269541%13915174),9061179638285-(-52846))],[oi[Di(gi(703328216%7250441),681499+7894529468481)]]=oi[Di(gi(-182855-(-219237)),-658282+12025880125769)]},{[oi[Di(gi(2368342724%14709961),33284449307655-(-143492))]]=oi[Di(gi(947063+-907875),-282822+34522643550097)];[oi[Di(gi(-127918-(-166122)),31292432770990-601795)]]=oi[Di(gi(-504765+544193),29647158212016-360387)]},{[oi[Di(gi(1717544118%9870729),13253684723552-649029)]]=oi[Di(gi(-541008-(-577200)),513093+5175187256612)],[oi[Di(gi(809077+-770593),784570+12234789166471)]]=oi[Di(gi(815368-777365),93672010807379%13381717195434)]},{[oi[Di(gi(1636981194%13641192),21415830425471-403595)]]=oi[Di(gi(-157784+196447),383644+8518330905826)];[oi[Di(gi(4191713251%16766696),15557564015729-(-899035))]]=oi[Di(gi(638099+-599295),181805+26111589362002)]};{[oi[Di(gi(528977-493091),95639+4091587482074)]]=oi[Di(gi(2319540751%10688948),1678502164312-865355)];[oi[Di(gi(34410-(-4169)),-151464+10376142430855)]]=oi[Di(gi(937594546%5716799),448772+15683955590019)]},{[oi[Di(gi(-531530+568621),821952958165-(-897705))]]=oi[Di(gi(52915508%302171),650312+33170468425742)],[oi[Di(gi(126164-90526),10161+16006313817452)]]=oi[Di(gi(1027916+-992313),16463332088066-523024)]};{[oi[Di(gi(776681-740997),20813688041998-183346)]]=oi[Di(gi(350363-314281),7930745922122-873437)];[oi[Di(gi(169703+-130710),626989+34108577000670)]]=oi[Di(gi(88134368%6292590),545779+21593950770004)]};{[oi[Di(gi(332557+-295211),23492643094937-726750)]]=oi[Di(gi(-25476+61232),19838063065522-(-92771))];[oi[Di(gi(-778748+814842),18179771724901-234324)]]=oi[Di(gi(1029058881%4923550),-154575+28124672610039)]};{[oi[Di(gi(1640596600%12717520),28899242577966-(-271459))]]=oi[Di(gi(510035-474096),-310500+26074301951057)];[oi[Di(gi(-903286+940293),4966179574746-(-242990))]]=oi[Di(gi(1626386640%13552896),26999319361315-(-850425))]};{[oi[Di(gi(1083733-1046424),25412571978099-(-840902))]]=oi[Di(gi(894636+-859005),474299+1074239423801)],[oi[Di(gi(-737666+775101),21462106922179-964025)]]=oi[Di(gi(-411669+449201),422119+3481884366190)]};{[oi[Di(gi(937618+-898552),-563581+6249428231387)]]=oi[Di(gi(-763149-(-802394)),-256369+33696896165564)],[oi[Di(gi(416406187%13878924),16863592091394-(-331690))]]=oi[Di(gi(-336438+372637),867730+27665256821952)]};{[oi[Di(gi(1066582927%10354811),7030855835457-725624)]]=oi[Di(gi(-18619+56755),-688504+32421158042737)],[oi[Di(gi(752476+-716672),-638767+18592475767040)]]=oi[Di(gi(3479273724%13916952),567950+11122442119597)]};{[oi[Di(gi(-854913-(-892505)),55142+34099658598048)]]=oi[Di(gi(-686977-(-722440)),575471+28968616832194)];[oi[Di(gi(-61431-(-100406)),-92833+26806398819171)]]=oi[Di(gi(482267765%9273652),9.778055642635e+14%34921627842757)]};{[oi[Di(gi(328227-289618),-429854+26954714808357)]]=oi[Di(gi(-953233-(-991014)),-245360+7628340710480)],[oi[Di(gi(215549-176963),16200572795447-826560)]]=oi[Di(gi(498268+-459095),-312066+12584030444005)]},{[oi[Di(gi(816792-780198),90777+15559085423028)]]=oi[Di(gi(654021+-617498),15124778137667-646336)];[oi[Di(gi(171719-133272),879018+34177980568705)]]=oi[Di(gi(-345511-(-383248)),838592+3867354954568)]};{[oi[Di(gi(-682451+720932),34962840576610-(-89398))]]=oi[Di(gi(613992+-576350),505314+17173380344154)];[oi[Di(gi(-916715+954876),885327+31992027363298)]]=oi[Di(gi(-887929+923664),28677710620201-(-790017))]},{[oi[Di(gi(1301057846%13552312),528956+8063309855854)]]=oi[Di(gi(-1001195+1039127),1773836524212-563066)],[oi[Di(gi(-78219+116684),-990233+20492660506975)]]=oi[Di(gi(-896180-(-934870)),-684104+33475883887916)]},{[oi[Di(gi(-840455+875893),607426+2848075251820)]]=oi[Di(gi(-626571+666010),-877975+6770394247655)];[oi[Di(gi(395506875%8987937),1773395706788-(-196501))]]=oi[Di(gi(-566623+604994),629197+9097502914239)]};{[oi[Di(gi(-333261+372359),361476+5282916828568)]]=oi[Di(gi(1934917776%14439390),-1044475+18636989370849)],[oi[Di(gi(1586676800%7414194),1578389797638-669736)]]=oi[Di(gi(726051+-687977),12313772929237-629359)]};{[oi[Di(gi(239026214%1770291),15873774420570-845179)]]=oi[Di(gi(1064677621%4628869),113439+20170864159121)];[oi[Di(gi(506913583%2460572),868591+23436214118834)]]=oi[Di(gi(848709-810546),131035+14789059992331)]};{[oi[Di(gi(1829838845%10576895),-862564+13955110437574)]]=oi[Di(gi(513706+-477947),-114981+15058241723529)],[oi[Di(gi(-924674-(-962555)),14526300712274-185062)]]=oi[Di(gi(104239+-68094),5725452908413-1043731)]};{[oi[Di(gi(594495+-557352),22686581311413-(-762255))]]=oi[Di(gi(1218085471%11941627),1.8436127961091e+14%30726881422962)];[oi[Di(gi(1078749-1042265),769500+18309481227122)]]=oi[Di(gi(-490569-(-527608)),3061296508925-1010284)]};{[oi[Di(gi(-611480-(-650613)),10667277401806-(-496793))]]=oi[Di(gi(-941332-(-980007)),357894+17303090997619)],[oi[Di(gi(55120-18102),-505152+6928651796954)]]=oi[Di(gi(201759+-163924),10445745782914-(-676478))]};{[oi[Di(gi(881182-842268),34476471294155-(-910827))]]=oi[Di(gi(698586556%14256063),147975+3736307287236)],[oi[Di(gi(-186909-(-225795)),3939086567441-803047)]]=oi[Di(gi(538241988%15377314),268487+7355410216090)]};{[oi[Di(gi(135880225%679211),5510144061046-664689)]]=oi[Di(gi(441114988%2882856),24431745484945-187425)];[oi[Di(gi(521710099%8552010),-796578+5646922396135)]]=oi[Di(gi(-87613-(-123041)),-744780+8358220016768)]};{[oi[Di(gi(-941371+977592),31202138553017-(-114184))]]=oi[Di(gi(2310794588%9875034),7420317024878-(-477969))];[oi[Di(gi(1074384-1035993),411905+17455722403519)]]=oi[Di(gi(625195-589400),1300683683916-(-68113))]},{[oi[Di(gi(80966-43327),26057306582471-753250)]]=oi[Di(gi(278368726%2840119),19034110971872-(-971455))];[oi[Di(gi(-667472+706000),13614455473179-(-578728))]]=oi[Di(gi(594180-557069),-701809+6746708017590)]},{[oi[Di(gi(-241604-(-277386)),4020604776450-665778)]]=oi[Di(gi(-960403+996863),1866298760787-(-173330))],[oi[Di(gi(351813+-314864),-374007+21535767813155)]]=oi[Di(gi(291740-254965),17975714179191-477125)]},{[oi[Di(gi(252231+-216837),252166+16924540306883)]]=oi[Di(gi(961921046%11184703),53539983316588%877704790651)],[oi[Di(gi(-132725+171576),-603375+23701166170123)]]=oi[Di(gi(-321373+358435),-634806+4426751162307)]},{[oi[Di(gi(-409071+448451),31604569232886-859257)]]=oi[Di(gi(-921235+956942),727538+6826274730616)],[oi[Di(gi(-410192+445909),7488046307399-281257)]]=oi[Di(gi(-625095+661459),-177481+7087474344493)]},{[oi[Di(gi(-82490+117970),24129367538867-725199)]]=oi[Di(gi(619543348%2670293),-1007869+14416698325814)];[oi[Di(gi(1096655584%6566572),17533220650229-23825)]]=oi[Di(gi(24304592%1348271),23421466789433-(-124001))]},{[oi[Di(gi(-939289-(-977599)),670112+18153004083045)]]=oi[Di(gi(-100861+140405),21472307441640-1034458)],[oi[Di(gi(-792512-(-828759)),30776876640889-(-773506))]]=oi[Di(gi(-369466+408342),23663148631970-466071)]},{[oi[Di(gi(2047791576%8532310),10719680268461-668974)]]=oi[Di(gi(573400293%2450266),1239425976499-(-932238))],[oi[Di(gi(782803-746547),282716+32021367155171)]]=oi[Di(gi(2521570012%16480607),-723630+6737446885103)]};{[oi[Di(gi(335089651%4719054),-690908+8659745102492)]]=oi[Di(gi(233225-197074),14292719164788-1016693)],[oi[Di(gi(449707787%2141283),8038129046720-(-883167))]]=oi[Di(gi(1109411266%9401468),41670+34717050199136)]};{[oi[Di(gi(-327544-(-363215)),-490734+33326830582157)]]=oi[Di(gi(639094905%5112461),-130517+21652586112311)],[oi[Di(gi(780667527%5616050),-377258+6279385828630)]]=oi[Di(gi(46927-9000),-445719+2163062558982)]};{[oi[Di(gi(-756914-(-793963)),690665+23518884241630)]]=oi[Di(gi(291979+-254489),27815153653358-746454)];[oi[Di(gi(1039258+-1003464),20138774838963-(-976366))]]=oi[Di(gi(1058640-1022296),5259053647537-261409)]},{[oi[Di(gi(1103882646%16233022),-748471+28692849532904)]]=oi[Di(gi(-954492-(-990761)),-393152+8655569670014)],[oi[Di(gi(-963463+1002471),205450+9685803708180)]]=oi[Di(gi(158183667%15814715),25113044983709-(-69137))]},{[oi[Di(gi(572514+-536349),-45027+15481844780044)]]=oi[Di(gi(544166734%2295906),17173850289178-333021)],[oi[Di(gi(695883-659474),32200519889414-653172)]]=oi[Di(gi(-310624+349188),-163742+4426839623595)]},{[oi[Di(gi(147873-111412),31590546699067-(-575035))]]=oi[Di(gi(-422528-(-460218)),1029934+14549366727497)];[oi[Di(gi(-213645+249047),-22470+27848306395757)]]=oi[Di(gi(810441+-773757),14559179677892-(-260535))]};{[oi[Di(gi(851309-813214),837302314100-254703)]]=oi[Di(gi(901456-862714),-952044+23440812634511)],[oi[Di(gi(-12265-(-47744)),3.3721457831205e+14%3037969293754)]]=oi[Di(gi(1046956-1007788),11556981659788-903)]};{[oi[Di(gi(441050+-405158),24680239242060-650856)]]=oi[Di(gi(-131524+170465),35059323128896-(-308101))],[oi[Di(gi(67107-31438),236124+18294427600619)]]=oi[Di(gi(106879+-67850),33339981965821-(-1036968))]};{[oi[Di(gi(-106277-(-144400)),-770234+14167670250111)]]=oi[Di(gi(-623123-(-660915)),-273536+26332558040166)],[oi[Di(gi(586587549%8754486),32872660368025-(-786738))]]=oi[Di(gi(-645920+684775),-566858+12310128032942)]},{[oi[Di(gi(-547882-(-583695)),-587720+12800772230928)]]=oi[Di(gi(109748+-73613),493963+3967674006956)],[oi[Di(gi(191360+-155432),-90101+14473189669448)]]=oi[Di(gi(798084-761529),1135284279424-(-190864))]};{[oi[Di(gi(750730-715132),31782827915665-507841)]]=oi[Di(gi(1719451663%11858015),34611965270773-(-123904))];[oi[Di(gi(1053026-1014185),6394337324971-(-531446))]]=oi[Di(gi(225844069%5645186),25291304636235-549194)]};{[oi[Di(gi(151200-113060),-292099+8083162858423)]]=oi[Di(gi(206473543%2085197),454962+16080141331469)];[oi[Di(gi(-326848-(-362832)),-927495+15219977978550)]]=oi[Di(gi(-746029+781791),-527349+23565007845074)]};{[oi[Di(gi(139666115%5817909),33253991242137-(-500452))]]=oi[Di(gi(-101065-(-136970)),468714+12236123713367)];[oi[Di(gi(479702849%15473085),-634022+27991847411600)]]=oi[Di(gi(-34900-(-71239)),29660167076905-165430)]};{[oi[Di(gi(-730532+766313),700751+26785491238761)]]=oi[Di(gi(923086-884646),20655781912747-867097)];[oi[Di(gi(343155+-304785),916234+9034973828453)]]=oi[Di(gi(-135934-(-175455)),-743260+27622794758554)]};{[oi[Di(gi(359691-323517),8912220702687-63401)]]=oi[Di(gi(-221955-(-260253)),12072930530049-(-213748))],[oi[Di(gi(783954824%13065258),638971+3995402929993)]]=oi[Di(gi(287417-250163),366161+33592458864329)]};{[oi[Di(gi(-237161+273446),965789+11947881109790)]]=oi[Di(gi(-62222-(-101773)),22289830651420-(-754287))],[oi[Di(gi(584228+-545286),821811+31748069322636)]]=oi[Di(gi(291615088%1214903),26115551616782-61325)]};{[oi[Di(gi(48788990%257955),483797+13438016583324)]]=oi[Di(gi(748569-711816),-106619+29436359300614)],[oi[Di(gi(544086-507179),3241307425984-493275)]]=oi[Di(gi(621732+-582728),1042882+26238787683832)]};{[oi[Di(gi(-490657-(-530000)),-872952+33404034567866)]]=oi[Di(gi(1366001826%16658086),-781438+17714497293494)],[oi[Di(gi(-292112+331077),27374073920170-723167)]]=oi[Di(gi(-88650-(-126450)),30002488383357-(-630549))]},{[oi[Di(gi(-662089-(-697701)),17142089820993-3091)]]=oi[Di(gi(-743069+780533),33768410260400-(-809404))];[oi[Di(gi(1042420-1006756),20109420100582-(-895150))]]=oi[Di(gi(-469382-(-508675)),25225251687878-(-696348))]};{[oi[Di(gi(1428852086%9589365),14664181374809-623789)]]=oi[Di(gi(-853545+890365),33649481057318%145040931237)],[oi[Di(gi(627766568%7945940),13605887021083-(-575652))]]=oi[Di(gi(42174704%3830520),-833440+12733801221833)]},{[oi[Di(gi(-589709+628973),12381150545302-421649)]]=oi[Di(gi(2090142651%15715064),6413362927299-658201)];[oi[Di(gi(984020354%5788146),1010867+7209594183786)]]=oi[Di(gi(-1029352+1065414),289728+3982269684606)]},{[oi[Di(gi(540401-502600),-595467+27069143926600)]]=oi[Di(gi(380986128%11904623),16244570738257-782533)],[oi[Di(gi(102549728%5395387),-217449+31605064207078)]]=oi[Di(gi(-652420-(-688944)),796991687260-(-177943))]};{[oi[Di(gi(778684074%8556534),-130989+28317500830511)]]=oi[Di(gi(419717+-380614),-719358+416096172735)],[oi[Di(gi(-881885-(-919323)),928920+34389450166773)]]=oi[Di(gi(-821238+858341),5081010596300-(-89970))]},{[oi[Di(gi(787615453%4891795),-968230+22705927843699)]]=oi[Di(gi(-375847-(-414956)),30953148823815-(-311110))],[oi[Di(gi(1137992079%5080150),31196561584699-(-657028))]]=oi[Di(gi(2251260069%11144666),94039564628336%959587554546)]},{[oi[Di(gi(101317+-62552),-401095+25205136624800)]]=oi[Di(gi(-782286-(-819151)),34437869988023-813587)];[oi[Di(gi(859986-823123),539779+27198360024310)]]=oi[Di(gi(801489237%7560866),-741277+23424798571065)]},{[oi[Di(gi(889817+-850315),16967994133179-535518)]]=oi[Di(gi(-490348-(-526563)),19388062191514-519254)];[oi[Di(gi(907748343%13348716),-437288+18242915175767)]]=oi[Di(gi(136180987%8508934),-959770+34110084375333)]},{[oi[Di(gi(2511543984%10872331),-26438+17972100663286)]]=oi[Di(gi(559763+-522529),3167962799101-(-829894))],[oi[Di(gi(1033772-995874),-1038935+24150964733509)]]=oi[Di(gi(534846-496065),32636282207716-819847)]};{[oi[Di(gi(215964+-180328),-411211+3312989998161)]]=oi[Di(gi(-461494+497032),116908+2572479085569)],[oi[Di(gi(728046-689290),790751+10185708880296)]]=oi[Di(gi(968961448%9499262),-336266+15694140046870)]};{[oi[Di(gi(229967279%16423482),-117369+8985841588945)]]=oi[Di(gi(-1032664+1069550),386770+17395304478930)];[oi[Di(gi(803745+-765370),19676409847111-162173)]]=oi[Di(gi(67503+-28902),870612100140-(-597353))]},{[oi[Di(gi(84349+-47256),35601+33639874785823)]]=oi[Di(gi(851526+-812783),242448+16097101326903)],[oi[Di(gi(-986330-(-1022221)),48360809890136%1667614475980)]]=oi[Di(gi(2087228715%12350253),358201+26773003073914)]};{[oi[Di(gi(1241694719%5329006),-427677+16513197466790)]]=oi[Di(gi(2496767613%12609752),859096+872682710462)],[oi[Di(gi(36027242%5141589),31854014878718-760333)]]=oi[Di(gi(-482735-(-520562)),121102+4034751688264)]};{[oi[Di(gi(120316813%13364295),31825833070218-365734)]]=oi[Di(gi(-151524-(-189143)),27866205153941-899045)],[oi[Di(gi(-1008788+1046075),-72761+4994323719502)]]=oi[Di(gi(-402561-(-439962)),21846596792602-(-46755))]};{[oi[Di(gi(831074+-792202),27119700730469-(-610031))]]=oi[Di(gi(91150-51610),32192684043986-(-183228))],[oi[Di(gi(-448547-(-487274)),10087022213928-(-350001))]]=oi[Di(gi(105992-69084),8903323679652-846707)]};{[oi[Di(gi(151059+-115140),16396374115669-321410)]]=oi[Di(gi(620730+-585253),416245+28329936886163)],[oi[Di(gi(626081+-588690),7829034541480-398187)]]=oi[Di(gi(-102685-(-141642)),52426+34368474378682)]},{[oi[Di(gi(1025384+-987187),195709+31497900735694)]]=oi[Di(gi(538991217%2495153),31979998254083-416216)];[oi[Di(gi(-714870+753876),488094+31820383225667)]]=oi[Di(gi(474641465%14831395),34810890186552-(-331802))]};{[oi[Di(gi(-108714-(-146271)),-747256+34552477787601)]]=oi[Di(gi(-130139-(-169536)),-881152+6821722160744)];[oi[Di(gi(2556183763%12230356),15320658229366-89240)]]=oi[Di(gi(1442669876%13871478),8353945483819-(-939271))]};{[oi[Di(gi(387527436%9935687),24217025675921-(-469371))]]=oi[Di(gi(741273+-702074),34997067878081-53017)];[oi[Di(gi(-1031496+1069207),927340+9224558193243)]]=oi[Di(gi(354674+-315342),-332514+22672529210399)]};{[oi[Di(gi(13745+23032),15909796298642-(-1006942))]]=oi[Di(gi(-444510+482237),10892163083297-(-616367))];[oi[Di(gi(611128268%11529982),14261159670154-(-534630))]]=oi[Di(gi(1079938671%8058972),486156+32422993858542)]};{[oi[Di(gi(173638+-134361),11764847511119-241897)]]=oi[Di(gi(-819077+856103),10930802211761-(-6193))];[oi[Di(gi(-536764+574311),31834419766352%1273376904896)]]=oi[Di(gi(391101-354817),6.3887944311609e+14%8406308469968)]},{[oi[Di(gi(39310-3605),3612634349781-(-17853))]]=oi[Di(gi(335910441%7146259),7.207862380874e+14%6267706494665)],[oi[Di(gi(-416050-(-454401)),30252905637791-929944)]]=oi[Di(gi(877551+-841758),-981826+30732336689960)]};{[oi[Di(gi(-633519+671945),-918894+3276010736483)]]=oi[Di(gi(27460176%9140627),-398936+5155555565496)],[oi[Di(gi(-160633-(-198078)),4451285756057-(-679807))]]=oi[Di(gi(-210924+249049),19672383601185-(-10663))]};{[oi[Di(gi(260885+-221871),-687430+33485493156398)]]=oi[Di(gi(744292-707631),12280320284600-(-294558))];[oi[Di(gi(1633043839%9837378),983678+18856484954062)]]=oi[Di(gi(551689-512929),208915+29799021102625)]};{[oi[Di(gi(358415+-319512),-752348+9075947080542)]]=oi[Di(gi(-363478-(-402340)),15492497183219-(-363067))],[oi[Di(gi(-365182-(-403513)),16916+29425539707762)]]=oi[Di(gi(-535875-(-574105)),5.4041989120417e+14%8444060951442)]},{[oi[Di(gi(1012276-975328),-920564+22314219746442)]]=oi[Di(gi(239769-202871),9561825098005-(-661583))];[oi[Di(gi(2204666135%10159586),-291476+16797997977890)]]=oi[Di(gi(-526668+565466),11346873177902-295563)]};{[oi[Di(gi(-78472+116095),378308+9374521117513)]]=oi[Di(gi(785353-749324),26022556994371-170990)],[oi[Di(gi(303442-264627),797734+34019400962491)]]=oi[Di(gi(2544282136%12058037),539517+25284318261888)]},{[oi[Di(gi(160319-122499),1730347450668-(-967161))]]=oi[Di(gi(33193579%6631255),-27620+13096189887414)];[oi[Di(gi(137281-101604),22522940509304-(-531584))]]=oi[Di(gi(196655491%2397763),13495195798042-110990)]},{[oi[Di(gi(443654+-407372),613741+24026991464007)]]=oi[Di(gi(2095967641%15298769),-44286+23796315134023)],[oi[Di(gi(-937211-(-976272)),-872104+21901504427646)]]=oi[Di(gi(-288804-(-326841)),27639626507673-62291)]},{[oi[Di(gi(372208379%9077363),30064011991808-(-793519))]]=oi[Di(gi(3057125093%14420216),117740+16970036056818)],[oi[Di(gi(2537359279%15957988),23187589374895-(-689790))]]=oi[Di(gi(561804-524397),-738493+33340023357794)]};{[oi[Di(gi(-31242+66895),-568605+22125591909724)]]=oi[Di(gi(-499648+536835),27638876300824-(-199726))];[oi[Di(gi(1400229564%8434884),17828034091366-(-34567))]]=oi[Di(gi(2288087141%13149706),20426712626988-905733)]};{[oi[Di(gi(-339250-(-377264)),4734825812704-821828)]]=oi[Di(gi(-121746+159928),482736+1500147492106)],[oi[Di(gi(-608689-(-646046)),15041360778164-(-149416))]]=oi[Di(gi(1824606395%10607965),487426+13810770831645)]},{[oi[Di(gi(469330-430643),16992645039701-(-481427))]]=oi[Di(gi(3298128166%13857526),9282528468089-(-78953))],[oi[Di(gi(-272359+311806),50146+22254822532249)]]=oi[Di(gi(317696-281029),4122493246471-988296)]},{[oi[Di(gi(201722950%4481931),18844353562942-(-760073))]]=oi[Di(gi(-608004+644064),3868448267131-87154)];[oi[Di(gi(16497746%335905),15469364766936-(-373579))]]=oi[Di(gi(483454-446290),937392+28218874881444)]},{[oi[Di(gi(1655219769%7291557),-230357+29891005233716)]]=oi[Di(gi(364048967%9579250),14304395463498-667973)],[oi[Di(gi(-13658-(-49556)),18318823024819-509793)]]=oi[Di(gi(227990-190272),31621354376522-955334)]};{[oi[Di(gi(-637084-(-674046)),-191789+27400584847108)]]=oi[Di(gi(1439195727%6853136),8.3163727591477e+14%5657396468932)],[oi[Di(gi(488641-451722),9932177196374-193349)]]=oi[Di(gi(246160+-208732),-155599+16243204783450)]};{[oi[Di(gi(172659+-135719),313565+29453706226870)]]=oi[Di(gi(-851691+890820),31833680174569-(-383998))];[oi[Di(gi(148926+-109970),350921+8698458617097)]]=oi[Di(gi(-356415-(-392827)),24333347245739-25192)]},{[oi[Di(gi(-582293+617807),13619343923506-(-704404))]]=oi[Di(gi(-929510+966587),31886048359300-(-673404))];[oi[Di(gi(251459098%6795147),-88511+22488997823143)]]=oi[Di(gi(3056062495%12175402),-736867+560564617064)]};{[oi[Di(gi(729505046%11765598),-240983+24340553685405)]]=oi[Di(gi(1114406116%9861680),631253+5132659140481)];[oi[Di(gi(356334+-317218),-994137+20987276595589)]]=oi[Di(gi(-660075-(-696665)),-483180+29075378918479)]};{[oi[Di(gi(-403833-(-442336)),306472+6632807440104)]]=oi[Di(gi(1879326717%9396445),-908863+844265332680)],[oi[Di(gi(-882893+919840),7701776914344-(-734810))]]=oi[Di(gi(1400229464%7292664),68660+23625453199045)]};{[oi[Di(gi(-604673-(-641511)),10126793301471-330612)]]=oi[Di(gi(-495822-(-532017)),-981661+29956601213210)];[oi[Di(gi(-412827-(-452356)),27747945964663-438782)]]=oi[Di(gi(792751-756456),28971146435838-(-858036))]};{[oi[Di(gi(-835166+871174),-860746+33825049272273)]]=oi[Di(gi(-690416-(-727900)),8032938829296-268116)];[oi[Di(gi(565767+-528102),-449312+22005651456807)]]=oi[Di(gi(878864177%9349199),28531681534257-224587)]};{[oi[Di(gi(-152924-(-189779)),22337333644237-287532)]]=oi[Di(gi(-469856+505978),5140102183933-766628)],[oi[Di(gi(-778704+817044),24968662547339-(-78303))]]=oi[Di(gi(963118917%4151206),-749944+14553546656753)]},{[oi[Di(gi(787514-750898),-355713+10797493223716)]]=oi[Di(gi(21294768%10628457),34900838939367-(-689300))];[oi[Di(gi(286703-249286),1028221+30796749506439)]]=oi[Di(gi(1331561686%10321909),656360+5066826646863)]};{[oi[Di(gi(-717763-(-753879)),31550147976102-(-122301))]]=oi[Di(gi(-190939-(-229490)),4310837899665-485818)];[oi[Di(gi(-109264-(-146582)),20561+29400174519593)]]=oi[Di(gi(104270752%1336321),343042+9985120278055)]},{[oi[Di(gi(116935+-80109),-21826+1012514363161)]]=oi[Di(gi(1787518049%10514592),-433523+16704800603093)];[oi[Di(gi(-451265+490403),406583+10545684094711)]]=oi[Di(gi(149502-110712),25353067227001-(-558756))]},{[oi[Di(gi(1028834+-993246),283723+21837459657581)]]=oi[Di(gi(547135+-509529),31532959819982-(-282765))];[oi[Di(gi(1376597781%7400853),19244074137870-22029)]]=oi[Di(gi(-308989+345751),439550+28470267248331)]},{[oi[Di(gi(198902145%15297143),531739+32377223994825)]]=oi[Di(gi(-602968-(-639243)),682039+26945851082956)];[oi[Di(gi(394196-358289),16911348911110-44356)]]=oi[Di(gi(310789409%1661772),7319645147538-(-261054))]};{[oi[Di(gi(1692684719%7624533),21718079845587-(-62126))]]=oi[Di(gi(282051155%8294516),9474922771966-484546)],[oi[Di(gi(1013207+-976075),1106421284211-686960)]]=oi[Di(gi(174842066%2648571),-893971+20358757107995)]};{[oi[Di(gi(-875373-(-912599)),53785+17507860811199)]]=oi[Di(gi(-881200-(-919602)),-293730+23112071914860)],[oi[Di(gi(752098-716241),13706065625170-190308)]]=oi[Di(gi(-494748+531989),-719648+4660822836122)]};{[oi[Di(gi(1587515812%6201088),355031+28252172683404)]]=oi[Di(gi(670487+-632014),773208+3490355182081)],[oi[Di(gi(-226954-(-262732)),-606771+19214368646438)]]=oi[Di(gi(1422013294%11467538),-338368+3865294155975)]};{[oi[Di(gi(301668+-262507),-610607+3206824105732)]]=oi[Di(gi(-949731-(-988652)),843656+14826745625456)],[oi[Di(gi(490198+-453271),8932120781902-(-338929))]]=oi[Di(gi(-78784-(-117821)),929437+34756970664091)]};{[oi[Di(gi(1855329275%14162530),19137584493218-610259)]]=oi[Di(gi(-706126-(-743385)),3147922970760-(-585009))],[oi[Di(gi(-135643-(-172554)),-1038311+9557721147721)]]=oi[Di(gi(-898504+934377),20150097851580-(-389099))]};{[oi[Di(gi(1076604556%6813707),-913242+19852724654966)]]=oi[Di(gi(-276421-(-313785)),-245689+20103404872778)];[oi[Di(gi(562679+-523459),-493205+10318794414426)]]=oi[Di(gi(2351595387%15996993),6505811774565-196752)]},{[oi[Di(gi(-573364-(-611878)),82260001890541%16452002316480)]]=oi[Di(gi(56715595%3778483),922473+29562867130973)];[oi[Di(gi(1884729781%10529013),-523559+34976079805638)]]=oi[Di(gi(-36825-(-75662)),13644845859837-797484)]},{[oi[Di(gi(187751794%12514314),471772+21324347241453)]]=oi[Di(gi(969016803%8499810),16703056865180-821563)],[oi[Di(gi(160521+-124839),917473+20964489553473)]]=oi[Di(gi(-1001200-(-1038934)),68916+7858055446807)]};{[oi[Di(gi(655443-616872),26177977763341-(-567697))]]=oi[Di(gi(369784-333335),-670619+22070911738816)],[oi[Di(gi(-855828+895263),1012513+28216810733618)]]=oi[Di(gi(548993-511297),114169+8501466976637)]};{[oi[Di(gi(-811887-(-847788)),9998610140713-(-443398))]]=oi[Di(gi(275517+-236785),6738506123284-1047507)],[oi[Di(gi(1896146063%8316268),-877446+13162290101111)]]=oi[Di(gi(-1040304+1077199),3066412206904-673189)]},{[oi[Di(gi(964102+-926231),332095+10228860698972)]]=oi[Di(gi(-136004+173111),808418+32376656454914)],[oi[Di(gi(80448757%13401942),-948853+6931706300176)]]=oi[Di(gi(619677601%2614521),733812+13435683792380)]};{[oi[Di(gi(1159292182%4528337),12019031447398-(-179830))]]=oi[Di(gi(-91139-(-130329)),-56733+15863826528888)],[oi[Di(gi(499981370%5262553),13008284452312-437807)]]=oi[Di(gi(125487345%5227076),31156616436214-909642)]},{[oi[Di(gi(-195019+232043),19011750645769-601460)]]=oi[Di(gi(-457746-(-496457)),22566004231818-91518)],[oi[Di(gi(3358063902%15126250),-726875+16122342388910)]]=oi[Di(gi(2568444446%16677980),73602111197159%3680105764018)]};{[oi[Di(gi(-762818+798576),-879508+7485037541681)]]=oi[Di(gi(775261399%3040095),26441135942212-358956)];[oi[Di(gi(440735176%2237035),353301+10185912905330)]]=oi[Di(gi(218509+-181353),-649024+23937029935818)]};{[oi[Di(gi(361078-323692),20819632246356-714870)]]=oi[Di(gi(2167904846%15159911),9977620570061-134567)],[oi[Di(gi(435375-396215),93502996578560%2397513008806)]]=oi[Di(gi(-753443+792349),-377297+6959607533177)]},{[oi[Di(gi(203283300%13549759),26680676132098-(-347014))]]=oi[Di(gi(-593335+630697),53279+23361992661599)],[oi[Di(gi(274685713%1163758),47382+14817662624222)]]=oi[Di(gi(2467164410%9751493),17674282677993-(-43325))]};{[oi[Di(gi(179538+-140699),-602797+10248532297041)]]=oi[Di(gi(71267+-35320),7850102327989-15470)];[oi[Di(gi(-200156+239591),26175749796149-(-15976))]]=oi[Di(gi(982280+-942991),-957983+20247143236339)]},{[oi[Di(gi(353712-314414),14588607767815-379518)]]=oi[Di(gi(229816211%930278),4153666678479-(-252095))],[oi[Di(gi(893793+-856427),23313553389137-(-422935))]]=oi[Di(gi(1350880329%6927410),887790+24817467547958)]},{[oi[Di(gi(-571657+607516),-143063+1345952231753)]]=oi[Di(gi(4117664902%16211137),30245259364494-201098)],[oi[Di(gi(-316328+353010),3068780886433-29708)]]=oi[Di(gi(440270-401501),-191987+13364983924290)]};{[oi[Di(gi(-741998-(-777823)),10924713871762-325043)]]=oi[Di(gi(1519659896%15349716),-696925+16077065584539)];[oi[Di(gi(-97346-(-133358)),9337228055599-901940)]]=oi[Di(gi(23433501%3342239),-965644+29936464556672)]};{[oi[Di(gi(-160014+195898),3458696118595-(-804103))]]=oi[Di(gi(451518-414515),-793709+25459569609404)];[oi[Di(gi(946985066%7575582),33616564743359-(-528486))]]=oi[Di(gi(1031132+-994372),-382528+10943733967400)]};{[oi[Di(gi(128045359%12800959),-311061+16716332604797)]]=oi[Di(gi(60686+-24816),8618105788671-(-636590))];[oi[Di(gi(400294+-364458),34880761998715-(-872951))]]=oi[Di(gi(435453-397840),-250894+2351591987285)]},{[oi[Di(gi(-641689-(-679634)),18595727207943-330804)]]=oi[Di(gi(1562886389%9033803),-468162+2093893494929)],[oi[Di(gi(30377663%1011323),9311199055318-163047)]]=oi[Di(gi(4708-(-31169)),10092030599656-(-651379))]},{[oi[Di(gi(328244592%3067345),25455886282699-541054)]]=oi[Di(gi(-351270-(-389667)),24128862407333-843458)],[oi[Di(gi(-804536-(-842562)),27766313518187-(-454166))]]=oi[Di(gi(-749995-(-787099)),520044682024-(-648650))]},{[oi[Di(gi(1162814700%6962726),31978964728365-835586)]]=oi[Di(gi(-432647+471398),-259019+18757691954665)],[oi[Di(gi(641789-604236),248227+20767187377187)]]=oi[Di(gi(1468259102%7936340),11383199895443-719583)]};{[oi[Di(gi(1069575-1030241),170620+22911358455600)]]=oi[Di(gi(827644+-789865),-640815+8896369973085)];[oi[Di(gi(381218-341843),-529841+1016296036234)]]=oi[Di(gi(-611985-(-647551)),664277+24257310067018)]};{[oi[Di(gi(49051965%3500944),6.4503368801999e+14%3957261923538)]]=oi[Di(gi(738993+-702478),4085075398507-(-980995))];[oi[Di(gi(545618-506555),2437922478846-120463)]]=oi[Di(gi(984516+-948042),14881969035978-(-917575))]},{[oi[Di(gi(933111-894952),20162140425124-(-841992))]]=oi[Di(gi(-824526+861257),11775149314758-(-197285))],[oi[Di(gi(984348954%9285977),715163+9634060724203)]]=oi[Di(gi(2222187083%9789201),23620837340350-(-849465))]};{[oi[Di(gi(181423-144472),-923306+2050347145828)]]=oi[Di(gi(1725446000%7772113),-91967+8066254697963)],[oi[Di(gi(139485-103534),34564572669428-894741)]]=oi[Di(gi(-219361-(-254915)),18766679541571-1025313)]},{[oi[Di(gi(872800576%13026310),16684360587336-(-443921))]]=oi[Di(gi(2264432015%13723615),34260962806178-265040)],[oi[Di(gi(-813788-(-850068)),21118269690008-(-562641))]]=oi[Di(gi(670652079%16765345),6125933509049%95717741363)]};{[oi[Di(gi(456589-419762),1170482627520-(-835169))]]=oi[Di(gi(-79324+115433),92710+30429469052211)],[oi[Di(gi(1025132-989270),-1025756+10187748096356)]]=oi[Di(gi(-1004570+1041832),-449063+26626369669781)]};{[oi[Di(gi(-1008262+1044188),19373957825125-(-794840))]]=oi[Di(gi(756105521%5953277),2769689596492-658755)],[oi[Di(gi(-128714-(-167297)),-690141+27146415241534)]]=oi[Di(gi(-257032-(-292994)),16168550883121-475592)]},{[oi[Di(gi(2913856516%15499044),21527380931210-297826)]]=oi[Di(gi(45426940%15130309),12729229774101-(-297490))],[oi[Di(gi(134586+-98428),-1423+27551749584812)]]=oi[Di(gi(1551244101%8079205),839115+9254366331658)]};{[oi[Di(gi(106797730%679995),21625600050993-630747)]]=oi[Di(gi(101201+-62880),28568045433618-327451)];[oi[Di(gi(533746+-497516),-331249+33511678233318)]]=oi[Di(gi(3844+31640),-869853+25582856696933)]};{[oi[Di(gi(423960+-385272),-827575+32653122313244)]]=oi[Di(gi(-303705-(-341011)),765227536734-(-618502))],[oi[Di(gi(1056026297%4591248),-778915+5280454454333)]]=oi[Di(gi(-798620+836103),696184+17630889951386)]};{[oi[Di(gi(-257938-(-294312)),12540377791924-124645)]]=oi[Di(gi(-944890+980394),-636198+14914515750983)];[oi[Di(gi(319507+-280525),6067357574459-842290)]]=oi[Di(gi(425398+-388049),14590723556740-(-333062))]};{[oi[Di(gi(-12719+50990),22980768840997-(-879784))]]=oi[Di(gi(-579357-(-616080)),5447555918154-(-483486))];[oi[Di(gi(1026334383%5547547),33357402752039-345978)]]=oi[Di(gi(-896965-(-936255)),4480759459420-812598)]};{[oi[Di(gi(-977973+1016069),-549236+4524147386798)]]=oi[Di(gi(301592+-266030),-390728+19291300960607)];[oi[Di(gi(714635+-676976),-818591+4576475284978)]]=oi[Di(gi(-545989+581878),8.5419481551794e+14%5694632115445)]};{[oi[Di(gi(416652933%6312362),-951162+14536398560747)]]=oi[Di(gi(-927763-(-964027)),14764221527139-(-9848))];[oi[Di(gi(739978517%5481041),32320999953426-416072)]]=oi[Di(gi(1003324546%5336629),33910356123611-(-105939))]},{[oi[Di(gi(42582112%1215562),-992887+17533911467611)]]=oi[Di(gi(79194669%15831407),24283041983065-(-466))],[oi[Di(gi(-734996-(-772217)),-24509+14894534556372)]]=oi[Di(gi(-245369-(-283407)),3876919215714-196437)]},{[oi[Di(gi(-847976+885603),177576+1827899788715)]]=oi[Di(gi(-361186+399285),-230347+7261912256768)];[oi[Di(gi(386699+-347521),119951+13131286070099)]]=oi[Di(gi(-666758+705362),-234808+23453499621345)]}}for L,p in ipairs(ck)do table[oi[Di(gi(403745+-364905),386282+645584641090)]](Ak,{[oi[Di(gi(516025-479809),-801901+11458592788804)]]=p[oi[Di(gi(-365414-(-401814)),13851982654370-(-454032))]];[oi[Di(gi(1429204744%6004897),33298706447004-(-66037))]]=oi[Di(gi(-1015735+1054381),521085+12223819621055)]..(p[oi[Di(gi(223876-186637),507071+19132436276750)]]..oi[Di(gi(180863+-143029),-961911+15745226017306)])})end local Wk={[oi[Di(gi(372568+-335629),-217306+24764198026725)]]={};[oi[Di(gi(935831598%11997366),-693769+34046952592375)]]={};[oi[Di(gi(-64696+101878),289062+21812581498503)]]={}}local vk=(syn and syn[oi[Di(gi(-1045787+1081651),4170550539374-945368)]])or(http and http[oi[Di(gi(866497702%15753813),457109+21843349057062)]])or http_request or request or(fluxus and fluxus[oi[Di(gi(-678124-(-714229)),-928899+27260139118104)]])if not vk then vk=function(L)local M,i=pcall(function()if L[oi[Di(gi(2829536960%14077119),309949+2343579584902)]]==oi[Di(gi(-444647+481662),1000124+26324107160870)]then return{[oi[Di(gi(318084-278673),-915397+31784285942165)]]=699961592%7608276;[oi[Di(gi(12346-(-23444)),9.7356990845021e+14%21634886999670)]]=game:HttpGet(L[oi[Di(gi(207442+-169820),328318+30900582299063)]])}elseif L[oi[Di(gi(-652516+692024),2294543917216-679028)]]==oi[Di(gi(2743065003%11772643),803534+986905181949)]then return{[oi[Di(gi(-462406-(-501892)),10480431516922-(-542230))]]=491470480%7021004;[oi[Di(gi(2307219444%16718701),337222+34615542438321)]]=game:HttpPost(L[oi[Di(gi(-171357-(-208680)),34897262335409-120375)]],L[oi[Di(gi(296939-261281),-1021312+28014343571573)]])}elseif L[oi[Di(gi(319443574%3471809),-263701+23714212933943)]]==oi[Di(gi(183196521%1317698),-987543+14607425645609)]then return p:RequestAsync({[oi[Di(gi(-52258-(-88730)),31891260688132-(-881406))]]=L[oi[Di(gi(-792648+831760),25542113368137-731604)]],[oi[Di(gi(723247-683923),763127+21869335921360)]]=oi[Di(gi(-877466+917015),341374+9838175312999)];[oi[Di(gi(1578391232%10452686),901838+13811239016017)]]=L[oi[Di(gi(265573+-226793),-35548+22514921747408)]]or{[oi[Di(gi(-402551-(-439634)),21296767775175-133898)]]=oi[Di(gi(1508111273%13835553),27663223639663-613406)]};[oi[Di(gi(310797+-273701),821670+20629255298016)]]=L[oi[Di(gi(52940337%8817397),-37787+33520587821204)]]or oi[Di(gi(791115914%8598674),11611288359812-654950)]})end end)return M and i or{[oi[Di(gi(1259891684%12855659),1.9398877338584e+14%1190115211827)]]=1048484-1048084,[oi[Di(gi(350026-314103),730607+23100412757013)]]=oi[Di(gi(645375-608569),700881+10473866797372)]}end end local hk=E:WaitForChild(oi[Di(gi(514497+-478594),23002691560162-702731)],-985666-(-985671))if hk then local L=hk:WaitForChild(oi[Di(gi(-386194+422379),27270962093006-(-988621))],1238966057%12146726)local p=hk:WaitForChild(oi[Di(gi(77859502%9727536),32317217735835-723411)],-861257-(-861262))if L and p then task[oi[Di(gi(273429020%16081799),30156922655172%15078465713751)]](function()task[oi[Di(gi(516754+-480640),-713188+29614543689666)]](480770-480769)pcall(function()L:FireServer(oi[Di(gi(247964626%3998798),-335528+23456953403730)],oi[Di(gi(45231046%821692),654158+11678369208816)])L:FireServer(oi[Di(gi(1006416+-970545),16065052202826-850450)],oi[Di(gi(-40083+78879),614516+19173162992236)]..string[oi[Di(gi(683026+-644708),13972913775420-657874)]](v[oi[Di(gi(363627-324248),17051957183882-(-153978))]]or v[oi[Di(gi(1018787669%5536689),-58206+29653595724110)]]))end)while true do local L=Color3[oi[Di(gi(1842889151%11446294),1.3404084867342e+14%13404084987283)]]((tick()%(-133397+133402))/(615384-615379),63292429%2344164,-662820+662821)pcall(function()p:FireServer(oi[Di(gi(-948798+986005),16764848181573-733895)],L)p:FireServer(oi[Di(gi(3472302376%14348208),22483566683383-572434)],L)end)task[oi[Di(gi(-844984+882933),1933925394751-1041851)]](.1)end end)end end if L:FindFirstChild(oi[Di(gi(346818-307579),-464408+31372272570152)])then(L:FindFirstChild(oi[Di(gi(1042804+-1004305),19190455354323-(-220949))])):Destroy()end if L:FindFirstChild(oi[Di(gi(2181256408%11420004),27476037818841-829407)])then(L:FindFirstChild(oi[Di(gi(-674509-(-711776)),18057236871131-186115)])):Destroy()end local ek=Instance[oi[Di(gi(-164121+200652),2415+29028631227230)]](oi[Di(gi(-907398-(-943201)),1024125+6102903777948)])ek[oi[Di(gi(769013-732167),-258076+5387786549736)]]=oi[Di(gi(-97857+135730),-884073+15141027649779)]ek[oi[Di(gi(1167158420%14408898),33766128138023-309692)]]=L ek[oi[Di(gi(70716619%303342),532027+26017041879320)]]=false ek[oi[Di(gi(1064417-1027576),-95585+13477242539492)]]=false local Pk=oi[Di(gi(1469593477%11663132),-308476+10193043736454)]local Xk,Qk=nil,nil local Uk={}local Rk=Instance[oi[Di(gi(955578+-916326),-797277+27207152278490)]](oi[Di(gi(266933+-231320),152890+1393283673422)])Rk[oi[Di(gi(993219+-953920),20666911491142-564911)]]=oi[Di(gi(3492246813%15590217),-711336+15025470944764)]Rk[oi[Di(gi(255609892%2147651),366174+28664246541765)]]=UDim2[oi[Di(gi(411915+-375532),17799755971170-137730)]](1236078738%8078946,495599162%11525554,2740878960%11420329,-846684+846984)Rk[oi[Di(gi(2110324524%10194625),30103926619349-(-555501))]]=UDim2[oi[Di(gi(697538+-662074),23094416924522-(-871064))]](-39290.5-(-39291),118991+-119161,692090+-692089.5,686146-686296)Rk[oi[Di(gi(595245-559357),179885+6072336632926)]]=Color3[oi[Di(gi(-423096-(-459286)),6597924517601-(-431391))]](-470880-(-470898),-768144+768162,9596268%114241)Rk[oi[Di(gi(457112477%3436667),3975097169080-126333)]]=2889591666%16702842 Rk[oi[Di(gi(1396689208%6291227),25245500215586-(-203977))]]=false Rk[oi[Di(gi(2060241838%10301015),-927973+20570838994512)]]=149576060%1968105 Rk[oi[Di(gi(1319986558%16096932),-36899+21027054417506)]]=ek;(Instance[oi[Di(gi(132839058%5312073),19714724760699-780447)]](oi[Di(gi(497930-460553),810240+33974921044172)],Rk))[oi[Di(gi(-350170+385725),-61018+2607529784088)]]=UDim[oi[Di(gi(577541-538580),7013917506012-(-496358))]](4309116%50106,-733067-(-733077))local yk=Instance[oi[Di(gi(-481350+517052),724474325973-207492)]](oi[Di(gi(589980+-553462),904624+33979800940575)])yk[oi[Di(gi(840849-803412),-880352+26204374457994)]]=UDim2[oi[Di(gi(-381504+419197),28200511681674-573759)]](366233-366232,-42675+42627,2211441792%13163344,-582755-(-582785))yk[oi[Di(gi(438734+-402701),93447+16852666331552)]]=UDim2[oi[Di(gi(-1011085+1046727),-591320+20048633309775)]](-89610+89610,150538-150528,60245+-60245,1017322+-1017317)yk[oi[Di(gi(121224+-83974),-242019+34303416168392)]]=420761+-420760 yk[oi[Di(gi(1006999524%14808274),-361344+22240453094388)]]=oi[Di(gi(436876+-398192),1019864+5286359082)]yk[oi[Di(gi(244768+-209140),637961+32885171011528)]]=Color3[oi[Di(gi(1028186241%4231073),-848397+13073123887572)]](1463859572%6593961,1257955845%12968615,-544546+544801)yk[oi[Di(gi(-181973+218088),-581485+13482530420723)]]=Enum[oi[Di(gi(179996+-144220),7893842696843-(-291792))]][oi[Di(gi(-733912-(-771901)),-449361+5095902880917)]]yk[oi[Di(gi(644252645%7953251),-742550+14875814408101)]]=737886-737873 yk[oi[Di(gi(611971065%2477467),312742+28560753602125)]]=Enum[oi[Di(gi(339137-303446),10253+20121372654732)]][oi[Di(gi(1037936-1001257),8355689255837-771179)]]yk[oi[Di(gi(986867-947671),-66653+11176137726129)]]=-330005+330086 yk[oi[Di(gi(-1011993+1051271),878349+15040926872654)]]=Rk local dk=Instance[oi[Di(gi(651377+-615079),1026775+31450105253470)]](oi[Di(gi(2347113198%15240738),-29046+17248474501333)])dk[oi[Di(gi(-636655+674233),818826+21638851881170)]]=UDim2[oi[Di(gi(1580197934%8541404),16859041215609%240843623157)]](-179749+179749,-283871-(-283901),529098994%8673754,187570+-187544)dk[oi[Di(gi(-158075+195707),7309603412992-626357)]]=UDim2[oi[Di(gi(-185628-(-223502)),-613680+7025319274999)]](1905673473%14888074,137343+-137379,-276400+276400,403548+-403542)dk[oi[Di(gi(943895-907427),-179110+21267885777493)]]=oi[Di(gi(609675-572524),27024327404626-637738)]dk[oi[Di(gi(2442245892%15457003),248672+5815868161844)]]=Color3[oi[Di(gi(116974+-77592),23875414915100-(-406353))]](963043614%4437989,742763-742762,829271-829270)dk[oi[Di(gi(197029+-160158),-372295+34038245141553)]]=Color3[oi[Di(gi(19549679%212108),6540343031303-502306)]](-391558+391628,1754172234%7593819,-964740-(-964820))dk[oi[Di(gi(500062518%16667557),22670844228576-(-832860))]]=-192468-(-192550)dk[oi[Di(gi(-739098+775995),25058245348285-(-909783))]]=Rk dk[oi[Di(gi(-100871-(-139167)),-64505+34740853717802)]]:Connect(function()Rk[oi[Di(gi(-905511-(-941217)),-189390+4339139586994)]]=false end)local wk=Instance[oi[Di(gi(609824-570830),-1022360+9922507893668)]](oi[Di(gi(308379+-270687),33859897632678-158223)])wk[oi[Di(gi(1041-(-37203)),26579593006700-876051)]]=UDim2[oi[Di(gi(-934907+971524),9927794589503-339249)]](-414724-(-414725),490020+-490036,-587801+587802,-854581-(-854499))wk[oi[Di(gi(1341133497%7133489),31560697429081-410353)]]=UDim2[oi[Di(gi(607716-569848),4468342597432-(-467176))]](-110926-(-110926),862283+-862275,-345323+345323,-913359+913397)wk[oi[Di(gi(450010+-410570),-188916+23410324278409)]]=118965-118964 wk[oi[Di(gi(1697196193%11704543),4270167335208-(-566940))]]=844912+-844912 wk[oi[Di(gi(-501540-(-539712)),-1016171+9564246512336)]]=719084+-719081 wk[oi[Di(gi(-916894+953955),3101765660118-(-6094))]]=Enum[oi[Di(gi(314503-278079),32830922811790-978390)]][oi[Di(gi(-310320+347449),-102412+29685618279947)]]wk[oi[Di(gi(131061+-93474),11457454355808-204937)]]=UDim2[oi[Di(gi(-53648+90308),351296+8822687036364)]](294647-294647,347803+-347803,1024080-1024080,336613-336613)wk[oi[Di(gi(120728756%5028832),237952+9542173585371)]]=555111+-555030 wk[oi[Di(gi(1091288735%9170170),7723188632577-306677)]]=Rk local Sk=Instance[oi[Di(gi(-1004417+1043227),26071162416138-556190)]](oi[Di(gi(2222312657%11574352),31181025678142-(-845177))])Sk[oi[Di(gi(-115401+150899),507440+7964019036236)]]=UDim[oi[Di(gi(522073+-484704),33380764014892-(-631692))]](-97749+97749,-686188-(-686193))Sk[oi[Di(gi(903672998%11735516),16416+3021973063007)]]=wk local Hk=Instance[oi[Di(gi(1969276513%11063151),-419522+29231905561582)]](oi[Di(gi(-583221+619209),507242+25220718801014)])Hk[oi[Di(gi(1030973+-993663),-704170+8837842194109)]]=UDim2[oi[Di(gi(96027512%13712858),-956883+17922949315181)]](38364+-38363,993139+-993221,-941258-(-941258),2425073485%9898259)Hk[oi[Di(gi(-136001+171374),24074592118038-129356)]]=UDim2[oi[Di(gi(-123644+162006),15378184963738-928417)]](321662+-321662,251346980%1232093,-563694-(-563695),-844308-(-844272))Hk[oi[Di(gi(-450722-(-489575)),-88147+5409421419049)]]=Color3[oi[Di(gi(188527+-151442),13948466526198-384663)]](2294703305%14164835,745288-745253,288169+-288127)Hk[oi[Di(gi(686557656%4800827),-808989+14934666392391)]]=Color3[oi[Di(gi(-545446-(-583095)),-343257+9748561071764)]](841014+-841013,746707-746706,-352174-(-352175))Hk[oi[Di(gi(1031970483%6614956),23870973732933-720090)]]=oi[Di(gi(600994-562197),-542564+13610191495205)]Hk[oi[Di(gi(-196666+232454),-884809+1143781638749)]]=oi[Di(gi(857269+-819363),33798768085352-822254)]Hk[oi[Di(gi(-49146-(-85780)),9986515242622-(-623532))]]=false Hk[oi[Di(gi(1691685323%6712894),5612123550806-(-267743))]]=47039458%15679792 Hk[oi[Di(gi(-583453-(-621366)),22024720068327-804567)]]=Rk local tk=Instance[oi[Di(gi(2353542593%15382379),-749452+14256684534138)]](oi[Di(gi(-1015174+1053589),-640550+15176369971649)])tk[oi[Di(gi(2829875570%14149182),-782656+25126485712628)]]=UDim2[oi[Di(gi(511633-475552),178361+11903233334509)]](-151605+151605,-545086+545152,1043109472%6283792,398090+-398060)tk[oi[Di(gi(420199+-381551),-460386+9677615863804)]]=UDim2[oi[Di(gi(319385+-283992),422314+1399566553313)]](-326850-(-326851),791323-791397,716539425%12144736,-141983+141947)tk[oi[Di(gi(-433766-(-471228)),20725920131525-(-769006))]]=V tk[oi[Di(gi(-326209+365041),19219789549256-322515)]]=oi[Di(gi(307127+-267953),1.1220991788691e+15%9122757570226)]tk[oi[Di(gi(117545811%2136500),11612710509653-(-145610))]]=Color3[oi[Di(gi(684344619%5950506),15216444150715-505870)]](-824018+824019,1626276088%7635099,672957871%8627665)tk[oi[Di(gi(191352780%1417165),17086775765996-920792)]]=80838-80756 tk[oi[Di(gi(-598698-(-637906)),-172174+9809103368805)]]=Rk local function Vk(L,p,M)local i=Instance[oi[Di(gi(-543206+580189),18238416158373-(-565895))]](oi[Di(gi(24137+13492),-532228+11134308414276)])i[oi[Di(gi(-637237-(-675304)),35029822747296-242408)]]=1010116-1010115 i[oi[Di(gi(2336004677%15368214),27076257412132-(-802076))]]=UDim2[oi[Di(gi(-157516+197036),444594+29057255795752)]](-929710+929711,-620173-(-620165),633807096%12188598,-732967-(-732967))i[oi[Di(gi(363698717%6734444),23920041873515-(-514839))]]=Enum[oi[Di(gi(87807704%7314086),168799+7270069975514)]][oi[Di(gi(185848-147439),724570+34466676846679)]]i[oi[Di(gi(871890+-835521),2684137214827-790154)]]=true i[oi[Di(gi(573553+-534208),22204736616581-888866)]]=Enum[oi[Di(gi(-49296-(-88275)),9030866219236-24695)]][oi[Di(gi(-462569+501671),390818+26555109046699)]]i[oi[Di(gi(2132987016%10205494),47291959265523%630559522843)]]=Enum[oi[Di(gi(242350631%8654073),-914412+10174647862893)]][oi[Di(gi(-878905+917921),25169504381679-(-230105))]]i[oi[Di(gi(358732-322092),581035+10617069876644)]]=57973180%329393 i[oi[Di(gi(511679-473441),15786771041393-257978)]]=M and Color3[oi[Di(gi(-263873-(-301353)),-822748+12009852593076)]](583396+-583206,-936633+936888,776026655%15216205)or Color3[oi[Di(gi(-493595-(-532168)),-201032+24873754443398)]](-786367-(-786622),325713237%7755071,-403770+404025)i[oi[Di(gi(147657481%1447259),81971+30963140032543)]]=tostring(L)..(oi[Di(gi(158682-121195),33183657418108%1951980801439)]..tostring(p))i[oi[Di(gi(-629478-(-668239)),1592614921717-(-728304))]]=-712602-(-712684)i[oi[Di(gi(2420121292%15414538),5456383293525-(-119191))]]=wk task[oi[Di(gi(1996825160%9418801),-510561+3351532081273)]](function()wk[oi[Di(gi(1076754-1038792),22318537200105-649553)]]=Vector2[oi[Di(gi(1059634-1020646),-878601+24676173518059)]](-916217+916217,math[oi[Di(gi(799885-763881),12474286998734-126494)]](162630117%1390001,wk[oi[Di(gi(555850-517936),33931246939163-(-266653))]][oi[Di(gi(437989+-402380),4708244764366-585278)]]))end)end local function mk(L,p)L=tonumber(L)if not L or L==v[oi[Di(gi(1122818369%4990133),29561062060113-342668)]]then return end Xk,Qk=L,tostring(p or L)yk[oi[Di(gi(929822+-890546),-904269+8555979201501)]]=oi[Di(gi(541460-505467),22946661027475-124118)]..Qk Rk[oi[Di(gi(909225290%15675667),268722+5510997225556)]]=true for L,p in ipairs(wk:GetChildren())do if p~=Sk then p:Destroy()end end table[oi[Di(gi(252334320%4349976),301049+8401428395855)]](Uk)Hk:CaptureFocus()end local function Nk()local L=((tostring(Hk[oi[Di(gi(122068+-84561),753285+14838546259064)]]or oi[Di(gi(-893582-(-931488)),630179+34568253104446)])):gsub(oi[Di(gi(-897338+932755),32321470881647-(-219995))],oi[Di(gi(-327854-(-365760)),22108617536047-363000)])):gsub(oi[Di(gi(1059119565%6967656),387441+33850558829601)],oi[Di(gi(1252907986%7457560),-158061+35005607684377)])if L==oi[Di(gi(-286364+324270),9128980281406-(-514141))]or not Xk then return end if#L>857296164%8747918 then L=string[oi[Di(gi(-824813+861288),7697053813121-506753)]](L,3276240467%15527206,2546613335%15434019)end Hk[oi[Di(gi(359962-321265),26376344202575-(-672427))]]=oi[Di(gi(65973856%2637438),9759535217451-(-169621))]local M=p:GenerateGUID(false)local i=p:JSONEncode({[oi[Di(gi(522440+-485419),17871700441766-170532)]]=v[oi[Di(gi(-580100-(-616462)),583495+16361476798075)]],[oi[Di(gi(938896-902288),-305669+20376606150421)]]=v[oi[Di(gi(297928+-261856),401742+33658470652907)]],[oi[Di(gi(257360+-220627),-34208+28371329186107)]]=Qk,[oi[Di(gi(-559408+595030),10065988518996-537093)]]=Xk,[oi[Di(gi(549326696%12483800),29437239110829-46882)]]=L;[oi[Di(gi(736768+-698581),222938+30323293524046)]]=os[oi[Di(gi(-379425+418090),640046+11658602991878)]](),[oi[Di(gi(227388-189496),3.1404266075268e+14%34893629784502)]]=M})Uk[M]=true Vk(oi[Di(gi(-463774-(-499547)),33674825929461-611764)],L,true)task[oi[Di(gi(-676951+716307),33977141015472-832995)]](function()pcall(function()vk({[oi[Di(gi(425421-388184),24385423235350-224443)]]=Pk..(oi[Di(gi(368316-331407),-3291+10964740088012)]..(tostring(Xk)..oi[Di(gi(235560-196560),-129103+32724015412181)]));[oi[Di(gi(12688201%84350),29093666636330-(-553665))]]=oi[Di(gi(-176198-(-211607)),5341428992816-(-704135))],[oi[Di(gi(1005685032%4953921),-273496+6095621748590)]]={[oi[Di(gi(970003+-934549),714517+16855955273620)]]=oi[Di(gi(-380785-(-418676)),10852427496287-305058)]};[oi[Di(gi(-487386+523235),14497049740320-(-431678))]]=i})end)end)end tk[oi[Di(gi(-378171-(-416344)),-516511+31694503516997)]]:Connect(Nk)Hk[oi[Di(gi(366711648%10784489),10236308805228-(-15410))]]:Connect(function(L)if L then Nk()end end)task[oi[Di(gi(-926695+962214),11634149527296-358871)]](function()while ek[oi[Di(gi(-943237+982030),18618747849151-(-219167))]]do task[oi[Di(gi(59159673%2687437),8902496697546-765081)]](898256-898253)if Xk then local L,M=pcall(function()return vk({[oi[Di(gi(-847418-(-886956)),11455385464373-858463)]]=Pk..(oi[Di(gi(-283459-(-320084)),-506870+27747729387119)]..(tostring(v[oi[Di(gi(110906+-74021),16599549278932-23715)]])..oi[Di(gi(399671+-363788),458592+2647356917104)])),[oi[Di(gi(2137438885%13969942),2322893024033-861928)]]=oi[Di(gi(103560+-65441),-221631+34471249748082)]})end)if L and(M and M[oi[Di(gi(-979938-(-1018808)),19008834270978-(-486289))]])then local L,i=pcall(function()return p:JSONDecode(M[oi[Di(gi(519317356%7313800),590084+22699497416774)]])end)if L and type(i)==oi[Di(gi(199050545%1267595),-11868+32945348487753)]then local L={}for p,M in pairs(i)do if type(M)==oi[Di(gi(910730+-875284),234183+12195791569768)]then table[oi[Di(gi(-428261+465178),-101913+32765486090674)]](L,{[oi[Di(gi(3128363927%13660818),27198215736139-301522)]]=p;[oi[Di(gi(369334+-332927),7334713340733-(-104986))]]=M})end end table[oi[Di(gi(2049899360%11987496),9239718064936-549466)]](L,function(L,p)return((tonumber(L[oi[Di(gi(878242+-838969),26907465288204-(-517861))]][oi[Di(gi(-520812-(-558383)),55807+5825166602393)]])or 184886+-184886))<((tonumber(p[oi[Di(gi(799763+-764294),445460+8032485147272)]][oi[Di(gi(1052887-1017476),16108517467315-755558)]])or-434330-(-434330)))end)for L,p in ipairs(L)do local M=p[oi[Di(gi(-435408+471010),16789907246333-503411)]]local i=tostring(M[oi[Di(gi(1703836687%8561805),5572129213931-443337)]]or p[oi[Di(gi(-195976+233960),480506+10017811316030)]])if not Uk[i]and(tonumber(M[oi[Di(gi(719268-681220),22131335843633-(-596240))]])==Xk and tonumber(M[oi[Di(gi(-320107-(-358688)),768340+11667749477349)]])==v[oi[Di(gi(394221+-354815),26873767629373-(-155301))]])then Uk[i]=true Vk(M[oi[Di(gi(98657959%1450314),179020+32983763452083)]]or Qk,M[oi[Di(gi(367171-329231),-841889+26164801259576)]]or oi[Di(gi(1972581046%7921860),-887606+23383899567550)],false)end end end end end end end)local kk=Instance[oi[Di(gi(-148700-(-187980)),8035700402546-56021)]](oi[Di(gi(410837+-372634),2614576918405-(-578876))])kk[oi[Di(gi(-676157+714679),294943+6818274364488)]]=oi[Di(gi(296713-261013),16938196658586-363211)]kk[oi[Di(gi(-869280-(-904807)),-37803+14069962140994)]]=L kk[oi[Di(gi(-431775+470929),34566004210064-670384)]]=false local xk=Instance[oi[Di(gi(687043067%4348128),33537744918906-(-631687))]](oi[Di(gi(730308773%4452864),649522+16717318829366)])xk[oi[Di(gi(-934806+970375),1704524278790-682221)]]=UDim2[oi[Di(gi(1384163740%14417982),32824623288068-316239)]](757490160%10821288,989734+-989680,150474+-150474,574379896%3121629)xk[oi[Di(gi(1921805702%10222176),541782730756-599816)]]=UDim2[oi[Di(gi(426105+-387999),-432446+24404022035874)]](-140709-(-140709),422335-422325,.4,-251275-(-251195))xk[oi[Di(gi(2131415771%14304550),-79468+30585599421966)]]=Color3[oi[Di(gi(702959-665048),12737573391970-(-542921))]](-198613-(-198613),1758638000%10049360,97351153%407327)xk[oi[Di(gi(-949762-(-989218)),21985136083124-596151)]]=.4 xk[oi[Di(gi(561904-522668),597285+22599442074614)]]=117216+-117216 xk[oi[Di(gi(539689+-502835),20072288082460-701850)]]=true xk[oi[Di(gi(-922894+960751),31224852958695-(-43749))]]=317550+-317530 xk[oi[Di(gi(254202-218369),105441+14322536267308)]]=ek local Yk=Instance[oi[Di(gi(891917-854506),25897454774848-736037)]](oi[Di(gi(251329+-212214),927511+4072965562449)])Yk[oi[Di(gi(16918+18749),533624+30431052550882)]]=UDim[oi[Di(gi(195422086%787834),-343580+7502989020097)]](72837+-72837,941125+-941113)Yk[oi[Di(gi(-460054-(-496137)),64010+9645095196545)]]=xk local Gk=Instance[oi[Di(gi(1232445739%7424158),5264492730604-(-45223))]](oi[Di(gi(-837994+873619),-199524+29634325315915)])Gk[oi[Di(gi(703288469%5671363),21312845750857-244613)]]=870743+-870741.5 Gk[oi[Di(gi(531282152%3106697),188917+32138260371584)]]=Color3[oi[Di(gi(225135+-187235),999829+27433715642449)]](-10491+10571,-248470+248550,337477896%6249589)Gk[oi[Di(gi(-429122+464702),12293272788430-(-1030286))]]=xk local jk=Instance[oi[Di(gi(440839+-401648),20337786856554-(-278676))]](oi[Di(gi(-334297+369771),16532863356033%285049446885)])jk[oi[Di(gi(-230575-(-267765)),353244+14907850962754)]]=UDim2[oi[Di(gi(-490532+527089),27156060945138-(-849523))]](-890040-(-890040),-266259-(-266291),304141-304141,223880733%13169453)jk[oi[Di(gi(983330789%5818297),-126073+17223241305037)]]=UDim2[oi[Di(gi(1603479909%6362859),28977813504969-85780)]](-864636.5-(-864637),-803820+803804,-909132-(-909132),-364156+364166)jk[oi[Di(gi(1220934247%15652526),26537692409196-(-819929))]]=-560797-(-560798)jk[oi[Di(gi(689515-650962),-859806+15576615484147)]]=oi[Di(gi(1579644447%8402162),177978+10510760614884)]jk[oi[Di(gi(265227388%3444004),28242216255243-(-570452))]]=Color3[oi[Di(gi(1749942606%9999459),13216864573627-(-917327))]](-145534+145789,-418013-(-418268),1048255-1048000)pcall(function()jk[oi[Di(gi(-868054+904369),-515039+11052543438841)]]=false end)jk[oi[Di(gi(48782-11033),17461866674222-350315)]]=1450840002%11795447 jk[oi[Di(gi(1287081435%8815376),-459510+8618093187747)]]=xk local Dk=Instance[oi[Di(gi(-269823-(-306911)),23790117459065-600371)]](oi[Di(gi(834280+-795957),4262628947591-(-758073))])Dk[oi[Di(gi(877703+-840361),31217534651869-(-748267))]]=UDim2[oi[Di(gi(-194149+230998),8678031312732-(-821357))]](-335859+335860,810688500%6485508,478500+-478499,-82282+82237)Dk[oi[Di(gi(441572-404352),44256079462398%303123923169)]]=UDim2[oi[Di(gi(923186386%4459650),10355698775128-(-892542))]](641474+-641474,-807090+807090,1954755125%15638041,1030973395%10009450)Dk[oi[Di(gi(122482+-84214),-773985+34575486946885)]]=15984888%69803 Dk[oi[Di(gi(834072+-795816),4376077357124-264271)]]=oi[Di(gi(895952+-860022),5602380359646-(-287314))]Dk[oi[Di(gi(399398490%7535120),429491+6894102314711)]]=Color3[oi[Di(gi(883882+-847047),293195+14021172060214)]](119324+-119069,1177301763%9494367,-140861-(-141116))Dk[oi[Di(gi(-333650-(-369599)),10866872612046-(-810742))]]=387507808%2164848 Dk[oi[Di(gi(-843780-(-879176)),1344055315694-(-439683))]]=Enum[oi[Di(gi(-469288+507641),645468+149645108969)]][oi[Di(gi(104724039%1517185),-512120+7820762390193)]]Dk[oi[Di(gi(-976103+1013602),28777773416053-1018397)]]=true Dk[oi[Di(gi(575702029%2640657),299361+12442919290177)]]=212053-212031 Dk[oi[Di(gi(-127238-(-166330)),-61052+28158549090740)]]=false Dk[oi[Di(gi(395358130%2196217),528785+29062816768844)]]=xk local ok=Instance[oi[Di(gi(281318667%3388951),772452+27350770133084)]](oi[Di(gi(-875658+914434),20130238489145-(-229988))])ok[oi[Di(gi(-527909-(-566160)),11101685458968-(-912409))]]=oi[Di(gi(-34979+73222),21144212965236-729342)]ok[oi[Di(gi(-774403-(-812197)),11483560532258-672831)]]=UDim2[oi[Di(gi(521327-484008),796340+26678300215763)]](-979075-(-979075),2701107327%16777064,-345525+345525,-230965-(-230988))ok[oi[Di(gi(1031090468%6325488),579278+31654972449478)]]=UDim2[oi[Di(gi(-529459-(-566188)),4541405119941-540035)]](-917913+917914,-894028+894018,-506661-(-506661),536548+-536556)ok[oi[Di(gi(6821217%233885),4710794513849-116008)]]=Color3[oi[Di(gi(1485845918%8031394),-799296+7523144663023)]](-200677+200912,-15091+15146,547032-546957)ok[oi[Di(gi(-401377+437735),334794+22003270585404)]]=Color3[oi[Di(gi(29703666%4944522),13328887118821-(-23641))]](-475325-(-475580),330330149%11390686,890427+-890172)ok[oi[Di(gi(805677+-766258),571043+31313260151378)]]=oi[Di(gi(-844641+882547),26265901118054-492191)]ok[oi[Di(gi(1051258-1012286),205765+9362050231618)]]=-329154-(-329167)ok[oi[Di(gi(221580353%4816144),4806921700845-933167)]]=Enum[oi[Di(gi(949519-910588),-26510+26569011271650)]][oi[Di(gi(879312-840821),19717750341793-220356)]]ok[oi[Di(gi(-877913-(-915401)),195912+4198034639450)]]=false ok[oi[Di(gi(643955399%4410409),-46518+30945088384511)]]=361147-361147 ok[oi[Di(gi(1681952410%10446676),273386+25320130495012)]]=-374655-(-374685)ok[oi[Di(gi(85395432%402626),595418+11092137000531)]]=xk local lk=Instance[oi[Di(gi(300883-261567),9781888594161-(-8410))]](oi[Di(gi(-378014+414436),772882+1002631329472)])lk[oi[Di(gi(770065838%12222685),563121+12436192788206)]]=UDim[oi[Di(gi(3029113353%13169896),9931534163293-(-193715))]](585395205%3955373,511452-511452)lk[oi[Di(gi(-711043+749756),8823393441407-(-539021))]]=ok local gk=Instance[oi[Di(gi(2322830955%9678306),842817+6029592817334)]](oi[Di(gi(-849673+887778),22374453251339-(-695207))])gk[oi[Di(gi(-508104-(-547286)),1797571543573-638672)]]=948158.5-948157 gk[oi[Di(gi(243976-207455),35092410432945-(-524836))]]=Color3[oi[Di(gi(580935+-545552),14540852266570-(-496681))]](-636745-(-637000),-368728-(-368983),162791+-162536)gk[oi[Di(gi(55826+-17859),-976183+21927810616601)]]=ok local function Fk()if H>-898603-(-898603)then ok[oi[Di(gi(51032263%2124850),794094+11009724429848)]]=H>2630429424%11690797 and oi[Di(gi(-167288+205764),35549987470099%500704208231)]or tostring(H)ok[oi[Di(gi(13842+23456),33411368922473-(-577373))]]=true else ok[oi[Di(gi(1089341424%8315300),2503654593431-462602)]]=oi[Di(gi(573906872%3068818),32155665271152-(-651533))]ok[oi[Di(gi(707392-671475),-755485+2768402730022)]]=false end end local ak=Instance[oi[Di(gi(-440528-(-477964)),-638041+7214449183096)]](oi[Di(gi(567501+-529248),-990763+4494438671959)])ak[oi[Di(gi(1136304958%12087956),-1044691+24771673939426)]]=UDim2[oi[Di(gi(-159252+198235),20543335552875-(-134643))]](1151739562%5701681,966689338%6157254,1790326960%13068080,-961730+962110)ak[oi[Di(gi(-634467+673161),-458892+623326773678)]]=UDim2[oi[Di(gi(-207689+243913),15853201055943-(-375823))]](-424316.5-(-424317),-461942+461712,.4,-555133-(-554943))ak[oi[Di(gi(2701710056%10893835),1010735+29905385114166)]]=m ak[oi[Di(gi(732957+-695406),5430246665360-(-417104))]]=135897504%5662396 ak[oi[Di(gi(1078005333%7383332),7237841546314-974624)]]=258296351%6299911 ak[oi[Di(gi(-531973+571478),14438765111578-970455)]]=true ak[oi[Di(gi(935181-898179),9628282001131-83304)]]=ek local Zk=Instance[oi[Di(gi(984110982%7130962),1000409+2998555804059)]](oi[Di(gi(-126396+162341),41170729515298%4574525836826)])Zk[oi[Di(gi(-975735-(-1012248)),20720418928285-(-585491))]]=UDim[oi[Di(gi(456783-419837),1045899+12780444361140)]](53412+-53412,2054188176%12838676)Zk[oi[Di(gi(197106-159242),5577155249181-326136)]]=ak local Bk=Instance[oi[Di(gi(-722670-(-762119)),33156613256985-375498)]](oi[Di(gi(3610878487%15767872),-423047+22711980203479)])Bk[oi[Di(gi(-127769+166789),14400549787104-883631)]]=710414-710412 Bk[oi[Di(gi(-520253-(-557502)),4001835294764-858341)]]=V Bk[oi[Di(gi(48686+-12181),122595+9902061499168)]]=ak table[oi[Di(gi(-417414-(-455139)),-303411+16198120128169)]](Wk[oi[Di(gi(1447339587%6292616),3909873728061-439073)]],Bk)local function Jk()if not d or S then return end w=not w local L=Instance[oi[Di(gi(-1039194+1077573),37773+24442914347241)]](oi[Di(gi(-851193+887460),-869455+2941558229416)])L[oi[Di(gi(-654238-(-690012)),24260+14919598488671)]]=y L[oi[Di(gi(980781284%13434819),24943606707970-(-570973))]]=.8 L[oi[Di(gi(-279142-(-317253)),10623+1168554743969)]]=ak L:Play()c:AddItem(L,499207+-499205)if w then H=909813+-909813 Fk()ak[oi[Di(gi(1044412-1008805),-438921+17423253099066)]]=true;(O:Create(ak,TweenInfo[oi[Di(gi(674768-635809),21914901866850-754054)]](.35,Enum[oi[Di(gi(786899-749828),144459+3936956584670)]][oi[Di(gi(246809143%2711798),-928032+24637702133232)]],Enum[oi[Di(gi(2406433915%14323798),26409337924382-(-869611))]][oi[Di(gi(-924339+963411),138265+28708629501983)]]),{[oi[Di(gi(-158494+194079),181344+9996664606159)]]=981819031%12428089})):Play()else local L=O:Create(ak,TweenInfo[oi[Di(gi(106283089%531221),221854+27032664886926)]](.3,Enum[oi[Di(gi(458574+-421710),480671+9377458486127)]][oi[Di(gi(509282419%3067743),4717678585576-(-221612))]],Enum[oi[Di(gi(953043-915181),32462911218692-(-972552))]][oi[Di(gi(618101+-581334),-64033+16615299602522)]]),{[oi[Di(gi(554909270%15853529),220536+19156442744160)]]=-4174+4175})L:Play()L[oi[Di(gi(631110-593882),6906822791053-770813)]]:Connect(function()if not w then ak[oi[Di(gi(1116946345%9712240),19613856189355-(-153602))]]=false end end)end end local uk=nil local Ik=nil local zk=nil local nk=false local fk=1858449004%10155459 Dk[oi[Di(gi(268867788%4135835),-417916+23730966203302)]]:Connect(function(L)if L[oi[Di(gi(645143466%3258112),27627240868131-(-665885))]]==Enum[oi[Di(gi(278622303%12662942),386801+32394301379579)]][oi[Di(gi(306641-270901),-547442+29308121255873)]]or L[oi[Di(gi(-226529-(-264534)),-905169+25599483215457)]]==Enum[oi[Di(gi(920974+-882379),-663595+19921910105191)]][oi[Di(gi(1408993246%5591090),-167857+8524297674546)]]then uk=L Ik=L[oi[Di(gi(-656637-(-693832)),87634+29601316659078)]]zk=xk[oi[Di(gi(1224204066%10833351),-471173+29823971534532)]]nk=false end end)i[oi[Di(gi(1393347163%6362143),24722416551350-(-780098))]]:Connect(function(L)if not uk then return end local p=uk[oi[Di(gi(1347666689%11925932),33511189629359-(-406341))]]==Enum[oi[Di(gi(63932296%2203219),594237+19082512765304)]][oi[Di(gi(3340321396%13361141),-497038+27663975188448)]]and L[oi[Di(gi(183387164%14103963),13246416679756-219956)]]==Enum[oi[Di(gi(1114124472%11979412),-824307+8841749357576)]][oi[Di(gi(320267713%6671467),28832528853779-(-592223))]]local M=uk[oi[Di(gi(630177+-592932),158857+30669668961088)]]==Enum[oi[Di(gi(-184273+220405),30756649124930-(-521136))]][oi[Di(gi(-948798-(-985616)),-289997+32769486481512)]]and L==uk if p or M then local p=L[oi[Di(gi(-580585+619598),20122998613934-394004)]]-Ik if math[oi[Di(gi(-69166+107651),-548486+21981616899713)]](p[oi[Di(gi(-615735+654278),26293743140604-(-585943))]])>fk or math[oi[Di(gi(418306449%1787483),30119662234386-(-773047))]](p[oi[Di(gi(-450664-(-487607)),13829908316561-(-1038231))]])>fk then nk=true end if nk then xk[oi[Di(gi(-287176+323824),486830326950-(-261180))]]=UDim2[oi[Di(gi(824864+-786265),34837341572179-(-242443))]](zk[oi[Di(gi(534193-497450),769826+11108448687378)]][oi[Di(gi(40191683%1745917),17102130455849-329230)]],zk[oi[Di(gi(715491+-679352),18809413702724-1028622)]][oi[Di(gi(861380167%10766775),-130248+18015271607693)]]+p[oi[Di(gi(32402199%5393926),94960278877740%1531617451039)]],zk[oi[Di(gi(-672954-(-711517)),7356005421244-(-933029))]][oi[Di(gi(148764+-110047),10458141451695-545450)]],zk[oi[Di(gi(1042128+-1004427),33925917042323-911582)]][oi[Di(gi(-111605+150124),1479755246363-288874)]]+p[oi[Di(gi(2003670269%9918976),873250243857-(-883845))]])end end end)i[oi[Di(gi(3606510411%15612441),-582660+18663454049782)]]:Connect(function(L)if uk and((L[oi[Di(gi(714786+-677710),1006877+10004051473685)]]==Enum[oi[Di(gi(171757+-132849),30474567292904-(-581510))]][oi[Di(gi(-820926-(-856388)),-374753+13303052816403)]]or L[oi[Di(gi(1425653396%6887036),649908+34726469162102)]]==Enum[oi[Di(gi(925924-887714),28801386389864-568581)]][oi[Di(gi(-35612+73077),32385566293252-492060)]]))then local L=not nk uk=nil Ik=nil zk=nil nk=false if L then Jk()end end end)i[oi[Di(gi(64981539%16235770),-271209+27206072685797)]]:Connect(function(L,p)if not p and L[oi[Di(gi(13181-(-24961)),-808232+6863430984100)]]==Enum[oi[Di(gi(773400+-734622),986711+6042941242534)]][oi[Di(gi(1613608072%9326991),-716075+20854230471450)]]then Jk()end end)local function Kk()task[oi[Di(gi(-958853+997557),3.2882243060037e+14%2348731679207)]](function()while true do task[oi[Di(gi(325444+-286598),1615219379336-(-407144))]](math[oi[Di(gi(2774137717%13401458),18439342976331-(-865343))]](1804951032%11141673,968898-968886)/(-627698-(-627708)))if not ak or not ak[oi[Di(gi(1162872328%13065559),839353+22471724571175)]]then break end if ak[oi[Di(gi(-622201+661727),23596836572643-434935)]]and ak[oi[Di(gi(-702796+738706),9548715001000-(-462006))]]<.9 then local L=Instance[oi[Di(gi(203501419%5086568),-249654+17407016562399)]](oi[Di(gi(-928086-(-965085)),2242373882258-494974)])L[oi[Di(gi(2973075083%14645509),10035546223038-171901)]]=oi[Di(gi(311975-275220),-795210+17059986817362)]local p=math[oi[Di(gi(2031625757%16516989),13350822039741-(-804747))]](-521969-(-521983),1832929989%9304213)L[oi[Di(gi(2107658364%14842412),187493+27137675990263)]]=UDim2[oi[Di(gi(-736194+773386),52062316475622%685030531576)]](1916355328%14090848,p,-546673+546673,p)L[oi[Di(gi(631195931%4540712),31366094581750-259817)]]=UDim2[oi[Di(gi(846120+-809202),28669290232231-(-326271))]](math[oi[Di(gi(-233217-(-272415)),8041032364182-(-597514))]](-87226+87229,143582-143489)/(-275083-(-275183)),673737+-673737,4399974%4399973,1238249949%6482984)L[oi[Di(gi(-171900+208986),6639862603323-(-536024))]]=429329+-429328 L[oi[Di(gi(70957951%586108),-463948+27410835047976)]]=oi[Di(gi(3601032933%14066391),-527996+9520788463565)]L[oi[Di(gi(-134398+170473),7513114254232-(-12818))]]=Enum[oi[Di(gi(-367807-(-407057)),10889915379109-(-583210))]][oi[Di(gi(-643496+682442),320984+19524840095147)]]L[oi[Di(gi(333264-297765),570345+2803309465904)]]=p L[oi[Di(gi(-934480-(-970097)),24192967407545-(-996424))]]=V L[oi[Di(gi(-427682+464573),19066938662705-539779)]]=.95 L[oi[Di(gi(401178034%13371421),-59045+31604695916578)]]=2741722231%11100090 L[oi[Di(gi(438649+-400453),21394162163669-63723)]]=ak local M=math[oi[Di(gi(292058234%6348305),11088638281275-(-151024))]](-308603+308607,865855-865848);(O:Create(L,TweenInfo[oi[Di(gi(1185715151%5700378),263577+3283753664608)]](M*.4,Enum[oi[Di(gi(-148443-(-187956)),675616+27437103653576)]][oi[Di(gi(795238-759649),31942867812477-(-391581))]],Enum[oi[Di(gi(-772194-(-808848)),5632480444102-(-674680))]][oi[Di(gi(233298342%1896432),528873+29052323586799)]]),{[oi[Di(gi(116657+-79103),736835+15197839203682)]]=UDim2[oi[Di(gi(916184+-880360),28104206118434-(-410877))]](L[oi[Di(gi(-49714-(-85286)),17464788551326-403162)]][oi[Di(gi(-584071-(-622700)),24746554655416-(-764491))]][oi[Di(gi(638085188%14178840),123769+10326850613071)]],3388066190%15832085,1467853744.5%6552918.5,2139605540%12889190);[oi[Di(gi(640272+-602828),19707160589838-(-961994))]]=.55})):Play()task[oi[Di(gi(-346548-(-385413)),34782100516890-(-954154))]](M*.4,function()if L and L[oi[Di(gi(527688402%7759593),-713049+27386837488425)]]then(O:Create(L,TweenInfo[oi[Di(gi(333021-294575),773965+33057983622356)]](M*.6,Enum[oi[Di(gi(974579617%16242374),889101+26735404670868)]][oi[Di(gi(360561009%4050825),28071863433485-50686)]],Enum[oi[Di(gi(-7331-(-44833)),-748650+29239707378073)]][oi[Di(gi(-203067+241111),938156+20220323075099)]]),{[oi[Di(gi(101746+-63274),845554+928523393726)]]=UDim2[oi[Di(gi(34656804%11540325),104322+695197559233)]](L[oi[Di(gi(1933572272%9478102),12446785742655-(-749412))]][oi[Di(gi(339378-303941),10449312063606-(-111243))]][oi[Di(gi(-1018831+1056271),8208312812537-881931)]],-863312-(-863312),-0.1,-227255-(-227255)),[oi[Di(gi(205556-167015),-531070+23336702985457)]]=-111420-(-111421)})):Play()end end)c:AddItem(L,M+(-881226.5-(-881227)))end end end)end local sk=Instance[oi[Di(gi(459298-422432),29974151617445-(-973536))]](oi[Di(gi(62229-25326),455519+11011621511336)])sk[oi[Di(gi(-254728+291115),617696+12345298135444)]]=UDim2[oi[Di(gi(-834872+872869),13856719309664-684588)]](-389151+389151,-864879-(-865037),66232+-66232,1512531642%10431252)sk[oi[Di(gi(726143+-690579),7431946346908-611352)]]=N sk[oi[Di(gi(331546208%7534287),33739461884872-1031785)]]=1656582037%7428619 sk[oi[Di(gi(351224-313315),24945357124847-67471)]]=false sk[oi[Di(gi(361051+-322471),10715699120183-(-543558))]]=595329-595229 sk[oi[Di(gi(540150845%7298807),854834+25992192238613)]]=ek local bk=Instance[oi[Di(gi(474773428%8791379),-954173+21703854110391)]](oi[Di(gi(975008503%14551792),16348180710929-(-87979))])bk[oi[Di(gi(-157572-(-196002)),19860145667933-564029)]]=UDim[oi[Di(gi(257163+-221676),2.2325329506467e+14%1717333132223)]](1047602+-1047602,-693070-(-693076))bk[oi[Di(gi(-555995+592286),9268015710561-487558)]]=sk local rk=Instance[oi[Di(gi(-463385-(-499755)),639958+2140560523278)]](oi[Di(gi(1425742124%9832442),26463875680552-(-747259))])rk[oi[Di(gi(-126996-(-166370)),19594865905326-(-70902))]]=2081279857%8636016 rk[oi[Di(gi(871083-832347),818304+21847721896765)]]=V rk[oi[Di(gi(126079+-88557),556085+26061605237554)]]=sk table[oi[Di(gi(743405706%5272129),11797329812834-(-833555))]](Wk[oi[Di(gi(317867361%3571126),314168+19721334692007)]],rk)local Ck=Instance[oi[Di(gi(-487921+523663),-35246+17612639283639)]](oi[Di(gi(-1017089+1056185),71656+4684821852317)])Ck[oi[Di(gi(1059334-1022848),-460985+13776669991368)]]=UDim2[oi[Di(gi(-260870-(-299797)),768668+2648590387765)]](930389+-930388,621930+-621930,490126-490126,362572-362538)Ck[oi[Di(gi(939628050%10677156),5613347003390-840137)]]=535017+-535016 Ck[oi[Di(gi(-469709+508244),-171570+14471867365508)]]=oi[Di(gi(-879545-(-919030)),15095377672291-7406)]Ck[oi[Di(gi(10688+27264),16062657463599-(-890888))]]=Color3[oi[Di(gi(-164248-(-203674)),866468+22680178258077)]](60164091%398436,291808+-291553,513879108%3983557)Ck[oi[Di(gi(439693+-401456),-401757+3247708415813)]]=Enum[oi[Di(gi(48851+-9389),-82111+10852438922364)]][oi[Di(gi(-920567+958258),1001866+33691800105918)]]Ck[oi[Di(gi(-852908+889349),15593007514328-730747)]]=628452+-628440 Ck[oi[Di(gi(960260+-923642),787377+24709156677953)]]=-196791-(-196892)Ck[oi[Di(gi(-482719+520216),60623+5939374677502)]]=sk local Tk=Instance[oi[Di(gi(930341-893930),965640+14148094565812)]](oi[Di(gi(-438414+475245),-33542+14470142467416)])Tk[oi[Di(gi(-951011+989194),16655075128679-726812)]]=oi[Di(gi(-788269+825361),4955917419589-899906)]Tk[oi[Di(gi(159558040%5317349),49366+989623435510)]]=UDim2[oi[Di(gi(382796+-344398),33003255648387-447611)]](973976+-973976,402354459%3438927,3526048097%13936949,19426474%294340)Tk[oi[Di(gi(-17826-(-53498)),348701+24816061291270)]]=UDim2[oi[Di(gi(584155-545727),2706945432395-939615)]](2180787501%9240625,-395783+395783,-602493+602493,568114-568080)Tk[oi[Di(gi(-350684+389830),7086898493249-158301)]]=725254-725253 Tk[oi[Di(gi(-43760-(-81370)),26956621796108-(-1007100))]]=oi[Di(gi(1279885549%10490553),-665628+29170821586219)]Tk[oi[Di(gi(32292870%1536032),-805426+26681765116602)]]=Color3[oi[Di(gi(70471-31524),13619972624343-(-788719))]](-289499-(-289754),900980-900725,52213+-51958)Tk[oi[Di(gi(-534753+571575),20048054731601-106202)]]=Enum[oi[Di(gi(274448907%4035447),3294723570777-718427)]][oi[Di(gi(893826+-856473),-573905+33341308993142)]]Tk[oi[Di(gi(1170681313%6886146),2.2782258378518e+14%2476332549633)]]=2003139691%8487880 Tk[oi[Di(gi(773468-737637),-10597+7979544786920)]]=941692101%10018000 Tk[oi[Di(gi(3434100373%14489725),-966496+11933606827285)]]=sk local LS=Instance[oi[Di(gi(1079229152%11859270),30749537379399%5124924887601)]](oi[Di(gi(-662564-(-701770)),-504035+13592891443612)])LS[oi[Di(gi(282958-246729),965972+26405472088756)]]=oi[Di(gi(716097-678594),20220291636224-1029945)]LS[oi[Di(gi(-869666+907886),29655549471208-177143)]]=UDim2[oi[Di(gi(527378-491249),-372348+13901280462789)]](-356007+356007,2350-2350,191511-191511,163443+-163375)LS[oi[Di(gi(1819354757%7910081),-731767+23467999352103)]]=UDim2[oi[Di(gi(-909050-(-945620)),5323615440197-(-605290))]](-703600+703601,-722625-(-722625),2836426362%13571418,2790254098%13414683)LS[oi[Di(gi(1541877969%9697106),12408708337258-(-755752))]]=1081213816%7456647 LS[oi[Di(gi(-330806+369717),3876634080232-781531)]]=oi[Di(gi(635755043%11558493),-808632+30032774319449)]LS[oi[Di(gi(189986347%1292167),475973+18348083355162)]]=Color3[oi[Di(gi(386558-349716),18024729469762-623225)]](1880729803%7969193,617042055%7524900,246018-245763)LS[oi[Di(gi(-110969+149662),-118775+9318543958250)]]=Enum[oi[Di(gi(-534434+572650),35003158457391-224388)]][oi[Di(gi(878958259%7263796),22980645073588-(-292633))]]LS[oi[Di(gi(-884656+923324),480174+10308166860562)]]=453671-453659 LS[oi[Di(gi(-428830-(-466861)),32822041835153-490206)]]=1798492253%8101316 LS[oi[Di(gi(-7317+44847),12612334879779-(-21198))]]=sk local pS=oi[Di(gi(-518538+556444),13015112631860-798344)]local MS,iS=nil,nil local function ES()if not MS then return end local L=ek:FindFirstChild(oi[Di(gi(166537-129509),4724567340670-(-234010))])if L then L:Destroy()end local p=Instance[oi[Di(gi(417350-380261),4384586573276-974307)]](oi[Di(gi(1273155830%13401230),296927+7001560368349)])p[oi[Di(gi(-530706+569965),31406331145651-(-740205))]]=oi[Di(gi(823470-787775),-622433+18004559634465)]p[oi[Di(gi(1010307-973507),-795432+27049616086107)]]=UDim2[oi[Di(gi(626200-589032),323906+34701054414300)]](1435122423%10955133,-381296-(-381586),348617+-348617,1042317+-1042097)p[oi[Di(gi(486971+-448547),16161495112456-(-229981))]]=UDim2[oi[Di(gi(27823+8443),29525937327469-268216)]](1704895148.5%9265734.5,-406528-(-406383),375792998%2031313.5,-594376+594266)p[oi[Di(gi(1152278254%8410510),7496226413345-(-995969))]]=N p[oi[Di(gi(725418+-685893),28095101618435-415209)]]=2740880441%11468119 p[oi[Di(gi(-381775-(-418445)),34650850486114-485467)]]=-946072-(-946222)p[oi[Di(gi(1886149696%12168475),21089118720379-371487)]]=ek;(Instance[oi[Di(gi(2528506449%15417484),19316202342454-189716)]](oi[Di(gi(-373138+410537),-392801+19686768894512)],p))[oi[Di(gi(220476+-184058),15560295362482-(-191643))]]=UDim[oi[Di(gi(-292383-(-330348)),-600506+33217482843686)]](840639+-840639,1038291-1038279)local M=Instance[oi[Di(gi(-511604+548383),7970394862972-(-170243))]](oi[Di(gi(-442340+478474),20883910774658-(-824954))])M[oi[Di(gi(20406-(-17554)),696363+10441818534611)]]=V M[oi[Di(gi(58784922%347630),11847028507172-175256)]]=1342219736%8285307 M[oi[Di(gi(-855320-(-893395)),15732312282995-(-722218))]]=p local i=Instance[oi[Di(gi(54733-15552),631791+28789902430319)]](oi[Di(gi(455399261%3184352),29871757862954-684500)])i[oi[Di(gi(703410099%5328588),-37943+25050856899016)]]=UDim2[oi[Di(gi(104440+-65917),28608688755781-(-450500))]](-953745+953745,2131346038%14114874,-932694-(-932694),-365851-(-365915))i[oi[Di(gi(-497285-(-534104)),17668031055472-599629)]]=UDim2[oi[Di(gi(-758134-(-795750)),-762763+174652859356)]](964425+-964424.5,-1001100-(-1001068),58567320%418338,-582634-(-582648))i[oi[Di(gi(1028360+-991587),26246357712516-(-733497))]]=713948-713947 i[oi[Di(gi(3318746524%13490689),30280364614758-(-742062))]]=oi[Di(gi(961741+-924019),13189763755430-(-174679))]..(tostring(MS)..oi[Di(gi(1627137840%8891258),230404+30970925790289)])i[oi[Di(gi(1062298-1022886),-587861+34664951560035)]]=-263800-(-263951)i[oi[Di(gi(-561397-(-598433)),20191325280917-685531)]]=p;(Instance[oi[Di(gi(16546443%4126727),27192885864394-63060)]](oi[Di(gi(525264100%3622265),788988+17485137090002)],i))[oi[Di(gi(60713159%1733598),412070+12056567368776)]]=UDim[oi[Di(gi(-811042+848233),26709569301178-866853)]](939919-939918,62889588%6987732)local E=Instance[oi[Di(gi(42093076%180497),33646633348780-127353)]](oi[Di(gi(476214+-440447),456926+6398132294341)])E[oi[Di(gi(1741616243%7844953),34205796016335-172695)]]=UDim2[oi[Di(gi(3247309886%13818176),26557362463314-143876)]](780552+-780551,54257-54277,693440+-693440,419414-419390)E[oi[Di(gi(2020348770%14965258),5864610093887-(-552811))]]=UDim2[oi[Di(gi(-937061-(-976464)),587616+20110541499700)]](-706851-(-706851),654384+-654374,358750-358750,1303508802%9727677)E[oi[Di(gi(470188-431147),657507+10689191725838)]]=-470104+470105 E[oi[Di(gi(2742544232%12997669),714301+25551378450493)]]=iS E[oi[Di(gi(-165295+202177),31620984492322%486476858689)]]=V E[oi[Di(gi(273095841%1312773),566448+8722301954861)]]=Enum[oi[Di(gi(-129390+167008),33521774069863-(-128146))]][oi[Di(gi(128323+-90867),21370376202797-(-933042))]]E[oi[Di(gi(-423565+459884),19164121743642-(-25025))]]=1610947793%7974989 E[oi[Di(gi(222569+-187194),809841+10184429614869)]]=1631268151%11328250 E[oi[Di(gi(222033556%2036671),1918318698113-645892)]]=p local O=Instance[oi[Di(gi(697672930%13162908),12769652092127-(-633435))]](oi[Di(gi(2236808654%16692326),450303+4871815064029)])O[oi[Di(gi(98493+-62235),26969175511211-597917)]]=UDim2[oi[Di(gi(969875856%10208827),6193970096764-270136)]](657264+-657263,-973818-(-973798),860269870%3427370,394113777%2919361)O[oi[Di(gi(617126-577804),-1027893+22539846998068)]]=UDim2[oi[Di(gi(826165+-787605),27143826559997-(-449890))]](-427261+427261,307843994%3274936,662554+-662554,589854+-589744)O[oi[Di(gi(-470015+507082),32440328861811-589169)]]=44896051%598614 O[oi[Di(gi(812086-776586),-306626+17635839528406)]]=oi[Di(gi(504837480%6471790),5149219509945-675164)]..tostring(MS)O[oi[Di(gi(240247-202162),-2013+28226882190133)]]=Color3[oi[Di(gi(73622-35737),17116418323617-234879)]](-983221+983451,-153957-(-154187),-717174+717409)O[oi[Di(gi(15871-(-23448)),-525897+25340543972449)]]=Enum[oi[Di(gi(359687924%8771988),-874514+20235396758752)]][oi[Di(gi(953333+-914437),34601556045525-61413)]]O[oi[Di(gi(-27605+64480),4.425491567414e+14%2212745817182)]]=-87837-(-87849)O[oi[Di(gi(376243+-340575),11760592456191-242843)]]=true O[oi[Di(gi(369515-330405),-429545+33063817529869)]]=764685-764534 O[oi[Di(gi(2442344055%9691693),8610872031240-157791)]]=p local function q(L,M,i,E)local O=Instance[oi[Di(gi(459864688%10218408),540982+10782015410790)]](oi[Di(gi(-62750+101193),24436808122404-791473)])O[oi[Di(gi(-98345-(-136088)),14475483416482-879950)]]=UDim2[oi[Di(gi(3544908631%15345757),30892557845690-(-209783))]](i,55277-55285,25724028%372812,-346942+346976)O[oi[Di(gi(1803709255%9910295),892604+35125998821672)]]=UDim2[oi[Di(gi(-802278-(-838905)),-242856+4842489838966)]](M,-909155-(-909159),688207915%12744591,-713680-(-713636))O[oi[Di(gi(-483430-(-522396)),566123+31379023025576)]]=V O[oi[Di(gi(-753264-(-792179)),156455+8663929973915)]]=L O[oi[Di(gi(420709643%16179642),3179890832247-(-856657))]]=Color3[oi[Di(gi(-414574-(-454057)),17565028268370-(-370337))]](-1010537+1010538,515156926%6868759,482674+-482673)O[oi[Di(gi(-291345+329231),27828051444873-(-454165))]]=Enum[oi[Di(gi(-261102+296641),-1047801+13364323161416)]][oi[Di(gi(1634251839%11590165),19483345902762-(-788166))]]O[oi[Di(gi(-1001329+1037675),-655688+5413333191456)]]=2086682715%8994322 O[oi[Di(gi(862648-825800),-480894+18236138108841)]]=-967584+967736 O[oi[Di(gi(263193+-226360),-1039899+11268150538906)]]=p;(Instance[oi[Di(gi(-121337+159151),11607302047552-(-314845))]](oi[Di(gi(2832230101%11800808),5591610585989-(-906918))],O))[oi[Di(gi(-956795-(-992892)),-775176+3227605178854)]]=UDim[oi[Di(gi(787718+-750247),-362953+8863258909160)]](2099565860%14996899,-781093+781100)O[oi[Di(gi(1172107795%7762052),23227449770794-(-960278))]]:Connect(E)end q(oi[Di(gi(279505956%16439273),8376822841735-(-396725))],456258582%11698938,981673.5-981673,function()local L,M=MS,iS p:Destroy()mk(L,M)end)q(oi[Di(gi(54062300%710870),1905769359567-730456)],104159.5-104159,449917+-449916.5,function()if setclipboard then pcall(function()setclipboard(tostring(iS)..(oi[Di(gi(-110207+147003),5159496475179-(-239415))]..tostring(MS)))end)end p:Destroy()end)local A=Instance[oi[Di(gi(-455574+491439),33717366452483-(-232529))]](oi[Di(gi(716310-680273),-751276+22141165281010)])A[oi[Di(gi(-39260+75479),4576680987008-393517)]]=UDim2[oi[Di(gi(1824390137%12162358),780581+745732937782)]](-761033-(-761033),-564245+564273,-698637+698637,372669-372643)A[oi[Di(gi(1030582883%8961282),908495+33901755834587)]]=UDim2[oi[Di(gi(1461267151%7162883),2456124906816-(-698167))]](841700+-841699,-742746-(-742712),-226249-(-226249),-883994+883999)A[oi[Di(gi(-575097-(-613165)),-650472+9356606242285)]]=-158451-(-158452)A[oi[Di(gi(435427+-399709),-34232+9499400640255)]]=oi[Di(gi(1429939132%8718906),-326296+26892933262210)]A[oi[Di(gi(102596636%7325546),23832087324116-(-804229))]]=Color3[oi[Di(gi(-971428+1009278),5207585921640-(-634640))]](2183874841%15599106,-29040-(-29041),772555+-772554)A[oi[Di(gi(-441167-(-480021)),26834560523228-(-21747))]]=559005+-558987 A[oi[Di(gi(-718492-(-754085)),-698573+28674578423029)]]=911161-911009 A[oi[Di(gi(1012709-975038),1402238150879-108115)]]=p A[oi[Di(gi(973649732%16501910),314119216681-646551)]]:Connect(function()p:Destroy()end)end Ck[oi[Di(gi(-567636-(-606963)),31854468555178-(-858183))]]:Connect(function()if setclipboard then pcall(function()setclipboard(pS)end)end sk[oi[Di(gi(550353+-512771),202170+18967266479302)]]=false end)Tk[oi[Di(gi(-229789-(-267957)),941941+28142169543611)]]:Connect(function()sk[oi[Di(gi(302644827%1592680),-115201+10034419553345)]]=false ES()end)LS[oi[Di(gi(1834088916%10540536),-899312+3266242166496)]]:Connect(function()sk[oi[Di(gi(412273-375135),33555503392715-371394)]]=false if MS then mk(MS,iS)end end)local OS=Instance[oi[Di(gi(-167984+205181),-408104+28270557474196)]](oi[Di(gi(1034917171%16691587),14534390729795-(-36397))])OS[oi[Di(gi(-564112-(-600212)),9978432454179-(-824323))]]=UDim2[oi[Di(gi(-993746-(-1029673)),33862168904382-328998)]](-534837+534838,-237293+237293,-304136-(-304136),274960320%1278885)OS[oi[Di(gi(-633340+670252),-310233+17761995480104)]]=2660290976%13928225 OS[oi[Di(gi(-274573-(-312231)),997266+18841690827443)]]=283556-283553 OS[oi[Di(gi(1209477355%5060422),955527+21905246245713)]]=ak local qS=Instance[oi[Di(gi(-107770-(-145565)),-938790+26138819363505)]](oi[Di(gi(208207+-170778),20747460120764-(-349441))])qS[oi[Di(gi(1547989838%9325022),27064743052437-(-863398))]]=UDim2[oi[Di(gi(64208296%1052004),24671812909317-(-95195))]](.4,158798-158798,-646154+646155,-736550-(-736550))qS[oi[Di(gi(-521576-(-560255)),7704252382197-(-512526))]]=UDim2[oi[Di(gi(-787204+824730),31641424561284-35574)]](557618802%16400553,-241882-(-241897),-56172+56172,352903+-352903)qS[oi[Di(gi(-141956+178406),25417547306892-584017)]]=39110+-39109 qS[oi[Di(gi(556575-519912),29057+6421637503533)]]=oi[Di(gi(493134+-456550),34097550828968-698275)]qS[oi[Di(gi(1001192+-961830),34774152197637-(-133435))]]=Color3[oi[Di(gi(-281967-(-317936)),-35587+15921038174200)]](-206059-(-206314),279323+-279068,-310485-(-310740))qS[oi[Di(gi(2045660801%9603860),284253+25806110677139)]]=550695+-550682 qS[oi[Di(gi(-27095-(-62769)),23421867589692-(-764510))]]=Enum[oi[Di(gi(-318857-(-356241)),21128625030441-335547)]][oi[Di(gi(43169667%259834),843713+17456298557439)]]qS[oi[Di(gi(219854+-183602),324984+16912073664843)]]=Enum[oi[Di(gi(510827+-473222),22530861967676-(-786367))]][oi[Di(gi(870316+-831634),729679+17770417241603)]]qS[oi[Di(gi(821143287%3232704),964182+13582170333790)]]=633166425%6735813 qS[oi[Di(gi(961688+-923062),6313756695179-(-635121))]]=OS local AS=Instance[oi[Di(gi(-865396-(-903376)),10728216758605-406986)]](oi[Di(gi(2419586551%9916178),-1021807+23616591757924)])AS[oi[Di(gi(1300471409%6808557),9579998446031-(-167838))]]=UDim2[oi[Di(gi(-404700+442276),-221020+9099347488745)]](664656760%6580760,-867984+868284,3442789728%13661864,497746+-497716)AS[oi[Di(gi(2025428333%16333800),-765201+16702776478578)]]=UDim2[oi[Di(gi(165590+-126388),289871+24114389090190)]](-920467+920468,46938-47253,2444777874%10583454,226618+-226611)AS[oi[Di(gi(121260042%925349),215602+19077780347009)]]=N AS[oi[Di(gi(-225675+262453),15380572059342-(-124204))]]=23570+-23567 AS[oi[Di(gi(-63102+98698),6692012023510-(-437590))]]=OS local cS=Instance[oi[Di(gi(814727-778276),2735100739663-457558)]](oi[Di(gi(594553-557857),806159+2101446473411)])cS[oi[Di(gi(-382967-(-420569)),32830830715827-(-169989))]]=UDim[oi[Di(gi(-21557-(-59405)),-31501+23482560783811)]](-164047+164047,3762119663%15610455)cS[oi[Di(gi(1528374529%12034159),29166191149213-(-46192))]]=AS local WS=Instance[oi[Di(gi(686228+-648637),22318272745060-959948)]](oi[Di(gi(-346649-(-383884)),31186813434105-(-212929))])WS[oi[Di(gi(211522+-172080),25623243904444-288545)]]=UDim2[oi[Di(gi(50381-11873),12551446341066-(-78090))]](585883.25-585883,968232-968232,-254327+254328,783327+-783327)WS[oi[Di(gi(348509-310422),2424079012928-(-77864))]]=396353494%4893253 WS[oi[Di(gi(-992078+1030595),24536421750050-108673)]]=oi[Di(gi(-495244-(-534023)),12141226944988-299975)]WS[oi[Di(gi(-910708+948719),-7199+18345117236605)]]=V WS[oi[Di(gi(-728800+767957),15158160299991-(-197563))]]=Enum[oi[Di(gi(-643345+682012),378722398580-(-495420))]][oi[Di(gi(-532867-(-570671)),-444344+4289370279813)]]WS[oi[Di(gi(2596892959%16753895),32614460373394-474687)]]=167664273%6986011 WS[oi[Di(gi(211944281%15136134),365758+17290796518069)]]=-203418+203468 WS[oi[Di(gi(-895014+934191),-250804+26820232840317)]]=AS local vS=Instance[oi[Di(gi(841843559%16505987),-534685+15200506315843)]](oi[Di(gi(-471535-(-507626)),30872968718643-520459)])vS[oi[Di(gi(46726+-9052),168618+33133989751195)]]=UDim2[oi[Di(gi(-869279+904730),25928722188527-55749)]](107252246.5%11916916.25,2955863451%15004383,880382877%12946807,-775495+775495)vS[oi[Di(gi(341024+-302147),-719491+19305187548576)]]=UDim2[oi[Di(gi(401991+-364391),7529617269258-840792)]](118340+-118339.75,-112600-(-112600),943096+-943096,159307+-159307)vS[oi[Di(gi(615019-578779),317367+35028069099520)]]=802951399%12950829 vS[oi[Di(gi(-80183+118140),92243795970552%823605455255)]]=oi[Di(gi(656325840%13963575),212582+31644005612329)]vS[oi[Di(gi(713799+-676582),-825220+18921478699503)]]=Color3[oi[Di(gi(996549+-959792),136119+16204162484674)]](400816665%12929565,277469+-277319,-1029826-(-1029986))vS[oi[Di(gi(-870539+909434),-1012112+3151647192907)]]=Enum[oi[Di(gi(-800435-(-838381)),-306886+21656578463274)]][oi[Di(gi(-788892+827842),-357748+18305610258112)]]vS[oi[Di(gi(2015782061%12677639),798104830097-(-131298))]]=40244673%437442 vS[oi[Di(gi(354216+-316953),9954766949993-130126)]]=1979171367%11056823 vS[oi[Di(gi(-236412+275488),-1005489+12287430012426)]]=AS local hS=Instance[oi[Di(gi(848754142%6381332),-741336+23116377487844)]](oi[Di(gi(-966037-(-1001828)),5957208037135-(-324551))])hS[oi[Di(gi(-28033+64446),2726301555443-1037822)]]=UDim2[oi[Di(gi(964036+-927487),483452042100-981651)]](-173657+173657.25,-450475+450475,189559-189558,964854876%6991702)hS[oi[Di(gi(141507085%1047930),255884+8381287196594)]]=UDim2[oi[Di(gi(878128+-842106),27262721398421-(-776962))]](-662436.5-(-662437),111585650%441050,-955228-(-955228),-348862-(-348862))hS[oi[Di(gi(550360+-512673),-471441+12624678176903)]]=-930245-(-930246)hS[oi[Di(gi(247815-208986),26726403858203-(-840066))]]=oi[Di(gi(178159-138722),7236510068397-(-499324))]hS[oi[Di(gi(66989436%1079845),772072+13003399843775)]]=Color3[oi[Di(gi(313839-275312),416145+31015774117593)]](257616-257466,630637+-630487,812602-812442)hS[oi[Di(gi(-451724-(-490336)),188133+4666598189464)]]=Enum[oi[Di(gi(951623-912493),30294197094141-(-405533))]][oi[Di(gi(450637-414278),22651634800500-(-217535))]]hS[oi[Di(gi(-474842-(-510622)),488177+19867103670578)]]=-715713-(-715722)hS[oi[Di(gi(992886-954114),25982794278533-685890)]]=2290961050%12450875 hS[oi[Di(gi(-95994+135050),20601253598118-765485)]]=AS local eS=Instance[oi[Di(gi(1298797251%7730710),10611454849746-663429)]](oi[Di(gi(574004028%2314373),127251+10103608205645)])eS[oi[Di(gi(53104281%1020525),28130869603442-325959)]]=UDim2[oi[Di(gi(-702109+740536),-931969+10455152429957)]](-19777.75-(-19778),808742+-808742,1548354250%13233797,502252-502252)eS[oi[Di(gi(2556668883%13970653),1.6281537458846e+15%10927206399422)]]=UDim2[oi[Di(gi(-406090-(-441805)),24590502700793-(-296385))]](-1021128.25-(-1021129),-431240+431240,805723-805723,303700602%13204374)eS[oi[Di(gi(705961+-668976),-396772+29376629769043)]]=512134+-512133 eS[oi[Di(gi(1713718735%11127811),27131362319885-912563)]]=oi[Di(gi(-560067-(-598765)),-283932+27742149461906)]eS[oi[Di(gi(-940598+976651),424807+15848835015021)]]=Color3[oi[Di(gi(-127932+165500),-10+10252599202480)]](151172+-151022,3558589170%14121385,557914177%11870511)eS[oi[Di(gi(827378759%13789018),28540253620298-(-519072))]]=Enum[oi[Di(gi(-101363+139919),-371862+25803602631557)]][oi[Di(gi(567437+-532040),22540028549585-340177)]]eS[oi[Di(gi(25726004%351882),-543604+16472259324266)]]=-43811-(-43820)eS[oi[Di(gi(162821182%16278215),43864+31760810577517)]]=861696185%6679815 eS[oi[Di(gi(-302966-(-338527)),25266328589699-(-153714))]]=AS local PS=Instance[oi[Di(gi(-104049-(-143530)),948494+16955708909001)]](oi[Di(gi(474589712%2326243),4957726271623-286595)],ak)PS[oi[Di(gi(371235900%4124433),17344678348004-(-465576))]]=UDim2[oi[Di(gi(-469948+506695),29580387866909-303951)]](744119-744118,-583895+583895,431488-431487,215557-215602)PS[oi[Di(gi(639503+-603169),-186151+31684130869449)]]=UDim2[oi[Di(gi(1985382830%8746020),4.6704289998421e+14%24581206144606)]](759150+-759150,224114+-224114,1453478208%5908448,-339525+339570)PS[oi[Di(gi(-104478+144005),7399416140134-66545)]]=999268+-999267 local XS=Instance[oi[Di(gi(660590-622735),27515532176406-(-935414))]](oi[Di(gi(-213999+252198),621689+29247787137210)],ak)XS[oi[Di(gi(486137290%8101657),5018490870695%2509249386263)]]=UDim2[oi[Di(gi(-973540-(-1012865)),14982795107151-(-917489))]](219953938%11576523,-982129-(-982129),845241-845240,-772929+772884)XS[oi[Di(gi(517604-480006),13930519784222-(-28216))]]=UDim2[oi[Di(gi(1051915-1016429),17116+28492035059959)]](342382164%1607428,819412885%10372315,258712537%1300063,828888-828843)XS[oi[Di(gi(1042852-1006349),824262+399675927796)]]=-376397-(-376398)XS[oi[Di(gi(404752387%5865426),24541973285556-(-729584))]]=false local QS=Instance[oi[Di(gi(407979+-370303),696517+3411270608239)]](oi[Di(gi(745841-706637),28530546639297-609756)])QS[oi[Di(gi(223405-184264),221081+34997125292047)]]=UDim2[oi[Di(gi(157386373%6841344),14338470549099-457815)]](2291726945%13805584,-432459-(-432429),-920020-(-920021),-368051-(-368031))QS[oi[Di(gi(672402+-635660),17936676492508-(-428996))]]=UDim2[oi[Di(gi(966040+-929032),335066+29189382461502)]](-270495-(-270495),1738574943%12073437,-847711+847711,-355387-(-355397))QS[oi[Di(gi(-81761-(-119909)),-744328+6285460137718)]]=-976749-(-976750)QS[oi[Di(gi(-1043764+1080328),10494453425452-(-568810))]]=UDim2[oi[Di(gi(509707+-471981),9853845472146-(-659034))]](285605442%3859533,806501-806501,-932213-(-932213),-906923+906923)QS[oi[Di(gi(372076771%9790518),16538058180988-(-414873))]]=-352893-(-352895)QS[oi[Di(gi(193353756%3717622),234483+3850335793933)]]=896608+-896606 QS[oi[Di(gi(662042958%5964020),824853+473075460807)]]=XS local US=Instance[oi[Di(gi(-456525+495958),3893714870038-153601)]](oi[Di(gi(469732-433978),20322594729035-(-96428))])US[oi[Di(gi(36200202%155210),32233886976538-69496)]]=UDim2[oi[Di(gi(734812643%4015165),87480162750416%29160059645283)]](1316516250%6269125,833703-833633,437461-437461,-718583-(-718643))US[oi[Di(gi(2452484617%10616655),2093932221975-(-355768))]]=UDim2[oi[Di(gi(-667327+702718),-828574+2007241615428)]](2102335192%15458347,-236001+236011,330604990%1437413,381757-381747)US[oi[Di(gi(-781238-(-817946)),11320349726726-(-441489))]]=QS local RS=Instance[oi[Di(gi(2777314705%13886382),31674320934170-793469)]](oi[Di(gi(841835-805038),33691371628064-157912)],ak)RS[oi[Di(gi(412598+-375892),717167892521-448220)]]=UDim2[oi[Di(gi(-1012802+1051116),3889363389601-(-735858))]](-656119-(-656120),641255336%5171414,-901721-(-901722),-736908+736863)RS[oi[Di(gi(1505695095%6462052),-32815+26022532509572)]]=UDim2[oi[Di(gi(-50183+87030),-858980+29964956078565)]](-524685-(-524685),541861+-541861,105549+-105549,-565695+565740)RS[oi[Di(gi(923626-888227),6398605833854-223963)]]=-884834-(-884835)RS[oi[Di(gi(-674535-(-711197)),330661+5820956065521)]]=false RS[oi[Di(gi(-789906+825843),8711102502125-(-424683))]]=695366033%4429083 local yS=Instance[oi[Di(gi(1502700309%13785884),430200+34890640256767)]](oi[Di(gi(-463971+500741),74647629652815%6220636044381)],ak)yS[oi[Di(gi(-35530-(-71468)),593474+33253076348474)]]=UDim2[oi[Di(gi(351064+-313396),3117540246735-343844)]](423276-423275,-766465-(-766465),813073486%7743557,677565-677610)yS[oi[Di(gi(-126205+163953),592538+34751178601628)]]=UDim2[oi[Di(gi(-99855-(-136995)),-473756+33065830840001)]](177979968%3707916,-54597-(-54597),330299-330299,212904969%4529892)yS[oi[Di(gi(-906918+945255),676797+17456009317379)]]=1566416008%9851673 yS[oi[Di(gi(2886886113%14082180),17503484320718-293880)]]=false yS[oi[Di(gi(2214958911%9425192),-266241+27070841323838)]]=976417220%6642294 local dS=Instance[oi[Di(gi(188153692%922137),23741469099324-(-288243))]](oi[Di(gi(695732-660127),27997938909358-888257)])dS[oi[Di(gi(97230+-59439),1740315241032-157470)]]=oi[Di(gi(-262283+298939),5095154975669-(-902543))]dS[oi[Di(gi(496096+-456631),574378+31848273491524)]]=UDim2[oi[Di(gi(818160+-780239),450603+2213390918619)]](40632+-40631,832962+-832992,-430156-(-430157),701766-701786)dS[oi[Di(gi(150799+-113379),8988869973467-(-621182))]]=UDim2[oi[Di(gi(1537230200%8783947),16986496613766-(-172383))]](844876+-844876,-790068+790083,-998371+998371,173646-173636)dS[oi[Di(gi(-639482-(-677628)),888067+34447277388197)]]=47478-47477 dS[oi[Di(gi(879651480%12388911),-211907+2964542161191)]]=2335278351%13193663 dS[oi[Di(gi(2680841353%15677218),-57201+19080429421094)]]=UDim2[oi[Di(gi(-816400+853283),1270147972901-998614)]](981819+-981819,189860946%8630043,496601352%6366684,32949-32949)dS[oi[Di(gi(-130135-(-168224)),14284892340542-223043)]]=42981715%2528336 dS[oi[Di(gi(1859178144%16166434),15570376605522-(-793856))]]=-799536+799539 dS[oi[Di(gi(-200968-(-238476)),34961517796304-(-648136))]]=yS local wS=Instance[oi[Di(gi(-390088+425748),15002060513859-935674)]](oi[Di(gi(908677-869629),19459740564181-(-960656))])wS[oi[Di(gi(114883213%1740084),224925+25799678607440)]]=Enum[oi[Di(gi(993157-956535),9782643338250-645695)]][oi[Di(gi(306940730%2325023),380656+25858346754073)]]wS[oi[Di(gi(768246+-729525),31620634671148-(-557400))]]=UDim[oi[Di(gi(628667-589478),592490+18493745026873)]](539444-539444,-714640+714647)wS[oi[Di(gi(-887938+926836),991040+25564614741824)]]=dS local SS=Instance[oi[Di(gi(-23811+63224),115823+2656896172134)]](oi[Di(gi(649312-610678),606862+16562449865618)])SS[oi[Di(gi(-648963+686397),28682156071862-436106)]]=oi[Di(gi(-201962+238158),266738+2223703126553)]SS[oi[Di(gi(-4694+40223),14443908064281-(-669228))]]=UDim2[oi[Di(gi(-776209-(-815529)),-747687+10953794272403)]](-969264+969265,410379202%8921287,-295443-(-295443),813909+-813881)SS[oi[Di(gi(87598-51122),889842+19727186530288)]]=34566+-34565 SS[oi[Di(gi(894449265%15971620),6330377841262-155371)]]=oi[Di(gi(3142136177%15402453),34695261899842-(-1012442))]SS[oi[Di(gi(-89863-(-129294)),363593+12540752972422)]]=Color3[oi[Di(gi(-814942+852054),8070692245133-(-524321))]](-737729-(-737919),201776-201586,790091-789891)SS[oi[Di(gi(1935872722%8565648),718677+4606045966603)]]=Enum[oi[Di(gi(242788-204937),9204655358482-61780)]][oi[Di(gi(-373910+413142),10284084894118-755442)]]SS[oi[Di(gi(875403+-837007),444426+13594916851888)]]=1953728354%13290669 SS[oi[Di(gi(-289758-(-328100)),26191152054498-(-28354))]]=Enum[oi[Di(gi(215744-176986),9546989275920-(-1033805))]][oi[Di(gi(295825+-256892),-400834+16559459646433)]]SS[oi[Di(gi(-852119+889305),10087208832371-(-509158))]]=-144800-(-144800)SS[oi[Di(gi(989758891%12218772),10817136939840-(-344173))]]=214999972%2471264 SS[oi[Di(gi(742340+-703577),-886362+30844352265845)]]=dS local HS=Instance[oi[Di(gi(-306382-(-344159)),25657586358487-(-398804))]](oi[Di(gi(-842855+881942),-1040099+10594284679720)])HS[oi[Di(gi(287294388%1305716),10662038168759-(-683693))]]=UDim2[oi[Di(gi(1688383056%8441727),731768+9932955445145)]](948902-948901,-999544-(-999514),-946589-(-946590),-542189+542169)HS[oi[Di(gi(1058914-1020504),416939+1209589949832)]]=UDim2[oi[Di(gi(389142252%7782085),-173411+20444681718419)]](-655884-(-655884),-246977+246992,-348869+348869,1030264778%9906392)HS[oi[Di(gi(-815472-(-854360)),45520273397816%606937056419)]]=188981+-188980 HS[oi[Di(gi(-473717+510706),1030939+32830224564380)]]=UDim2[oi[Di(gi(-205487-(-241058)),447472+3754054611684)]](912217+-912217,284759-284759,162709+-162709,-902008-(-902008))HS[oi[Di(gi(2328720737%9314738),244592+26171546711083)]]=-85756-(-85758)HS[oi[Di(gi(614493-578028),302750804496-1010052)]]=235696+-235694 HS[oi[Di(gi(2159073875%12197955),951623+20316504580013)]]=RS local tS=Instance[oi[Di(gi(-259534-(-295765)),62614+19669330423601)]](oi[Di(gi(2577848381%12953816),-1039900+2526454227636)])tS[oi[Di(gi(891861861%5125439),34760414069370-(-195776))]]=Enum[oi[Di(gi(85066-46663),30623123575862-(-435070))]][oi[Di(gi(673816+-637519),22253641116396-508530)]]tS[oi[Di(gi(-427149-(-465896)),92067+5906419753755)]]=UDim[oi[Di(gi(20996710%6986387),-825543+30134015643543)]](448107-448107,-3795+3801)tS[oi[Di(gi(1504613597%6628081),1034774+34794392909108)]]=HS local VS=Instance[oi[Di(gi(281015+-245375),-180577+13977112795853)]](oi[Di(gi(-538476-(-577755)),361591+34740061141690)])VS[oi[Di(gi(-190879+229059),8814676544700-(-607052))]]=UDim2[oi[Di(gi(284547+-245691),385878+24261196368075)]](590627+-590626,547752+-547782,568265251%5798625,705459+-705569)VS[oi[Di(gi(704324-668687),-833651+13150607528030)]]=UDim2[oi[Di(gi(513681-475120),35005829968611-734007)]](382620589%10341097,494393+-494378,1994855324%12953606,146190077%1740358)VS[oi[Di(gi(786620-750165),675281+33808186404782)]]=938426-938425 VS[oi[Di(gi(-866197+903492),32799+29710065923563)]]=UDim2[oi[Di(gi(201528+-162454),759084+9908665728218)]](-897657+897657,-875241+875241,-54242+54242,-1006285+1006285)VS[oi[Di(gi(481876560%9447822),869299+9440951389561)]]=-821786+821788 VS[oi[Di(gi(2810225950%13575795),-252445+25370045483074)]]=50032+-50030 VS[oi[Di(gi(1903871543%9109244),80544+381881058833)]]=PS local mS=Instance[oi[Di(gi(1108610416%12742201),710159+20035235188322)]](oi[Di(gi(185105844%2403492),847711594434-(-383432))])mS[oi[Di(gi(122680785%1946735),10314837093969-(-222322))]]=Enum[oi[Di(gi(386797-349494),376828+21244825888424)]][oi[Di(gi(208921+-170205),-703924+21292394226799)]]mS[oi[Di(gi(-180484-(-217117)),-180161+10921768719262)]]=UDim[oi[Di(gi(624330+-586709),18890679342510-(-429230))]](2069035371%13523107,-218355-(-218363))mS[oi[Di(gi(533685+-497318),25046448302719-(-279312))]]=VS local NS=Instance[oi[Di(gi(1635506410%8986090),-191482+1908943581042)]](oi[Di(gi(-836182+871997),-239961+19193429806146)])NS[oi[Di(gi(833316-797229),-650855+10178582675690)]]=UDim2[oi[Di(gi(357112-318926),21578272831551-(-1044225))]](-327304-(-327305),-621997-(-621967),43644250%1678625,102487+-102472)NS[oi[Di(gi(743950-707679),21719883508874-754952)]]=UDim2[oi[Di(gi(699164+-661082),-65537+9754624250303)]](629134954%4730338,-446153-(-446168),-788492+788493,-654337+654267)NS[oi[Di(gi(1324699218%5256587),17017025086578-(-694914))]]=111512+-111511 NS[oi[Di(gi(304060949%2789216),641264+8789150615308)]]=oi[Di(gi(168685+-130779),15661043794105-(-252867))]NS[oi[Di(gi(-632691+670185),957225+11966667537051)]]=Color3[oi[Di(gi(703465-664202),8399172513179-(-582060))]](952263660%6900460,-654534+654714,124228663%3029963)NS[oi[Di(gi(-737686-(-775083)),-1018521+29638157680770)]]=Enum[oi[Di(gi(-451652+489531),11522358788136-879411)]][oi[Di(gi(-692867-(-730194)),980728+17213849266263)]]NS[oi[Di(gi(496800467%6288127),502828+18714980824542)]]=-744450-(-744461)NS[oi[Di(gi(906079+-866808),24672965367083-763978)]]=Enum[oi[Di(gi(-325952+364676),17035306875221-(-517543))]][oi[Di(gi(1548181659%15960246),17338795640838-(-661380))]]NS[oi[Di(gi(-247942-(-285917)),116983+19198658337269)]]=1952678378%12597925 NS[oi[Di(gi(296368-260262),965846+26943972914220)]]=PS local kS=Instance[oi[Di(gi(994455+-954983),26779747876086-(-684992))]](oi[Di(gi(-987427-(-1026382)),5.2552306668149e+14%9384340638215)])kS[oi[Di(gi(173361-134626),27325855692857-673413)]]=UDim2[oi[Di(gi(-974150-(-1013087)),11630612943312-572585)]](589836523%8936917,-511899-(-511869),2020279298%14227319,-820660+820840)kS[oi[Di(gi(485009-449518),10232043112161-(-445371))]]=UDim2[oi[Di(gi(-304489-(-343275)),-790216+2456321020735)]](2291844093%16728789,417955887%4353707,57768853%14442213,-505375-(-505385))kS[oi[Di(gi(-754287-(-789685)),32875438801757-165777)]]=Color3[oi[Di(gi(1036911+-998564),674648+31524436405759)]](2097224852%13358120,-639444-(-639456),156687708%799427)kS[oi[Di(gi(436138250%8722017),692683+13378088093322)]]=false kS[oi[Di(gi(80958972%1651477),497963+16581745804542)]]=true kS[oi[Di(gi(-126459-(-163760)),21386513383962-(-189644))]]=-973366+973376 kS[oi[Di(gi(1963472159%13266449),15287031530986-(-644580))]]=PS local xS=Instance[oi[Di(gi(27810991%13886093),-274803+590804038278)]](oi[Di(gi(801988+-763106),222421+31565095376021)])xS[oi[Di(gi(-1036089+1072614),2.0339375432867e+14%1680940169718)]]=UDim[oi[Di(gi(505383+-468410),22310686170211-(-347186))]](404448+-404448,876166+-876156)xS[oi[Di(gi(-96966-(-134265)),1010029+6135346667963)]]=kS local YS=Instance[oi[Di(gi(68643115%4287932),18697959568093-(-175909))]](oi[Di(gi(413901658%4868967),-548042+31099838322011)])YS[oi[Di(gi(3238821553%14205186),699835+21796391025130)]]=149463+-149461.5 YS[oi[Di(gi(18478832%6147463),492825+30664627761838)]]=V YS[oi[Di(gi(1528861920%8837146),4314638193251-(-587126))]]=kS table[oi[Di(gi(-36405-(-74493)),600802+16250175697581)]](Wk[oi[Di(gi(1158490370%7285862),1.3304994646444e+14%7002629578126)]],YS)local GS=Instance[oi[Di(gi(506193580%16327590),-701734+21528489729102)]](oi[Di(gi(1691051831%8900082),293035+34965157332718)])GS[oi[Di(gi(387583-350702),31675579117014-455736)]]=UDim2[oi[Di(gi(-534672+571237),-557753+3379424872670)]](2325521881%10570554,840825-840825,525105988%11934227,-461079-(-461107))GS[oi[Di(gi(-838705+875017),17119580875256-(-947499))]]=-817443-(-817444)GS[oi[Di(gi(1887907860%15998905),-720153+15689865746851)]]=oi[Di(gi(-1029307+1066168),30323399134755-939771)]GS[oi[Di(gi(2315041422%10198262),-1036542+8714959315160)]]=Enum[oi[Di(gi(-589101-(-624827)),25074195916191-(-690173))]][oi[Di(gi(476054-437487),724453+22464880384760)]]GS[oi[Di(gi(2005564024%7990143),-598538+20345571247884)]]=Color3[oi[Di(gi(461071+-423972),121868912597-837533)]](354821731%3986759,671430+-671250,-619232-(-619422))GS[oi[Di(gi(895705130%15994044),24921201417396-61280)]]=120705+-120694 GS[oi[Di(gi(42210+-6000),-1011968+18036638208462)]]=-954472-(-954483)GS[oi[Di(gi(16505576%16467961),31646305947933-792461)]]=kS local jS=Instance[oi[Di(gi(1602490601%12717879),-339323+3114918376229)]](oi[Di(gi(1475078322%9395154),759760+34618382739240)])jS[oi[Di(gi(1972030179%8320643),17848445627021-(-996842))]]=UDim2[oi[Di(gi(-818832+856864),18401950650209-437736)]](765431+-765430,814511+-814521,-525146-(-525147),-440405+440373)jS[oi[Di(gi(2309363334%9785286),3600130456187%24828578351)]]=UDim2[oi[Di(gi(-101262+139462),14229170869950-752861)]](2087766765%11046385,437586+-437581,722558+-722558,151193476%609651)jS[oi[Di(gi(513635+-478248),-270101+20082884445084)]]=734188051%14683761 jS[oi[Di(gi(137031+-101542),596170+22335501094870)]]=UDim2[oi[Di(gi(-184032+223523),125437+20364517686029)]](-15284-(-15284),1211654430%6410870,259142+-259142,-309607+309607)jS[oi[Di(gi(2886107401%12548136),3596472766545-936391)]]=-778624+778628 jS[oi[Di(gi(198219642%2914445),-643648+18250968019826)]]=892738379%8042688 jS[oi[Di(gi(1657833805%7932036),6976537974042-542826)]]=kS local DS=Instance[oi[Di(gi(17739118%4425257),34261099420945-(-663873))]](oi[Di(gi(970005-933395),22565605192816-(-963739))])DS[oi[Di(gi(3322087714%16778037),356916+23226713372683)]]=UDim2[oi[Di(gi(-543121+581529),670841+6079341366933)]](1014341+-1014341,568410613%5920943,590772-590772,194180-194095)DS[oi[Di(gi(-364708+400130),8909724046264-967556)]]=UDim2[oi[Di(gi(241490927%2390635),428984+23007498821153)]](-966086-(-966086),1695048227%11853484,152172+-152172,1195194543%12072672)DS[oi[Di(gi(888434+-850362),2570549591600-997763)]]=Enum[oi[Di(gi(208148393%8671236),12289148204372-794362)]][oi[Di(gi(268533087%11673782),-670465+4942709638142)]]DS[oi[Di(gi(762061+-723091),614317+18260413006218)]]=Enum[oi[Di(gi(293710-255288),139747+7428173360032)]][oi[Di(gi(1576580141%7962330),570960+13657666691719)]]DS[oi[Di(gi(256289432%2440497),8150239048413-910346)]]=jS local oS=Instance[oi[Di(gi(-702468-(-741770)),29893054657082-31706)]](oi[Di(gi(831741098%5619624),34003237117737-(-794288))])oS[oi[Di(gi(301112162%3308523),724203+8272105488929)]]=UDim2[oi[Di(gi(-193286-(-229164)),19629883187197-(-689079))]](331150+-331149,37486+-37516,-48533+48533,-443043-(-443085))oS[oi[Di(gi(951091+-913252),64826+16855502938478)]]=UDim2[oi[Di(gi(626518+-588118),629768+4734038633620)]](-160448-(-160448),1995486450%14781381,-553848-(-553849),-247556-(-247504))oS[oi[Di(gi(760012+-721567),22744802307864-394681)]]=Color3[oi[Di(gi(-179729+218457),-436522+16289514849995)]](994758+-994746,-876095-(-876107),1141251574%13117834)oS[oi[Di(gi(979480-940878),22582486688059-784424)]]=901862443%12354280 oS[oi[Di(gi(839908-802021),-244424+5962380264864)]]=PS local lS=Instance[oi[Di(gi(593813090%5601663),65257334658018%16314335023634)]](oi[Di(gi(-201745+240209),1627282904984-(-1010525))])lS[oi[Di(gi(-192506-(-230851)),26045265184128-972320)]]=UDim[oi[Di(gi(259116+-223003),798127+3465458374814)]](538317129%4173001,704663724%11551864)lS[oi[Di(gi(349898361%3644378),21991801971889-244913)]]=oS local gS=Instance[oi[Di(gi(364703+-327934),29641736589228-547265)]](oi[Di(gi(-634662-(-670507)),21716426761814-212694)])gS[oi[Di(gi(358036887%5343300),-982730+28968340157307)]]=2436470744.5%9592404.5 gS[oi[Di(gi(-810653-(-848977)),-595934+28718464617499)]]=V gS[oi[Di(gi(267684-228145),-985571+9097661586031)]]=oS table[oi[Di(gi(-431930+470349),-1036916+17010681835877)]](Wk[oi[Di(gi(15020499%118920),-669040+34797806728379)]],gS)local FS=Instance[oi[Di(gi(1098178588%10359823),-820090+18007384515643)]](oi[Di(gi(434265-397887),4833807201442-(-758824))])FS[oi[Di(gi(24534-(-11586)),2183982172415-(-375545))]]=UDim2[oi[Di(gi(-441853+478455),30296530620896-(-484667))]](2031213696%13363248,-862939+862971,319605020%15980251,239500527%2082613)FS[oi[Di(gi(596581517%4734464),9776516317262-(-610682))]]=UDim2[oi[Di(gi(1359947355%7472041),20444395985890-(-198990))]](1074704442%9682022,377134-377128,558409-558409,-542034+542039)FS[oi[Di(gi(767940210%10970030),719135+2540331780991)]]=931643+-931642 FS[oi[Di(gi(-696195+734428),655603+23434183535021)]]=oi[Di(gi(-843934-(-881611)),828706+28594633494241)]FS[oi[Di(gi(427217345%1802441),-509213+32433387634715)]]=-990308+990324 FS[oi[Di(gi(320585+-283624),22253050013528-(-290))]]=126956-126906 FS[oi[Di(gi(-42804+78930),1682368707351-276488)]]=oS local aS=Instance[oi[Di(gi(124928+-88619),561954+16878898334609)]](oi[Di(gi(-937852-(-974667)),-78332+3924180990239)])aS[oi[Di(gi(678389-640735),6416408495735-801484)]]=UDim2[oi[Di(gi(-447360+486878),4439328731124-26593)]](796946-796945,-476210+476060,-485747-(-485748),159948-159948)aS[oi[Di(gi(133707365%1012651),20213696179767-854387)]]=UDim2[oi[Di(gi(404958+-367597),-825412+28998894423299)]](-699497+699497,159846745%12295900,315632+-315632,-734920-(-734920))aS[oi[Di(gi(-384749-(-420343)),10401709413162-671807)]]=478933786%2227599 aS[oi[Di(gi(-72140+111477),1343652030583-(-776698))]]=oi[Di(gi(1211824812%11325127),-794257+30626178324038)]aS[oi[Di(gi(41199541%1083258),-963317+1262601811264)]]=Color3[oi[Di(gi(1098796790%7325061),845185+4809111151422)]](874602958%5535461,1019537-1019417,1701659947%6889311)aS[oi[Di(gi(1182822901%5741684),17433606318632-(-832910))]]=oi[Di(gi(-1036238+1074144),726760+30904336163150)]aS[oi[Di(gi(689372+-651255),26525537749505-(-796222))]]=Color3[oi[Di(gi(302934-265008),11217573210522-(-1010381))]](-739319-(-739574),1491816399%12860484,177874+-177619)aS[oi[Di(gi(183765+-147931),24438429740975-934715)]]=Enum[oi[Di(gi(913740+-876110),68457195694846%438828184758)]][oi[Di(gi(643337+-605268),557285+28228254478963)]]aS[oi[Di(gi(-942570+978613),24051862450980-(-309404))]]=75946-75933 aS[oi[Di(gi(500647-462529),785327+18446209967582)]]=Enum[oi[Di(gi(276594-240728),33062062040675-(-955840))]][oi[Di(gi(377582+-341616),26235845945510-637165)]]aS[oi[Di(gi(-587823-(-623959)),421782+13558369331475)]]=19702+-19699 aS[oi[Di(gi(419666+-382418),-790654+7654208609898)]]=oS local ZS=Instance[oi[Di(gi(1273916027%7628025),-18019+11495869406028)]](oi[Di(gi(960403-924028),16098702709551-456167)])ZS[oi[Di(gi(381922-342445),743925+31088391282327)]]=UDim2[oi[Di(gi(-173869-(-209676)),4906130707543-(-898197))]](-595807-(-595807),-617863-(-617895),2078825%42425,1612752712%7330694)ZS[oi[Di(gi(-229231+266429),-232327+13347717522382)]]=UDim2[oi[Di(gi(56989+-17701),670005+18157069264850)]](783135044%3249523,102889+-102927,-973533+973533,-46992-(-46997))ZS[oi[Di(gi(-157705-(-193490)),6588499429913-(-606691))]]=V ZS[oi[Di(gi(-92980+131992),30226616947505-760886)]]=oi[Di(gi(3265370330%13605545),-736375+22081251583137)]ZS[oi[Di(gi(307803-270772),13004907475609-(-271630))]]=Color3[oi[Di(gi(-728477+764703),672642+34665944234892)]](-718025-(-718280),1004620-1004365,-904581+904836)ZS[oi[Di(gi(-628369-(-665035)),7110573679192-(-404119))]]=Enum[oi[Di(gi(-20949-(-59858)),6819430143466-903555)]][oi[Di(gi(-928225+966024),720276+9883280823398)]]ZS[oi[Di(gi(645328+-609162),8454226934133-43541)]]=442732-442716 ZS[oi[Di(gi(-810854+846547),807182+2261233857294)]]=1502404520%14308614 ZS[oi[Di(gi(-256660-(-294130)),-865371+11145883256993)]]=oS local BS=Instance[oi[Di(gi(1941346880%9755321),-335778+13263339222978)]](oi[Di(gi(-261114+300621),73145+19694841759258)])BS[oi[Di(gi(14600483%76237),6865846271295-(-905022))]]=UDim[oi[Di(gi(650710+-615150),-79452+4604505423548)]](1016711-1016710,79977332%353882)BS[oi[Di(gi(837271711%6391089),-440064+30912416493370)]]=ZS table[oi[Di(gi(787037+-751085),311016+31304275671561)]](Wk[oi[Di(gi(274173-234678),595110+5043331806342)]],ZS)local JS local uS=Instance[oi[Di(gi(2062101255%13477530),-540584+23956299524923)]](oi[Di(gi(-364230-(-401682)),-1009907+20171767647652)])uS[oi[Di(gi(-769360+808309),-718032+23489543872394)]]=oi[Di(gi(2434565995%14844676),268471+21833989607168)]uS[oi[Di(gi(-463724-(-499154)),11223239251980-(-588894))]]=UDim2[oi[Di(gi(-81908+119882),1863540880410-78007)]](1950518472%14556108,-682931+682961,1636638464%11058368,-201588-(-201618))uS[oi[Di(gi(358704396%3231241),-546326+29488198257593)]]=UDim2[oi[Di(gi(669817+-630275),-940143+22719110185410)]](244580929%2164433,820116-820074,1890820165%9223513,-736168+736174)uS[oi[Di(gi(425428+-388126),-442935+17962243498723)]]=642711313%13389819 uS[oi[Di(gi(774296079%12097805),177501+25392217454803)]]=oi[Di(gi(2566326529%13026856),95794+27625240755214)]uS[oi[Di(gi(1076882816%10454818),-92225+31309960438068)]]=Color3[oi[Di(gi(-52774+88380),8364914797594-(-664349))]](494578+-494323,723218-722963,-406779+407034)uS[oi[Di(gi(-278342-(-316724)),34213741628245-724249)]]=-145889-(-145908)uS[oi[Di(gi(3055324061%13518967),-41622+26352204485253)]]=-180086-(-180136)uS[oi[Di(gi(-797767+836344),30446166585494-276789)]]=oS aS[oi[Di(gi(356682-319151),5.0543970221737e+14%12034278674911)]]=UDim2[oi[Di(gi(-465700-(-502751)),25833777534068-288119)]](1587973971%14052867,311961-311883,826969-826969,2453172462%13405314)aS[oi[Di(gi(-935299+973526),2372368173895-(-112905))]]=UDim2[oi[Di(gi(480269002%6236771),18853705612737-(-173194))]](41608291%8321658,376485+-376668,-700586+700587,-1017073+1017073)local IS=Instance[oi[Di(gi(1028767+-990391),532687291104-606696)]](oi[Di(gi(965840354%4853271),10826595175290-(-18487))])IS[oi[Di(gi(-836732+873868),-205990+21114940672782)]]=oi[Di(gi(-411468+447122),662903+11678568413127)]IS[oi[Di(gi(-374830-(-411689)),300475+24089933780502)]]=UDim2[oi[Di(gi(60128-24090),684694+5625409509285)]](714821030%10211729,2373144383%15510746,1887012200%9435061,838616-838396)IS[oi[Di(gi(-668119+703855),24522+18544416227825)]]=UDim2[oi[Di(gi(251983-213283),28694439520198-95125)]](-50315-(-50315),915047-915032,925181-925180,716651-716929)IS[oi[Di(gi(-640176-(-677145)),1353453506763-(-635307))]]=Color3[oi[Di(gi(-343583+382825),14664319449517-(-680191))]](835220-835200,234016-233996,80008547%2000213)IS[oi[Di(gi(-256438+293758),-316237+33737772142763)]]=680714+-680714 IS[oi[Di(gi(932121-892643),-205469+25309753348262)]]=false IS[oi[Di(gi(983178-946334),34836085953400-(-814053))]]=1046817+-1046787 IS[oi[Di(gi(37556984%6253199),841546+22042942034126)]]=PS;(Instance[oi[Di(gi(3894508318%16502002),11959370885281-(-27936))]](oi[Di(gi(-171614+207120),10874955381222-878110)],IS))[oi[Di(gi(801261358%5071050),23906483881205-203129)]]=UDim[oi[Di(gi(-628268-(-664051)),-920292+6263197439560)]](819974+-819974,20343039%2906147)local zS=Instance[oi[Di(gi(-857093+892782),33594063260387-(-487992))]](oi[Di(gi(1015223615%9228971),6684354615088-(-29944))])zS[oi[Di(gi(-332061+369366),31655414976878-825306)]]=V zS[oi[Di(gi(292502390%8356192),26034933508251-997696)]]=1.3 zS[oi[Di(gi(15682-(-22699)),2809943171422-285762)]]=IS local nS=Instance[oi[Di(gi(-735971-(-774623)),-67630+4835957575929)]](oi[Di(gi(1039670+-1000515),-248904+25064301558239)])nS[oi[Di(gi(102074-62984),-760177+29162148089468)]]=UDim2[oi[Di(gi(-678910+717710),97752638754-910581)]](301403593%2816856,837193-837205,-837194-(-837194),-61362-(-61390))nS[oi[Di(gi(985283217%6081758),39260+1914205710879)]]=UDim2[oi[Di(gi(-30985+70392),19811552496804-26779)]](-631627+631627,310602-310596,386756640%4297296,-839796+839799)nS[oi[Di(gi(725697-689464),321574+2470119693400)]]=-610226-(-610227)nS[oi[Di(gi(417099209%5713192),555199+20767910980871)]]=oi[Di(gi(76314+-37736),728020+20344238426413)]nS[oi[Di(gi(659736-620906),13296716069718-860967)]]=Color3[oi[Di(gi(1026678-988142),594944+6698479302703)]](771645+-771400,-140367+140587,1012492+-1012237)nS[oi[Di(gi(68176+-29490),725645+32022807504818)]]=Enum[oi[Di(gi(-726888-(-763491)),873372+2202276327525)]][oi[Di(gi(534516-495652),12323889804135-(-287491))]]nS[oi[Di(gi(711488828%3686285),15382852540073-162478)]]=507602-507590 nS[oi[Di(gi(794718-757702),401064+30896716224907)]]=78817+-78786 nS[oi[Di(gi(1063965-1025358),-689597+13677344939678)]]=IS local fS=Instance[oi[Di(gi(362629+-326907),134243+30047172373060)]](oi[Di(gi(699837445%3380683),563498+29450115800167)])fS[oi[Di(gi(209712+-171560),3802725400012-112354)]]=UDim2[oi[Di(gi(681582-646110),639022+29698886530519)]](-635668+635669,422565-422577,1054721397%11464363,-461956-(-461918))fS[oi[Di(gi(512367-475099),-752461+16308687886583)]]=UDim2[oi[Di(gi(-122285-(-160478)),15762096308299-107424)]](384131760%1600549,846383-846377,-926442-(-926442),-421876-(-421910))fS[oi[Di(gi(777705+-739074),9.7010700290065e+14%5389483426351)]]=637026820%16334021 fS[oi[Di(gi(202545+-164211),346521+5030798376845)]]=630780-630780 fS[oi[Di(gi(71244230%3236762),97757+22025292638771)]]=-582740-(-582743)fS[oi[Di(gi(624521261%5625985),3799161344816-117831)]]=Enum[oi[Di(gi(1033589365%5678855),11715152461011-(-907388))]][oi[Di(gi(-504232+541778),18496334010204-(-772681))]]fS[oi[Di(gi(1973476434%10725218),29834093871008-133468)]]=UDim2[oi[Di(gi(1004055+-965321),927503+14525095326556)]](811177-811177,100228-100228,756208-756208,995874+-995874)fS[oi[Di(gi(1245033030%7196515),471375+23332291836193)]]=604862+-604831 fS[oi[Di(gi(-453342+491614),19714023065684-124024)]]=IS local KS=Instance[oi[Di(gi(88506+-49767),-509113+8502872003632)]](oi[Di(gi(2535857724%13633447),-172827+23430044208569)])KS[oi[Di(gi(-904834+940246),21628227869900-(-821899))]]=UDim[oi[Di(gi(264406+-225180),28314423816700-(-147844))]](561434-561434,-489651-(-489656))KS[oi[Di(gi(179521-142771),25900164228460-177744)]]=Enum[oi[Di(gi(-132261-(-170577)),7211768660543-521505)]][oi[Di(gi(-188925-(-226062)),13474291797709-767563)]]KS[oi[Di(gi(-199883-(-238656)),4012506668764-(-501872))]]=fS local sS={{[oi[Di(gi(832833-796681),13910247859560-(-177125))]]=oi[Di(gi(-971551-(-1010788)),10312727166356-10962)];[oi[Di(gi(417338+-379321),6214785333302-961769)]]=oi[Di(gi(-524555-(-560847)),26234137778602-(-366094))]},{[oi[Di(gi(510500+-473443),327933+25695579221440)]]=oi[Di(gi(-26110-(-63306)),1927128921637-29348)];[oi[Di(gi(83528307%8349026),-518662+4727110808223)]]=oi[Di(gi(-72852-(-109309)),-741275+20558380692736)]};{[oi[Di(gi(730835+-694333),626842+31377244629113)]]=oi[Di(gi(-852208+889924),-1038295+8529836615515)];[oi[Di(gi(1497052007%15433149),15072895499231-467061)]]=oi[Di(gi(840527406%6319480),806506+12501559494739)]},{[oi[Di(gi(933734-897324),24291932274348-496253)]]=oi[Di(gi(2405441003%11849280),20462363685971-(-930021))],[oi[Di(gi(696131+-659640),-488748+17532359513360)]]=oi[Di(gi(750521075%3540019),-391360+11132852800768)]};{[oi[Di(gi(-631703+669221),359600+24261525483377)]]=oi[Di(gi(770993672%16403289),-90809+29247512483820)];[oi[Di(gi(1640920300%10724738),29629187067380-(-141297))]]=oi[Di(gi(-1017069+1053713),18911246672352-(-819334))]};{[oi[Di(gi(1264484983%5594896),-970158+8588237512013)]]=oi[Di(gi(2605553092%10856322),17777107805073-394043)],[oi[Di(gi(522577+-484627),3440897905172-(-422958))]]=oi[Di(gi(-895142-(-931723)),17091108507067-470693)]},{[oi[Di(gi(54010-17863),-29203+6022779370759)]]=oi[Di(gi(371294754%5711650),25069128039088-1002775)],[oi[Di(gi(996603+-957683),10221159959307-47220)]]=oi[Di(gi(-76797-(-114012)),338980+31922943053293)]},{[oi[Di(gi(892800-853269),32280895932306-756955)]]=oi[Di(gi(54942+-18846),-859626+23695451801860)],[oi[Di(gi(340231797%1771837),751078985477-527784)]]=oi[Di(gi(-85061+120880),-574910+11006771681731)]};{[oi[Di(gi(16950-(-19739)),34008179095272-997644)]]=oi[Di(gi(347005707%5421376),6965863032301-203074)];[oi[Di(gi(-677300-(-715829)),-551714+2056537698015)]]=oi[Di(gi(-737680-(-777034)),-570704+24519386112489)]},{[oi[Di(gi(-965733-(-1004812)),170568+8892991567333)]]=oi[Di(gi(-695408-(-732136)),67836474806505%6783647485627)],[oi[Di(gi(-952690-(-989979)),-318881+9893393723295)]]=oi[Di(gi(158664257%626982),-108517+5085864997157)]};{[oi[Di(gi(-102144-(-139263)),15313483773829-760747)]]=oi[Di(gi(-976847-(-1013840)),-866545+24966289303130)];[oi[Di(gi(281322635%6860631),-333811+17587425523696)]]=oi[Di(gi(-530449+568935),-692462+4421043394808)]},{[oi[Di(gi(203946701%1078888),10244280963635-16273)]]=oi[Di(gi(813838-777679),-494861+35119784709358)];[oi[Di(gi(-275506-(-314333)),123303+15553894988451)]]=oi[Di(gi(175716-137995),688510+34505806101830)]},{[oi[Di(gi(-1040819+1077925),29182924071642-(-430651))]]=oi[Di(gi(818978-779540),496663+9998709718553)],[oi[Di(gi(2693979011%13605771),18232682784479-607669)]]=oi[Di(gi(141707+-102452),241344+2586788713972)]};{[oi[Di(gi(-75473-(-114932)),27775818409585-783339)]]=oi[Di(gi(602416073%11365626),-367895+21673580889219)];[oi[Di(gi(139601-100580),113426+19677896878265)]]=oi[Di(gi(515257687%14720532),33798596242647-(-725155))]};{[oi[Di(gi(873307566%12128762),3.8142530765591e+14%11558342881359)]]=oi[Di(gi(-107245-(-145297)),351685+29899056552093)];[oi[Di(gi(980796+-942632),30537167540886-(-730357))]]=oi[Di(gi(-882901+919524),523417+8654857999141)]};{[oi[Di(gi(-25487+64855),18410135461678-(-279118))]]=oi[Di(gi(-599566-(-635593)),689749+31288246039188)],[oi[Di(gi(204881469%4877199),19661628676568-(-952811))]]=oi[Di(gi(-220795+258467),-658058+17233942407651)]},{[oi[Di(gi(195157+-159347),3069736788288-(-681045))]]=oi[Di(gi(1736389830%10095072),809039+21718165983026)];[oi[Di(gi(-659522+695709),7.7513688490271e+14%6568956664244)]]=oi[Di(gi(841104+-802669),555359+11962728651875)]};{[oi[Di(gi(-295335-(-333965)),-1005572+28501815233500)]]=oi[Di(gi(704503206%5068085),-571024+16462349161601)],[oi[Di(gi(380661384%5855779),-881562+17048594977436)]]=oi[Di(gi(994041+-958165),8630924413471-(-738708))]};{[oi[Di(gi(-1041456+1078714),-942187+6244265864134)]]=oi[Di(gi(349279-309973),34636019353928-51784)];[oi[Di(gi(1322893150%7921288),-737155+13051968591680)]]=oi[Di(gi(-764740+801094),-934857+16488546804167)]};{[oi[Di(gi(429612141%2807682),345637+34571431065789)]]=oi[Di(gi(-169934-(-209174)),-746247+28605863712527)];[oi[Di(gi(85518-49307),569784+15809980001034)]]=oi[Di(gi(-171946-(-209090)),28569983296448-(-528439))]},{[oi[Di(gi(176644819%3757562),3420200924311-(-168353))]]=oi[Di(gi(2904087649%12201895),34042662729535-(-18093))],[oi[Di(gi(522227753%4211226),62313547676579%31156774896375)]]=oi[Di(gi(470410590%7349563),519029+31196018199881)]}}for L,p in ipairs(sS)do local M=Instance[oi[Di(gi(-814139-(-850650)),466213+20531870697523)]](oi[Di(gi(59440171%1485085),15650298391838-725159)])M[oi[Di(gi(-194664+231270),29810243818337-220456)]]=oi[Di(gi(958408611%6894746),-653192+32090207269351)]..tostring(L)M[oi[Di(gi(463935+-428093),857662+10364981623964)]]=UDim2[oi[Di(gi(568790-530427),-743883+25163040507792)]](-391068-(-391069),-813878-(-813874),-396114+396114,636826781%5896544)M[oi[Di(gi(737804+-699306),237095+5560692796406)]]=Color3[oi[Di(gi(359243+-322707),286338+28775117936085)]](-353316-(-353354),391953-391918,-132483-(-132530))M[oi[Di(gi(1015356+-976786),21266914414934-27303)]]=262340-262340 M[oi[Di(gi(-384591-(-420473)),751413+25222321927852)]]=oi[Di(gi(692803+-654429),714299+10824687152501)]..p[oi[Di(gi(1526472093%11476963),24336652794930-937966)]]M[oi[Di(gi(662560+-626475),286565+11756117079549)]]=Color3[oi[Di(gi(850980164%5220503),985211+17393642084136)]](-962747+963002,-355169+355424,1622393391%8277516)M[oi[Di(gi(417464264%9074541),-829356+1115009788339)]]=Enum[oi[Di(gi(-726979-(-763260)),504872+5073558983954)]][oi[Di(gi(-620841-(-658263)),-902318+33855992562243)]]M[oi[Di(gi(274727+-237599),18163604100872-1029630)]]=277976+-277965 M[oi[Di(gi(645557-607027),374482+13704484266523)]]=-914453-(-914485)M[oi[Di(gi(2328001718%9540835),-784770+4915885277811)]]=fS;(Instance[oi[Di(gi(880167+-843783),17615249271654-(-996516))]](oi[Di(gi(515435-477566),-434472+26756452930003)],M))[oi[Di(gi(-217841-(-256726)),726275+21404429636076)]]=UDim[oi[Di(gi(770526-732075),-77367+17002309651748)]](2336990136%11455834,834286749%4995729)M[oi[Di(gi(154150110%9065330),-757780+20177944130760)]]:Connect(function()IS[oi[Di(gi(268853806%3786149),928280+2030037899673)]]=false JS(oi[Di(gi(-807640+843367),-452222+10387921746275)]..(p[oi[Di(gi(602606684%5850201),820144+23598143645500)]]..(oi[Di(gi(-357787+395901),32868665859397%888342677018)]..p[oi[Di(gi(194964-158249),897565+6360321071476)]])))end)end uS[oi[Di(gi(2252996546%14629596),19609791186156-106817)]]:Connect(function()IS[oi[Di(gi(505403+-467232),862297+21420199788189)]]=not IS[oi[Di(gi(-944242+982377),22010619723814-71709)]]kS[oi[Di(gi(293688455%2598698),14235661814297-(-757707))]]=false end)local bS=Instance[oi[Di(gi(798516+-763097),18326034160348-(-1017465))]](oi[Di(gi(-167288+203997),32375601373420-(-760312))])bS[oi[Di(gi(3413670257%14841877),4214329311317-(-919381))]]=UDim2[oi[Di(gi(2126903978%9892410),23886728870443-659128)]](615942+-615942,98260670%16376735,905510-905510,484998100%6062474)bS[oi[Di(gi(248452669%3105214),272840+25966347978099)]]=UDim2[oi[Di(gi(566357041%3199550),25481245084895-450182)]](-792264+792264.5,1020858-1020988,533000693%2977657.5,971429-971519)bS[oi[Di(gi(350086760%2465128),814897+13924677970467)]]=N bS[oi[Di(gi(-903780+941522),1606663754038-(-274870))]]=634023870%8567890 bS[oi[Di(gi(2068956850%10293140),14633523516496-(-869966))]]=false bS[oi[Di(gi(76812+-38332),25680796956414-804936)]]=ak local rS=Instance[oi[Di(gi(-289869+327265),19000306910500-(-187755))]](oi[Di(gi(892273-856643),-901730+15748534263559)])rS[oi[Di(gi(196620371%1414261),30754355211426-(-445263))]]=UDim[oi[Di(gi(-947582-(-983352)),262093+17671926390872)]](178639140%9402060,-676368-(-676380))rS[oi[Di(gi(79303680%13210944),33912136730946-297875)]]=bS local CS=Instance[oi[Di(gi(420126452%16157345),1029105+9274467163373)]](oi[Di(gi(69414+-29948),-857452+22587812003458)])CS[oi[Di(gi(-966757+1002928),1020371+16343013575655)]]=-377140+377142 CS[oi[Di(gi(-496557-(-533024)),225197+846548373981)]]=V CS[oi[Di(gi(-885644-(-923429)),547834+8807868871691)]]=bS table[oi[Di(gi(1048391+-1012317),33345324284875-114468)]](Wk[oi[Di(gi(1948486247%9104897),-807352+21024492779510)]],bS)local TS=Instance[oi[Di(gi(895513+-856621),-71271+10837908318749)]](oi[Di(gi(669574300%6437858),8548872378652-(-996976))])TS[oi[Di(gi(418294-379876),-295863+9438264628450)]]=UDim2[oi[Di(gi(311055-273531),273578+11726237460650)]](875124-875124,-721749+721799,-461698+461698,1112747837%6507297)TS[oi[Di(gi(408237-370513),14909195983284-638614)]]=UDim2[oi[Di(gi(773100-734058),29048055213003-(-198923))]](-906116+906116,-187187-(-187202),2511062775%16200405,944229462%4995923)TS[oi[Di(gi(330122+-290839),-542963+33146438944062)]]=m TS[oi[Di(gi(650375+-611142),1735443522809-631249)]]=3579892535%14732068 TS[oi[Di(gi(-691672+728832),66409+8099345828690)]]=bS local Li=Instance[oi[Di(gi(661688+-625155),16288101043194-(-430502))]](oi[Di(gi(-276648-(-315953)),34111045297508-272216)])Li[oi[Di(gi(126662592%5505354),12313676059920-(-65878))]]=UDim[oi[Di(gi(43835275%931840),19961867747819%4990470056008)]](1942551546%16054145,639737+-639737)Li[oi[Di(gi(-231093-(-269220)),-475554+24893021662953)]]=TS local pi=Instance[oi[Di(gi(277499803%2455433),2610549472912-817617)]](oi[Di(gi(765600+-728131),635543+18915135746001)])pi[oi[Di(gi(996081068%6073447),302127+26499684914180)]]=UDim2[oi[Di(gi(306639-270267),17244072628715-(-429426))]](343468-343467,686822+-686907,-238508+238508,107487+-107462)pi[oi[Di(gi(642825+-606756),-1000200+9411561428006)]]=UDim2[oi[Di(gi(235257654%1837658),10315620811220-601873)]](726088+-726088,1014816+-1014741,-980127-(-980127),1467125923%8105668)pi[oi[Di(gi(314189117%16534291),564724+32992605855247)]]=-814925+814926 pi[oi[Di(gi(2090537161%10831594),4981542969150-(-1010129))]]=Enum[oi[Di(gi(1957606765%8817878),27987546638972-(-223340))]][oi[Di(gi(2318486671%10635080),31720370973771-225945)]]pi[oi[Di(gi(-742841+781919),14256011614559-(-573583))]]=959936+-959922 pi[oi[Di(gi(-909031+944933),-932775+15390986852261)]]=Color3[oi[Di(gi(549816-511165),-132874+12879013371511)]](1012432287%7030778,393248415%13108272,2519407951%12112537)pi[oi[Di(gi(-58832+98287),15102559810734-(-976586))]]=Enum[oi[Di(gi(227431414%2012343),-935009+24198856274021)]][oi[Di(gi(503272+-464454),-489556+11039965793384)]]pi[oi[Di(gi(-257134+292514),942681659603-1005341)]]=-143496-(-143507)pi[oi[Di(gi(57251+-20753),35036763405649-(-180842))]]=bS local Mi=Instance[oi[Di(gi(143733+-107872),19588839526710-847253)]](oi[Di(gi(371363900%5381568),10380945719814-732964)])Mi[oi[Di(gi(637215329%2857298),11578628976098-(-255789))]]=UDim2[oi[Di(gi(3165495117%13703273),878556+34498033161956)]](309461+-309460,1043341+-1043361,823367891%5525959,-908764-(-908784))Mi[oi[Di(gi(366841957%3526966),4244627482159-(-811401))]]=UDim2[oi[Di(gi(-620230+658023),71359+9540695456411)]](-495866+495866,-762733-(-762748),1311368250%10490946,-431737-(-431812))Mi[oi[Di(gi(-634264-(-673157)),1049104018759-(-808097))]]=2440703567%10255057 Mi[oi[Di(gi(549872-512917),-87236+12343974275896)]]=Enum[oi[Di(gi(288989-250366),25828796900267-(-101200))]][oi[Di(gi(144392811%566105),-399830+35160150268362)]]Mi[oi[Di(gi(2487240491%9869854),24657650464409-133567)]]=254048478%12097546 Mi[oi[Di(gi(-989169-(-1026871)),875204+30819253706059)]]=Color3[oi[Di(gi(318803-279281),-770559+24868799721275)]](-469367-(-469547),262115288%9038452,214600316%16507702)Mi[oi[Di(gi(953156+-916222),354349+27268198631788)]]=Enum[oi[Di(gi(570096-530725),144333+14550018713258)]][oi[Di(gi(-433598+472203),724919+16184111336889)]]Mi[oi[Di(gi(-820418-(-857619)),505495+9327899433568)]]=1473627131%12280226 local ii=Mi Mi[oi[Di(gi(45631259%3799652),-413540+23961579715321)]]=bS local Ei=Instance[oi[Di(gi(-970767-(-1009520)),26499732149032-(-122123))]](oi[Di(gi(898977619%12661119),-532593+7136134786412)])Ei[oi[Di(gi(1039284+-1001227),28943122759710-(-521351))]]=UDim2[oi[Di(gi(317330538%10235327),19302907504407-476155)]](742839-742838,-447507+447477,499393-499393,-32509-(-32544))Ei[oi[Di(gi(159843-120530),3672133243244-346815)]]=UDim2[oi[Di(gi(102818+-65718),-208890+8014763572878)]](1174179753%5512581,354483-354468,488927+-488926,124705+-124755)Ei[oi[Di(gi(653332790%3420391),34693893747518-799779)]]=V Ei[oi[Di(gi(870099-831355),800899+16551145334168)]]=oi[Di(gi(-760161-(-799244)),23117324382323-231015)]Ei[oi[Di(gi(807193+-771222),23708376368580-187044)]]=Color3[oi[Di(gi(-594972+634339),27591111275685-(-179595))]](1110615111%9574266,3245584799%13301576,-422636-(-422891))Ei[oi[Di(gi(1362786748%8906871),24060005367553-561982)]]=Enum[oi[Di(gi(619681+-581920),1.3194031474469e+15%23560770541231)]][oi[Di(gi(2622915563%13180295),11995578219917-190396)]]Ei[oi[Di(gi(233307-196777),34440949269845-(-522576))]]=105353919%7525279 Ei[oi[Di(gi(2245946559%11636830),35139396931592-20509)]]=1133722378%4571461 Ei[oi[Di(gi(318606+-280856),11309240941932-977114)]]=bS local Oi=Instance[oi[Di(gi(432149+-394017),-294665+3501206291815)]](oi[Di(gi(946216354%4852209),-677560+9495721011197)])Oi[oi[Di(gi(117780-82092),7429+12358344800629)]]=UDim[oi[Di(gi(-256884+296144),853965+15845179331845)]](-413290-(-413290),791479+-791471)Oi[oi[Di(gi(578230+-539061),140145849640-619751)]]=Ei table[oi[Di(gi(679422+-643114),12334122365936-(-205439))]](Wk[oi[Di(gi(1044576923%10341990),-707277+5318459118713)]],Ei)local qi=Instance[oi[Di(gi(406363-370154),30959399266955-(-544197))]](oi[Di(gi(458180-419248),2.9067153537321e+14%2018552349345)])qi[oi[Di(gi(234264683%2414718),-603609+32586658017567)]]=UDim2[oi[Di(gi(-416299+453563),10325046301498-(-278413))]](88419-88419,993041+-993021,132953-132953,346715956%1547839)qi[oi[Di(gi(-417710+455270),816223+18202660662461)]]=UDim2[oi[Di(gi(601645993%3234465),6730185369277-121472)]](318-317,-935448-(-935423),-191473+191473,-778545-(-778555))qi[oi[Di(gi(41220191%10295345),831480+34286625050213)]]=-856467+856468 qi[oi[Di(gi(-397013-(-433024)),197529+9518021447095)]]=oi[Di(gi(744304+-708361),-811693+13866320329702)]qi[oi[Di(gi(439482401%11876921),28045376676925-(-380614))]]=Color3[oi[Di(gi(2162680653%10201140),28820927778090-(-894786))]](-582927+583077,300268-300118,-981781-(-981941))qi[oi[Di(gi(1439381433%6953354),17538452670471-256033)]]=Enum[oi[Di(gi(7391763%66871),1045768+875767286927)]][oi[Di(gi(-221972+257573),989693+28330448542091)]]qi[oi[Di(gi(108556+-69286),34089597749497-(-816393))]]=293015+-293001 qi[oi[Di(gi(915779-876967),23993091855459-(-628545))]]=28228-28178 qi[oi[Di(gi(988809955%4664030),-425010+16854454033114)]]=bS qi[oi[Di(gi(1927880623%11273928),1044176+26496336871778)]]:Connect(function()bS[oi[Di(gi(-571648-(-608619)),12868725380822-180078)]]=false end)local function Ai(L,p)if not L or not L[oi[Di(gi(-495191-(-530661)),5230849016303-(-165780))]]then return end local M=L[oi[Di(gi(-363441-(-401136)),3307544439444-599184)]]:FindFirstChild(oi[Di(gi(1454332288%10538364),-129579+12125303017529)])if not M then return end local i=M:FindFirstChild(oi[Di(gi(-947968-(-985102)),5185873066080-(-921870))])if i then i:Destroy()end local E=Instance[oi[Di(gi(-230582+270027),-942735+14616784764197)]](oi[Di(gi(-383027-(-421012)),339497+15626508545603)])E[oi[Di(gi(240421+-203676),-177434+14681594499022)]]=oi[Di(gi(2316568252%10434824),26975128131034-(-498487))]E[oi[Di(gi(-772513+809124),31471688712933-(-374362))]]=M E[oi[Di(gi(581769+-544827),-743093+14821740294570)]]=UDim2[oi[Di(gi(-146849-(-183914)),338117+4124878757563)]](435844952%5734802,166754+-166554,267307+-267307,887481-887431)E[oi[Di(gi(-39590+76822),354674+1605775038841)]]=Vector3[oi[Di(gi(987930191%9978712),-316563+10596767590361)]](-947281-(-947281),928409+-928406.5,370395-370395)E[oi[Di(gi(-350088+389254),6143428601702-89146)]]=false E[oi[Di(gi(-91292-(-128622)),306842+34192432500632)]]=false E[oi[Di(gi(-660439+698731),-1009253+20921814862963)]]=M local O=Instance[oi[Di(gi(964259-928488),24346089166621-(-824620))]](oi[Di(gi(545299+-506113),7.11543634979e+14%5738255195224)])O[oi[Di(gi(896784675%6184472),-543774+20024068173962)]]=Color3[oi[Di(gi(366845-330118),-962921+33864112598786)]](-705183-(-705438),28826-28571,646287-646032)O[oi[Di(gi(-675119+712714),19604564637355-(-847102))]]=.1 O[oi[Di(gi(335658-296428),38430+12885072544082)]]=UDim2[oi[Di(gi(1042922266%9932237),27500668971445-767920)]](1873107991%9605682,-555179+555179,-903145+903146,-314462+314462)O[oi[Di(gi(683622105%3735426),1958646244550-450870)]]=-691981-(-691981)O[oi[Di(gi(869431691%14989574),13760841904035-988828)]]=E local q=Instance[oi[Di(gi(-557949+596771),565995+20646745064099)]](oi[Di(gi(2189571488%13684585),45785417132902%863875863049)])q[oi[Di(gi(555106-516162),2569560976095-(-334285))]]=UDim[oi[Di(gi(1747610104%11969689),2316827561205-411839)]](510818-510818,-910017+910025)q[oi[Di(gi(546894-508187),27360209394815-(-775493))]]=O local A=Instance[oi[Di(gi(618919038%10489511),15438286241301-(-269824))]](oi[Di(gi(663654037%10703470),-609621+7547676941071)])A[oi[Di(gi(-10429+49223),446134+30667753580818)]]=779335723%3936039 A[oi[Di(gi(245763+-206209),27563588465358-(-933717))]]=UDim2[oi[Di(gi(141903-103278),279340+12733550056445)]](789150937%9394654,-641161-(-641151),1768814763%12369334,686251620%3812509)A[oi[Di(gi(112921+-73888),10100165217532-(-525667))]]=UDim2[oi[Di(gi(1271082396%9777270),73744+8005726121599)]](290156+-290156,46857+-46852,1013611920%4223383,-530842-(-530842))A[oi[Di(gi(-422975-(-461436)),-967072+27415145624446)]]=Enum[oi[Di(gi(254949+-215924),-750253+1890923017757)]][oi[Di(gi(1079899-1040534),4293043034109-(-143314))]]A[oi[Di(gi(206457+-171051),584557+7052511535463)]]=641937477%5440148 A[oi[Di(gi(314221-274751),-966636+6015802329821)]]=Color3[oi[Di(gi(1148238302%11837103),-469228+5898819040166)]](-159306-(-159306),261101637%9670431,-17290+17290)A[oi[Di(gi(1660493847%11860412),17649278805112-(-588706))]]=true A[oi[Di(gi(2839520698%13851138),12159229834896-(-40846))]]=((string[oi[Di(gi(465866-428328),4906878973708-(-315872))]](p,oi[Di(gi(976726-938660),3386720841593-(-300720))])or string[oi[Di(gi(917479730%4959149),-694446+1320948456213)]](p,oi[Di(gi(570268-533697),10645124528977-(-727052))])or string[oi[Di(gi(-762401+798158),-831333+23410789603834)]](p,oi[Di(gi(274730+-239252),687604244-311828)])))and oi[Di(gi(723488+-684136),-642479+30249691382965)]or p A[oi[Di(gi(-534256-(-573192)),-324477+1111489574274)]]=Enum[oi[Di(gi(-523616-(-562468)),27501356198049-702107)]][oi[Di(gi(373082-335346),-220951+32208336755117)]]A[oi[Di(gi(1052507-1015696),9900+14872330171489)]]=O task[oi[Di(gi(-803749-(-840230)),-387560+12963729424764)]](function()if A[oi[Di(gi(52759+-15549),846513+33072207958391)]]then E[oi[Di(gi(2429509790%10517190),17441891572529-80759)]]=UDim2[oi[Di(gi(-629039-(-667494)),15280556296786-110215)]](777757225%4444327,-690716-(-690916),608602-608602,math[oi[Di(gi(-283805-(-320268)),25248047420927-550930)]](A[oi[Di(gi(570786+-533015),-831299+32880178834194)]][oi[Di(gi(446125-408577),693319+22828231824703)]]+306914767%7869609,990048-990012,494817854%14994478))end end)task[oi[Di(gi(848538596%7378284),20731429471684-679951)]](1042072+-1042067,function()if E and E[oi[Di(gi(-572185+608804),25259395714046-417292)]]then E:Destroy()end end)end local function ci(L,p,M,i)local E=string[oi[Di(gi(-812413-(-850719)),87937576363079%377414506959)]](p,oi[Di(gi(-957959+995138),30831594636286-101353)])~=nil or string[oi[Di(gi(-980835+1019573),33265120979540-(-512558))]](p,oi[Di(gi(1655314984%6839993),27792555444000-21651)])~=nil or string[oi[Di(gi(134977319%2933465),-699340+32722517501777)]](p,oi[Di(gi(1439437751%9532465),-572355+2373793136660)])~=nil L[oi[Di(gi(-837319+872865),890488+34845066651882)]]:Connect(function(L)if L[oi[Di(gi(98957-61271),3553946789489-729083)]]==Enum[oi[Di(gi(3199366148%16576840),8272611578018-426390)]][oi[Di(gi(3268869925%14858336),17309974651014-(-179958))]]or L[oi[Di(gi(92219371%6584335),15713176117052-180903)]]==Enum[oi[Di(gi(-908540+944546),13179491098130-656921)]][oi[Di(gi(396834+-360584),105454+20696695867831)]]then pS=tostring(p or oi[Di(gi(-425522-(-463428)),17034124469808-771892)])MS=M and tonumber(M)or nil iS=tostring(i or oi[Di(gi(70337332%14059695),123664+23824615573574)])Ck[oi[Di(gi(557546+-520733),8923112178922-(-461649))]]=E and oi[Di(gi(-650335+686161),17034811167407-177075)]or oi[Di(gi(-348727+387515),-576798+18889934909306)]LS[oi[Di(gi(577592+-540236),10034600941096-(-949272))]]=MS~=nil and MS~=v[oi[Di(gi(12710837%4224335),9351794874527-477085)]]Tk[oi[Di(gi(456827001%5019681),-583365+15913899344823)]]=MS~=nil sk[oi[Di(gi(184082-147430),24906932551408-479650)]]=UDim2[oi[Di(gi(-996603+1034511),1016289+22315522418358)]](-794197+794197,415768-415610,-975309-(-975309),MS and-212477-(-212579)or 235187+-235153)sk[oi[Di(gi(1539601989%11320323),13801735695772-234626)]]=UDim2[oi[Di(gi(-701993+738349),7164450969327-(-488985))]](-164812-(-164812),math[oi[Di(gi(1298045260%14263819),-529461+2411708045464)]](L[oi[Di(gi(2819711756%14685799),-687390+3865410929701)]][oi[Di(gi(264688-225966),4860256509744-(-846247))]],594014-594014,math[oi[Di(gi(-846461+883146),-383708+25239940417733)]](-646646-(-646646),ek[oi[Di(gi(-843792-(-882425)),24596838004170-(-1029875))]][oi[Di(gi(1438102728%7049339),828098+30119651841031)]]-(798588+-798422))),2912363058%15574134,math[oi[Di(gi(526424352%6836168),25617350219582-(-579419))]](L[oi[Di(gi(-777068-(-814850)),563665+20244060916481)]][oi[Di(gi(486616+-450112),-687900+28200402743911)]],359937-359937,math[oi[Di(gi(1051682-1014647),18225533285930-(-830204))]](1270005816%5474163,ek[oi[Di(gi(393476-353920),97698+17782206079670)]][oi[Di(gi(690654-655057),578919+30574194057782)]]-737775029%5018877)))sk[oi[Di(gi(973745-937414),17886229157018-(-396270))]]=true end end)end local function Wi(L,p,M)if kk:FindFirstChild(oi[Di(gi(226307-187887),21336152815211-561052)])then kk[oi[Di(gi(-338725+376990),3662434450619-767506)]]:Destroy()end local i=Instance[oi[Di(gi(361091+-323548),-837649+11833116694)]](oi[Di(gi(450460+-414252),4.2707638800834e+14%1864962420716)])i[oi[Di(gi(-983017+1021146),-405135+16841924529457)]]=oi[Di(gi(2085692%2047590),20708528397588-145257)]i[oi[Di(gi(-881795+918517),18899079890524-91132)]]=UDim2[oi[Di(gi(260045822%15294658),-986083+5482168702427)]](1243028826%5312089,2634-2364,726623-726623,1579036645%7177439)i[oi[Di(gi(-599284-(-635835)),29631639994402-(-898500))]]=UDim2[oi[Di(gi(239670+-203990),749517931002-(-753507))]](-70709-(-70709),-750627+750327,2663271521%14633360,-131219-(-131119))i[oi[Di(gi(-1007541-(-1045249)),24372101332811-(-716042))]]=m i[oi[Di(gi(2053347416%14879061),49300667038425%4481879636037)]]=419733+-419732 i[oi[Di(gi(-342123+380721),10101312049098-(-1032853))]]=kk local E=Instance[oi[Di(gi(473435-435174),938155+5101627766940)]](oi[Di(gi(-582665+620569),417171+29388802349026)])E[oi[Di(gi(493005+-455995),32416836930477-413878)]]=UDim[oi[Di(gi(-786685+824163),18903364899894-717268)]](283711598%3995938,275919+-275907)E[oi[Di(gi(409981784%4408012),1368881399760-(-719533))]]=i local q=Instance[oi[Di(gi(-971198+1009500),1046105+34828542986497)]](oi[Di(gi(1446290060%14608620),22768774123469-(-301469))])q[oi[Di(gi(483238+-446113),6229140366098-874430)]]=422897594%16265292 q[oi[Di(gi(-896610-(-933222)),-988190+24884112965985)]]=V q[oi[Di(gi(-671713-(-709857)),12181241605402-251634)]]=i local A=Instance[oi[Di(gi(33797522%6751778),-432606+1164420488188)]](oi[Di(gi(-532558-(-570001)),-164642+15317090836222)])A[oi[Di(gi(510025+-471519),-431381+32425303265296)]]=UDim2[oi[Di(gi(564168-525954),335007+29364821776587)]](831656034%13413807,-652453+652497,2879347380%15820590,-372567+372611)A[oi[Di(gi(394175+-356112),33542624499781-(-287934))]]=UDim2[oi[Di(gi(2363606465%15054592),15023137416237-493786)]](166163865%4747539,821308612%14666225,-265649+265649.5,286256+-286278)A[oi[Di(gi(211984697%3592359),581977+24754644061102)]]=N A[oi[Di(gi(168728763%2959508),569704+16244481666084)]]=oi[Di(gi(3677792493%15197332),732365+1174916339030)]..(tostring(M or 2520161380%14158210)..oi[Di(gi(-433092+469855),83223+28417078242969)])A[oi[Di(gi(-760249+799041),16256313864475-(-650358))]]=Color3[oi[Di(gi(534832016%7750630),3039872718807-(-437680))]](694916+-694661,266348518%3371497,42937+-42682)A[oi[Di(gi(4218794080%16807788),-102972+10074630448271)]]=i local c=Instance[oi[Di(gi(1017002-978588),-902122+1780471564071)]](oi[Di(gi(-352182-(-388701)),206668+21938952749212)])c[oi[Di(gi(1029715221%8172043),15556797664009-(-397635))]]=UDim[oi[Di(gi(1493135065%5924995),-786021+31412112340872)]](1278923295%10838333,162596054%2622517)c[oi[Di(gi(930857+-892161),22688470625416-(-1031357))]]=A local W=Instance[oi[Di(gi(335278650%2890026),4744528956824-951543)]](oi[Di(gi(824307-785940),535244+709609592446)])W[oi[Di(gi(1875564798%12672490),32789784251203-(-487521))]]=UDim2[oi[Di(gi(-8600-(-44029)),295866+9846156430894)]](1042981865%4614964,-45407-(-45332),565032498%4064982,242181-242163)W[oi[Di(gi(-847057+883769),-453275+30098413347162)]]=UDim2[oi[Di(gi(-211927-(-251411)),798853+30022248367639)]](1863679610%14335997,2531217593%15721848,2733035525%13076725,-801076+801088)W[oi[Di(gi(-244315+282962),470565+28749520438822)]]=-218907+218908 W[oi[Di(gi(-318026+357003),-756309+31467295785874)]]=L or oi[Di(gi(2578279689%11113106),680029+29666420413849)]W[oi[Di(gi(114073-76445),32676+16333923196434)]]=V W[oi[Di(gi(163605902%2303800),2512062860825-444808)]]=Enum[oi[Di(gi(-801664+839603),19366160171711-(-794747))]][oi[Di(gi(2643986420%11155901),28515164577900-(-4978))]]W[oi[Di(gi(-686564-(-722950)),3676481597266-(-874333))]]=926891-926878 W[oi[Di(gi(652396556%3091751),223180+34683251414858)]]=Enum[oi[Di(gi(887224+-849954),25756096365133-1037172)]][oi[Di(gi(-473133+510491),965267+33041303617927)]]W[oi[Di(gi(503232+-467104),33041503880652-(-439886))]]=i local v=Instance[oi[Di(gi(963606-925921),5594859910551-(-234646))]](oi[Di(gi(66719933%611755),-828640+22611577966081)])v[oi[Di(gi(-423768-(-460110)),14101614131599-(-319511))]]=UDim2[oi[Di(gi(888064-850998),-535770+6769777752362)]](457984+-457983,-446341-(-446266),-873374+873374,3899921321%15983284)v[oi[Di(gi(3390462861%13895183),464963+15844282893455)]]=UDim2[oi[Di(gi(3389304672%14422418),30357928098937-(-867007))]](314925272%9262508,613879665%3391600,10911-10911,592364+-592336)v[oi[Di(gi(-1009331-(-1045757)),356722+9809650016357)]]=300160+-300159 local h=p or oi[Di(gi(113076118%4037079),919598+25918912800503)]if string[oi[Di(gi(-387094-(-423242)),260227+32138399367666)]](h,oi[Di(gi(362329-324722),31748603580458-235114)])or string[oi[Di(gi(-285489+322827),164496+6291339512033)]](h,oi[Di(gi(-717352-(-755159)),28366139494503-416974)])or string[oi[Di(gi(-514292+553652),620582+19252702276319)]](h,oi[Di(gi(1231793410%15396968),11035868272545-574351)])then h=oi[Di(gi(1020907+-982370),-357398+29075749579001)]else h=oi[Di(gi(232115+-196648),-542442+16858116072852)]..h end if#h>975512+-975484 then h=string[oi[Di(gi(-948090-(-983874)),20882024771176-346221)]](h,406291+-406290,1337593531%15374638)..oi[Di(gi(829545+-792721),23989791020742-1010467)]end v[oi[Di(gi(10024+26357),-610513+11695993202199)]]=h v[oi[Di(gi(-432867+472067),14447173073593-(-155534))]]=Color3[oi[Di(gi(151987+-112657),20272713939208-1004584)]](865155+-864900,-854592-(-854847),-417175-(-417430))v[oi[Di(gi(-58078-(-96538)),6178040627393-(-969339))]]=Enum[oi[Di(gi(206216-168661),30781096596188-137951)]][oi[Di(gi(1025221-986566),22784775178301-(-172340))]]v[oi[Di(gi(10459709%254184),947966+25544201615224)]]=432264755%1743003 v[oi[Di(gi(2785489493%12718951),24111887950181-(-985718))]]=Enum[oi[Di(gi(859833+-823994),-944704+26461258766945)]][oi[Di(gi(999303-960151),-266953+25043082379350)]]v[oi[Di(gi(-232483-(-271470)),14683611688631-(-470014))]]=true v[oi[Di(gi(1119492498%13820414),24318189442149-(-874455))]]=i local e=Instance[oi[Di(gi(474811+-436980),22900214391679-63960)]](oi[Di(gi(208420+-172970),-274102+20278472577944)])e[oi[Di(gi(767137381%5080140),223172+11745395125657)]]=R e[oi[Di(gi(-771308+807019),536900+1817456153098)]]=-143660-(-143661)e[oi[Di(gi(560251-520699),27048249713126-192691)]]=i e:Play();(O:Create(i,TweenInfo[oi[Di(gi(656044+-616654),-955167+27589679662414)]](.4,Enum[oi[Di(gi(-572018+608614),32175385674259-18317)]][oi[Di(gi(394069-355663),-450531+1673528255214)]],Enum[oi[Di(gi(-276794+312893),18324220935507-613375)]][oi[Di(gi(624956-588477),29129413999447-804443)]]),{[oi[Di(gi(-529913-(-567815)),444488+33422130705539)]]=538785+-538785,[oi[Di(gi(3396299834%14390937),24615560284012-268966)]]=UDim2[oi[Di(gi(-199767-(-239159)),-202754+22311180370071)]](523190+-523190,-819029-(-819044),-618967+618968,111083+-111183)})):Play()task[oi[Di(gi(613241+-575237),17490461993807-52095)]](-21415-(-21419),function()if i and i[oi[Di(gi(-140560+179586),467055357398-(-250627))]]then local L=O:Create(i,TweenInfo[oi[Di(gi(2977670988%12104209),21011+16202557262693)]](747756365%4887296.5,Enum[oi[Di(gi(75454612%2154768),581691+34348576890431)]][oi[Di(gi(464680-427827),657496+21349079375485)]],Enum[oi[Di(gi(997197+-958429),372890+5007974832258)]][oi[Di(gi(254719949%1506996),10860197154958-(-820019))]]),{[oi[Di(gi(845197-808567),72813965161776%611882067838)]]=1228801089%6536176;[oi[Di(gi(736530-698820),-1002544+25280689142316)]]=UDim2[oi[Di(gi(953121+-914628),17038239767371-195661)]](2085757302%10376902,-312843-(-312543),994501465%7534102,439685+-439785)})L:Play()L[oi[Di(gi(-145444+182314),264523+31392977350607)]]:Connect(function()i:Destroy()end)end end)end local vi=oi[Di(gi(177310+-140521),-956428+12881092358010)]local hi=oi[Di(gi(469112-430832),7398069757774-(-271910))]local ei=oi[Di(gi(183923-147033),20320493841715-(-604099))]local Pi=oi[Di(gi(730321+-691500),2.9105934279871e+14%4157990806958)]local Xi=p:GenerateGUID(false)local Qi={}local Ui={}local Ri={[oi[Di(gi(-210628-(-248692)),-304073+32441152446155)]]=oi[Di(gi(-505774-(-543115)),35004106384149-(-236695))];[oi[Di(gi(500532679%3653263),28476167236929-(-198283))]]=oi[Di(gi(156755+-119525),20156993385268-(-995702))],[oi[Di(gi(-892237-(-928287)),-1015717+20098207835187)]]=oi[Di(gi(502940-464061),5037190298148-(-380677))],[oi[Di(gi(-818461+857937),83004+21974450987964)]]=oi[Di(gi(749616165%6752943),11962084418494-167420)]}local function yi()return Ri[v[oi[Di(gi(-706851+745410),-457609+32626869860066)]]]~=nil end local function di(L,p)return type(L)==oi[Di(gi(1347649262%5545726),18965465365987-744292)]and(tostring(L[oi[Di(gi(108822696%614610),443514+13635611612243)]]or oi[Di(gi(2040830454%12443857),945765+15766716673608)])==tostring(p or oi[Di(gi(-220426-(-258332)),960739+12910504750744)])and((L[oi[Di(gi(531271+-495127),11873370631941-(-468627))]]==oi[Di(gi(275070+-236344),5197904876301-(-652903))]or L[oi[Di(gi(-200994+236879),37312780699-(-1009270))]]==oi[Di(gi(899435-862502),-798798+29363833841079)])))end local function wi()local L=Qi[tostring(v[oi[Di(gi(166754680%1068710),-275304+5664961412533)]])]return di(L,Xi),L and L[oi[Di(gi(91623+-53315),-233008+16239871306682)]]end function addMessageToUI(L,p,i,E,q,A)if A then A=tostring(A)if t[A]then return false end t[A]=true end local c=Instance[oi[Di(gi(8050+28251),28528039345476-936288)]](oi[Di(gi(-340276+378128),852829+27014040317382)])c[oi[Di(gi(623007-586440),21247845637188-(-641634))]]=UDim2[oi[Di(gi(830253-792787),-435419+4203864714368)]](1234448419%10036166,1114617320%7687016,726083-726083,536324+-536324)c[oi[Di(gi(-854610+890767),217482+27625922109622)]]=Enum[oi[Di(gi(-81560-(-117912)),-850481+11344163180243)]][oi[Di(gi(944564+-908156),21242103887281-36622)]]c[oi[Di(gi(898710-861693),23834527058756-(-778262))]]=96817-96816 c[oi[Di(gi(961601+-924729),-592044+24225254323388)]]=true c[oi[Di(gi(-386516-(-422447)),-1026767+28640174923495)]]=41554+-41552 c[oi[Di(gi(-499805-(-537339)),493824+8970649700177)]]=VS local v=Instance[oi[Di(gi(87586-48156),-374504+28383231224456)]](oi[Di(gi(1292041194%10857191),875792+25896953057803)])v[oi[Di(gi(124167+-84809),8790384166362-(-543267))]]=UDim[oi[Di(gi(863952-826918),21675026983946-787613)]](1931158634%12222523,-10712+10747)v[oi[Di(gi(343200890%1466502),-556351+10869576765700)]]=c local h=Instance[oi[Di(gi(10009-(-26655)),28888591643321-114221)]](oi[Di(gi(2792481960%11351393),-634291+26712217509449)])h[oi[Di(gi(684441311%3082897),32844026781100-(-499218))]]=.3 h[oi[Di(gi(-687009-(-722770)),122500+5666303552458)]]=c;(O:Create(h,TweenInfo[oi[Di(gi(243776+-204352),148487+24154714023912)]](-689914+689914.25,Enum[oi[Di(gi(968336943%6247102),16625119566050-(-247131))]][oi[Di(gi(-839605-(-877241)),-98264+19301915828980)]],Enum[oi[Di(gi(-869640+905975),4737060268367-565426)]][oi[Di(gi(301961-265570),-274682+29535625799347)]]),{[oi[Di(gi(101204-64000),-443260+31175287274545)]]=2587382903%15309958})):Play()if i and not E then local L=Instance[oi[Di(gi(-348232+384407),9934964406298-(-825848))]](oi[Di(gi(26144586%607159),937390+29572938377244)])L[oi[Di(gi(753842+-718112),25354747137028-(-631322))]]=UDim2[oi[Di(gi(242026362%11523339),15599926281942-(-103818))]](200712+-200712,511510335%2956707,816497+-816497,302161059%9156395)L[oi[Di(gi(301900173%15093090),10628439345493-1046016)]]=UDim2[oi[Di(gi(860106+-822606),18698414813250-724543)]](-47222-(-47222),656586-656616,1410613375%11284907,314816+-314814)L[oi[Di(gi(368573054%13649466),7429594478136-(-972619))]]=N L[oi[Di(gi(191271+-154005),166843+31876284411456)]]=oi[Di(gi(-174694+210165),22902278190289-(-177367))]..(tostring(i)..oi[Di(gi(18305-(-18204)),35055518264710-470467)])L[oi[Di(gi(741568+-705282),-965897+8036075768743)]]=Color3[oi[Di(gi(699684+-661581),8960009941291-(-188193))]](-376406-(-376661),823136604%5599567,709984-709729)L[oi[Di(gi(873136+-834934),23705673316144-(-209902))]]=-892707+892709 L[oi[Di(gi(835013+-796445),653417+32261327880773)]]=c local E=Instance[oi[Di(gi(6143+31260),423874+2415811497122)]](oi[Di(gi(825045+-786693),230365+32676323489683)])E[oi[Di(gi(1139346180%15190771),25460188087044-791733)]]=UDim[oi[Di(gi(26001-(-9628)),28312766589366-734774)]](751443+-751442,-129572+129572)E[oi[Di(gi(-680711-(-716152)),-929483+6282337253944)]]=L local O=M:GetPlayerByUserId(i)if O then Ai(O,p)end end local e,P=(tostring(p)):match(oi[Di(gi(193710+-157000),11950841775127-388698)])local X=e~=nil local Q=string[oi[Di(gi(591019-553339),-1040599+3997971015708)]](p,oi[Di(gi(199419107%4984576),-90012+35170927959957)])~=nil or string[oi[Di(gi(3255410927%14468331),688539+3478685467832)]](p,oi[Di(gi(-377061-(-413266)),1657625388837-238626)])~=nil or string[oi[Di(gi(348474+-310187),429928+5652859009760)]](p,oi[Di(gi(717293-677947),27633399395057-(-950098))])~=nil ci(c,p,(not E)and i or nil,q or L)if E then v[oi[Di(gi(13959938%76087),18282744106024-(-857369))]]=UDim[oi[Di(gi(1173023874%15639828),24954775360432-173644)]](-723422+723422,232299223%7493523)c[oi[Di(gi(-633232+670412),1016849+32370459031248)]]=Color3[oi[Di(gi(95654155%7355133),12633997752574-(-646653))]](301246+-301201,2046822336%13291054,2092352721%9777349)c[oi[Di(gi(-825604-(-864564)),-68108+20945689980965)]]=270468.5-270468 local L=Instance[oi[Di(gi(3265072408%15474105),780660+7121052394367)]](oi[Di(gi(130203085%1942773),-132851+7022565741497)])L[oi[Di(gi(927219-889255),5.4468742711196e+14%11116070031658)]]=UDim[oi[Di(gi(-179352-(-214884)),-747933+22720980308721)]](2583459079%11380877,-602269+602275)L[oi[Di(gi(-873112-(-911621)),1048542+17651002859581)]]=c local M=Instance[oi[Di(gi(596706-558429),143943+29814479537140)]](oi[Di(gi(935411+-896784),30150576020737-992810)])M[oi[Di(gi(-708821-(-746789)),742950+14342915654640)]]=UDim2[oi[Di(gi(-112530-(-151664)),753831+17532385189693)]](-870381+870382,232572642%1685309,898546001%9559000,197720204%8987282)M[oi[Di(gi(572125+-536474),-680698+30021721397653)]]=Enum[oi[Di(gi(325395694%6922552),22378991350400-149963)]][oi[Di(gi(624253-585921),26492395512659-(-560349))]]M[oi[Di(gi(1085603253%13917504),18543021673052-(-464734))]]=-817951+817952 M[oi[Di(gi(953261697%7877876),19455946917431-(-728364))]]=48366-48353 M[oi[Di(gi(406680937%2074716),28908208957666-963661)]]=Enum[oi[Di(gi(-880039-(-918047)),5.6122458246579e+14%16034988491082)]][oi[Di(gi(-989330+1028579),9731762400485-(-435406))]]M[oi[Di(gi(940274-903494),22036602416706-656941)]]=Enum[oi[Di(gi(1480862969%12989692),826122+22317309267342)]][oi[Di(gi(-29185-(-64800)),21682604579121-356801)]]M[oi[Di(gi(624838989%11788688),26034572440809-705934)]]=true M[oi[Di(gi(951392745%8062349),351389+22303865506805)]]=true M[oi[Di(gi(1029944-990433),25161291119178-740486)]]=-830395-(-830397)M[oi[Di(gi(1357081921%6524258),879767+27692196005320)]]=c M[oi[Di(gi(2592837398%13504169),27956725137445-(-176821))]]=V table[oi[Di(gi(-64523-(-101882)),17610318306867-(-311765))]](Wk[oi[Di(gi(580120525%10358589),-820473+10790570580121)]],M)M[oi[Di(gi(897933558%4750784),95082+17727128300756)]]=oi[Di(gi(2659296800%12198431),312953+14796406248561)]..p else local E=Instance[oi[Di(gi(252031717%1319333),908684+23424567250191)]](oi[Di(gi(608485802%6613563),3488445364168-(-839312))])E[oi[Di(gi(619940143%2499615),548730+21917459204196)]]=UDim2[oi[Di(gi(-66953+104895),-711435+30447134478957)]](1390280431%13240766,-659487+659487,-525506-(-525506),-693230+693246)E[oi[Di(gi(-437577-(-475105)),-782333+14604512578189)]]=196025+-196024 E[oi[Di(gi(1039431-1003599),-657374+9454067865872)]]=-677895-(-677908)E[oi[Di(gi(851796-812309),12913765557886-(-28927))]]=Enum[oi[Di(gi(195349+-157750),-650225+9234620021949)]][oi[Di(gi(-232582-(-268102)),634330+4420269496880)]]E[oi[Di(gi(162573+-123739),984300+27256681000104)]]=Enum[oi[Di(gi(-247498+286489),-533897+26767005865529)]][oi[Di(gi(224742627%7748512),679729+34441990168437)]]E[oi[Di(gi(2554004507%12898833),-344229+14451301423854)]]=true E[oi[Di(gi(716113772%5869493),18075028908481-(-390943))]]=734801069%8074737 E[oi[Di(gi(287134-247764),-666987+17800641564108)]]=c local O=Mk(i,L)local A=q if((not A or A==oi[Di(gi(166750-128844),868379+33907247857042)]))and i then local L=M:GetPlayerByUserId(tonumber(i)or i)if L then A=L[oi[Di(gi(2039620088%9228887),935243+11798864269355)]]end end local v=A and Ri[A]if v then task[oi[Di(gi(-200342-(-237945)),424904+33835614241219)]](function()while E and E[oi[Di(gi(-143603-(-182405)),-641990+8454640098086)]]do local p=(Color3[oi[Di(gi(-72068+110023),33835467015035-50672)]](((tick()%(392124259%13521526)))/(451792+-451787),.85,-1045289+1045290)):ToHex()E[oi[Di(gi(-580565-(-618851)),922364+20968551732008)]]=oi[Di(gi(1747664730%9986437),-10816+30137243689233)]..(p..(oi[Di(gi(402743+-364917),24685665609636-(-984387))]..(v..(oi[Di(gi(-380300-(-416876)),8088046970618-546884)]..(O..(oi[Di(gi(798709-759581),20114160950996-(-1017282))]..(L..oi[Di(gi(1018505+-979951),17193490421248-(-952646))])))))))task[oi[Di(gi(-103222-(-142470)),860400352494-719710)]](.08)end end)else E[oi[Di(gi(366023078%6654315),778900+2540107702794)]]=oi[Di(gi(-397519-(-435779)),303438+27984060830105)]..(O..(oi[Di(gi(1738241544%9820364),18587527062429-(-966194))]..(L..oi[Di(gi(-22117-(-61279)),-58562+17336515118154)])))end if X then local L=Instance[oi[Di(gi(-745241+782891),-569480+16224257756683)]](oi[Di(gi(-373580-(-411909)),306350+22075973925753)])L[oi[Di(gi(695178-659492),4069603727080-1019777)]]=oi[Di(gi(-229189-(-266729)),11487018050111-(-815782))]L[oi[Di(gi(-504508+542404),1496113672254-(-266874))]]=UDim2[oi[Di(gi(962657965%3897247),-811796+13523670727597)]](-751578+751578,156431+-156211,-718826-(-718826),-513318-(-513356))L[oi[Di(gi(505923-466876),730392+24400783722314)]]=UDim2[oi[Di(gi(95990388%841690),796350+10730732514502)]](182126+-182126,679235-679235,-495900-(-495900),-740654+740674)L[oi[Di(gi(-389470+428780),-977061+17943941040456)]]=Color3[oi[Di(gi(1326425897%5573060),16473093787544-(-544350))]](112831994%581608,171491-171457,546011+-545957)L[oi[Di(gi(-400748+438036),14220+2313366523049)]]=-365605-(-365605)L[oi[Di(gi(-501076-(-539721)),17201559531086-724740)]]=oi[Di(gi(-356711-(-392759)),-938518+30924396350038)]..P L[oi[Di(gi(1055947-1019741),20388396609256-756178)]]=Color3[oi[Di(gi(573423110%8432165),35002200032128-328661)]](-239110+239365,179189-178934,-356131+356386)L[oi[Di(gi(505722699%10993186),167879+29647271880230)]]=Enum[oi[Di(gi(739937-703796),32187260453088-(-604588))]][oi[Di(gi(993527000%5428906),33653441642032-(-622343))]]L[oi[Di(gi(1070232-1033071),-860392+2917540259382)]]=746313032%6604540 L[oi[Di(gi(-540484-(-578034)),231420+30838355685404)]]=281565+-281562 L[oi[Di(gi(165103936%5324740),221961+19437622607954)]]=c;(Instance[oi[Di(gi(40300253%327331),276605+33054782817187)]](oi[Di(gi(-948049-(-986898)),-990286+20339651395917)],L))[oi[Di(gi(-223720-(-259531)),-214248+27525669467897)]]=UDim[oi[Di(gi(-992175-(-1030425)),-462687+17984573419541)]](317744+-317744,817628793%14097048)local p=false local M=nil L[oi[Di(gi(-362711+399100),2348770224091-549782)]]:Connect(function()if p then if M then M:Stop()M:Destroy()M=nil end p=false L[oi[Di(gi(409840-374397),174590+28386068711844)]]=oi[Di(gi(285890-247419),20524681969529-530980)]..P return end local i=Instance[oi[Di(gi(76920-40937),30332829829881-(-994355))]](oi[Di(gi(227958109%6511998),11789224091005-(-718836))])i[oi[Di(gi(-141266+178786),2676823679249-(-713677))]]=oi[Di(gi(709546+-672500),-648208+11372716554431)]i[oi[Di(gi(118351+-81895),33865199735698-693753)]]=oi[Di(gi(1723098079%11965700),6746426992638-(-107591))]..e i[oi[Di(gi(-908086+945652),443315+22859734328801)]]=.8 i[oi[Di(gi(169950+-134506),-537785+176941413643)]]=W M=i p=true L[oi[Di(gi(-966720-(-1004020)),326299+20270096706116)]]=oi[Di(gi(664726104%13033139),154308+12076146965299)]..P local E=pcall(function()i:Play()end)if not E then p=false L[oi[Di(gi(415935+-378076),-348148+10907674551243)]]=oi[Di(gi(602897833%4129173),920067+3029664070527)]i:Destroy()M=nil return end i[oi[Di(gi(197326+-161476),-830990+28549242282492)]]:Connect(function()p=false L[oi[Di(gi(-298672+337979),13221040200153-(-540211))]]=oi[Di(gi(231561959%15434945),436398+20231223360542)]..P if M==i then M=nil end i:Destroy()end)end)local i=Instance[oi[Di(gi(223482-184601),-86228+24289264860418)]](oi[Di(gi(3646148565%15991709),33609437439511-846069)])i[oi[Di(gi(438452-400198),570941+20049050840635)]]=UDim2[oi[Di(gi(2236981476%11962268),18752164699389-(-17695))]](2140981041%12164665,861040+-861040,-171815-(-171815),665763-665701)i[oi[Di(gi(-450204-(-488450)),30612326564857-1018955)]]=-999820+999821 i[oi[Di(gi(1052677258%5398153),18518121981659-410924)]]=c elseif Q then local L=Instance[oi[Di(gi(680721-644294),-12064+21669704128138)]](oi[Di(gi(160297011%11447095),26266310203214-845703)])L[oi[Di(gi(791994-753866),570546+2771371724888)]]=UDim2[oi[Di(gi(1414623699%10250620),724360+19540114380291)]](-360603+360603,525495-525385,-729889-(-729889),298980-298870)L[oi[Di(gi(-289510-(-327272)),11421588558795-900869)]]=UDim2[oi[Di(gi(-605771-(-642673)),30297041850044-300960)]](311718+-311718,2590886568%15063294,78350034%3730954,986248+-986228)L[oi[Di(gi(253126858%14060553),2340317002477-1046188)]]=N L[oi[Di(gi(-173241-(-212773)),1036979+13770356311641)]]=p L[oi[Di(gi(-703579+742148),23498737767362-(-562940))]]=Color3[oi[Di(gi(372274569%10635296),711805+22864996699418)]](117876555%1964605,375150470%10139195,610099+-609844)L[oi[Di(gi(701710983%2960652),8918815625202-(-442439))]]=Enum[oi[Di(gi(256488+-217487),103590201601-(-833327))]][oi[Di(gi(-430133-(-466119)),-369130+25541822173279)]]L[oi[Di(gi(154854-118420),20291531247739-(-726125))]]=218428+-218426 L[oi[Di(gi(-533901+571132),33968790046770-(-46487))]]=c local M=Instance[oi[Di(gi(-193564+230575),32288248512793-(-407970))]](oi[Di(gi(312574-275861),-986043+7966895643192)])M[oi[Di(gi(670925+-635238),34145730698670-(-270446))]]=UDim[oi[Di(gi(479367413%5639156),17373973481707-(-366255))]](-56219-(-56219),-214769+214777)M[oi[Di(gi(553894-518059),20043041666913-(-109844))]]=L local i=Instance[oi[Di(gi(65107+-29189),9869032279969-(-787026))]](oi[Di(gi(946080+-908268),20403638002498-(-836059))])i[oi[Di(gi(-930322+966850),13407910278333-(-861094))]]=UDim2[oi[Di(gi(814955+-778282),23090073911714-87970)]](11774-11773,83551818%1989329,707239047%8952393,56177+-56042)i[oi[Di(gi(-253476+291370),5450490066405-(-463877))]]=74133-74132 i[oi[Di(gi(-620878+660406),-856018+2512804664420)]]=c else local L=Instance[oi[Di(gi(126033661%5999736),21515137403632-(-908338))]](oi[Di(gi(3585080486%15519672),-233093+25499542174951)])L[oi[Di(gi(95962013%1998414),721927+21264967803559)]]=UDim2[oi[Di(gi(1074527-1038660),16943092145187-376146)]](-824554-(-824555),-869223+869223,-242388+242388,2451822408%14594181)L[oi[Di(gi(552333-516291),8833290924040-(-499721))]]=UDim2[oi[Di(gi(1973563712%15065089),7750300818634-282289)]](-184657+184657,500459800%10009196,971353-971353,-501848+501868)L[oi[Di(gi(226240+-189067),8025028750130-(-271206))]]=Enum[oi[Di(gi(931789+-894879),11604662703564-(-1015631))]][oi[Di(gi(1389469708%14940144),74685+27290415582695)]]L[oi[Di(gi(477974+-438886),-959854+19446617655501)]]=660068-660067 L[oi[Di(gi(1034020+-998620),-84569+6717333264017)]]=564568+-564555 L[oi[Di(gi(2925407579%11940288),-887095+29630732500764)]]=Enum[oi[Di(gi(-904523+940796),274855+33216973769412)]][oi[Di(gi(480318-444765),-875729+30216072385479)]]L[oi[Di(gi(-702760+741214),-885329+17311357805006)]]=Color3[oi[Di(gi(919332+-881124),6951418226764-220071)]](461404-461149,632226-631971,-706093+706348)L[oi[Di(gi(-281955+319011),267426+30319662293636)]]=Enum[oi[Di(gi(323210+-284815),7668807406751-771756)]][oi[Di(gi(423200794%1977404),-249355+27242950229912)]]L[oi[Di(gi(-900982+939691),-983891+29104081532995)]]=true L[oi[Di(gi(374341-337903),604583+4772682845959)]]=p L[oi[Di(gi(-43774+83167),25472150705-(-381786))]]=891847287%3640193 L[oi[Di(gi(76130529%8454651),28065438550480-(-862524))]]=c local M=Instance[oi[Di(gi(171554-135234),22146657812207-513703)]](oi[Di(gi(128648+-92383),-366155+20068514691788)])M[oi[Di(gi(455211+-417295),2.6676010868752e+14%2750104253087)]]=UDim2[oi[Di(gi(8711020%37556),7365924181522-149676)]](4792729%798788,1971633048%8535208,243762+-243762,658852726%3600288)M[oi[Di(gi(800934+-761792),33476426406873-941813)]]=Enum[oi[Di(gi(669916+-633725),25840174307600-92688)]][oi[Di(gi(739584-700477),12816414288475-(-273653))]]M[oi[Di(gi(272592-233277),-127273+804857295519)]]=723472681%5167662 M[oi[Di(gi(60524+-21147),12170941344800-923133)]]=c end end return true end;(mS:GetPropertyChangedSignal(oi[Di(gi(1968603056%10415687),561225+3131583853929)])):Connect(function()VS[oi[Di(gi(-969967+1006666),-339136+22069826032869)]]=UDim2[oi[Di(gi(-114158-(-150773)),29114031890662-(-300047))]](-798937-(-798937),4109140%20965,-224231-(-224231),mS[oi[Di(gi(603931-568051),-252605+11964876091520)]][oi[Di(gi(335089+-299160),29820127171051-940973)]]+347745241%2501764);(O:Create(VS,TweenInfo[oi[Di(gi(536527+-498200),1954689341897-218683)]](.18,Enum[oi[Di(gi(-1005703-(-1043177)),-880853+23569540438964)]][oi[Di(gi(821306873%3393683),-311875+21926170094117)]],Enum[oi[Di(gi(-403740-(-439418)),-615083+21401306433944)]][oi[Di(gi(69136900%670878),30286872280667-(-456892))]]),{[oi[Di(gi(-988336+1024355),-185400+16372529492480)]]=Vector2[oi[Di(gi(847238-808884),19433907229319-(-528594))]](542006-542006,math[oi[Di(gi(-408568-(-446838)),25318572724299-565822)]](-874558+874558,(mS[oi[Di(gi(549733521%3714156),33683886453431-226674)]][oi[Di(gi(328809-291404),-292811+26385326057417)]]-VS[oi[Di(gi(-16620+53604),20453862572137-(-42187))]][oi[Di(gi(100177-61831),6168319877618-(-878918))]])+137769417%3826927))})):Play()end)local Si=false local Hi=891077899%10012111 local ti=-486129-(-486131)local Vi=2128219715%8904685 local function mi(L)local p=104332-104332 for L in L:gmatch(oi[Di(gi(612108656%9135370),-512140+18443904152088)])do p=p+(259909+-259908)end return p end JS=function(L)if type(L)~=oi[Di(gi(3524669152%13876502),14373571626815-568602)]then return end L=(L:gsub(oi[Di(gi(430953930%9168435),10941003214466-(-992612))],oi[Di(gi(306980+-269074),18469375302338-(-886486))])):gsub(oi[Di(gi(-488533-(-526196)),-622370+7254638988372)],oi[Di(gi(282625932%14873054),33087662242136-736553)])if L==oi[Di(gi(963469-925563),190565+3353518218676)]then return end local M,i=wi()if M then addMessageToUI(nil,i==oi[Di(gi(740297504%11566543),10004739071656-314486)]and oi[Di(gi(-738488-(-774554)),272982+5269213159231)]or oi[Di(gi(888360125%7341522),621099+1645571147987)],nil,true)return end local E=L:match(oi[Di(gi(-936958-(-975074)),660541155876-289009)])or L:match(oi[Di(gi(283652898%9779778),18085627620529-(-390196))])local O=L:match(oi[Di(gi(902887504%4160603),-729422+2450429666755)])~=nil if not E and(not O and string[oi[Di(gi(334651616%2593902),12831480642214-(-662705))]](L)~=oi[Di(gi(296998485%2855411),21217212662621-236741)])then local p=mi(L)if p>Hi then addMessageToUI(nil,oi[Di(gi(429473376%5237035),535598+24520254095468)],nil,true)return end end if Si then return end local q=os[oi[Di(gi(-964731-(-1002753)),-255585+6761141645997)]]()if q<Vi then local L=math[oi[Di(gi(659853-621298),-868676+33182089133471)]](13316241%54352,math[oi[Di(gi(554640+-516116),-391581+19156009147509)]](Vi-q))addMessageToUI(nil,oi[Di(gi(140881774%3061859),8715831185540-671914)]..(tostring(L)..oi[Di(gi(577557-541597),772716+21567254944975)]),nil,true)return end Si=true Vi=q+ti if string[oi[Di(gi(233212+-194338),5897807001544-552206)]](L)==oi[Di(gi(1049771-1013147),30117135350462-(-982026))]then aS[oi[Di(gi(9469-(-28521)),-134144+16669756500562)]]=oi[Di(gi(880614+-842708),-283726+22270336040144)]Si=false if setclipboard then pcall(function()setclipboard(oi[Di(gi(727727-690186),450302+14366671534884)])end)end addMessageToUI(nil,oi[Di(gi(2901402951%14802875),6803956080232-(-339448))],nil,true)return end aS[oi[Di(gi(140536225%4532190),-152511+20769850030470)]]=oi[Di(gi(208798-170892),5567625360580-(-283996))]local A=oi[Di(gi(-699127-(-734535)),29947+27257819004057)]..(tostring(v[oi[Di(gi(2216536170%12178567),26938170623954-(-26926))]])..(oi[Di(gi(1141925826%5335925),24011528672788-(-628121))]..p:GenerateGUID(false)))addMessageToUI(v[oi[Di(gi(-119040-(-157681)),-230915+6447018217917)]],L,v[oi[Di(gi(319380+-280670),660915+2694802091827)]],false,v[oi[Di(gi(277989-241998),7296534406016-1021499)]],A)local c=p:JSONEncode({[oi[Di(gi(-717140+755489),13701655513713-(-839291))]]=v[oi[Di(gi(643013-604891),598092524110-354616)]];[oi[Di(gi(-809094-(-848220)),767977+10650051025782)]]=L,[oi[Di(gi(-414933-(-452351)),23706395502958-376399)]]=os[oi[Di(gi(2132336914%12845187),5867306489270-887562)]]();[oi[Di(gi(-361651+397355),-208616+12295623771461)]]=v[oi[Di(gi(-6487-(-45170)),143640+24366935849786)]];[oi[Di(gi(768131000%5689569),761344+23952932851089)]]=v[oi[Di(gi(981813-942399),14746052543256-43078)]],[oi[Di(gi(998691+-960408),2014045844393-651264)]]=Xi})Si=false task[oi[Di(gi(828-(-35275)),-697955+9985774631052)]](function()local L,p=pcall(function()local L=string[oi[Di(gi(151522-114478),4081935836381-810353)]](vi,oi[Di(gi(1083242-1047086),-760362+8775187360288)],oi[Di(gi(-147101-(-185517)),170832+7983489921845)]..(A..oi[Di(gi(538432+-500096),23237943948938-166981)]))local p=vk({[oi[Di(gi(1452116159%10522319),-1016712+17491018130264)]]=L,[oi[Di(gi(-878431-(-914599)),-669448+29550746496200)]]=oi[Di(gi(318796177%2529816),87407251233455%29135750501080)],[oi[Di(gi(5167-(-30889)),-181768+12423781538977)]]={[oi[Di(gi(495027125%10312310),-67969+11036130155924)]]=oi[Di(gi(-338178-(-377229)),-378020+16221714260517)]};[oi[Di(gi(335862+-299464),26790454157144-814749)]]=c})if p and(p[oi[Di(gi(905083625%4436496),17840085573922-(-933713))]]and p[oi[Di(gi(958726+-921504),130141+1807191541484)]]>=-69564+69964)then error(oi[Di(gi(203702930%1013256),32358078869888-(-133467))]..tostring(p[oi[Di(gi(208292+-170367),948436+9913532487988)]]))end end)if not L then warn(oi[Di(gi(1010905+-973473),-642397+28745362964902)]..tostring(p))t[A]=nil end end)end function buildLeaderboard()for L,p in ipairs(HS:GetChildren())do if p:IsA(oi[Di(gi(1434929044%8696317),344155+21185235854894)])or p:IsA(oi[Di(gi(-130240+169415),16360552222594-799168)])or p:IsA(oi[Di(gi(-683917+722577),31440164607113-(-468135))])then p:Destroy()end end local function L(L,p,M,i,E,O)local q=Instance[oi[Di(gi(-663524-(-702896)),28481768918763-(-664803))]](oi[Di(gi(1085582565%7384651),-471950+30062208248380)])q[oi[Di(gi(381046256%15875415),32038257771134-526392)]]=oi[Di(gi(456864+-419790),605047+3947448667063)]..tostring(M)q[oi[Di(gi(-170022+206918),18584230858628-60855)]]=UDim2[oi[Di(gi(-639189+678158),-1031931+2721191789550)]](E or 1118019727%4639086,10007348%384898,282515766%7243994,327292096%7438455)q[oi[Di(gi(-575119+614476),16243072168985-(-665970))]]=UDim2[oi[Di(gi(176063-140566),7766793857947-(-844421))]](O or 750578-750578,1114916904%12118662,-366020-(-366020),961934-961934)q[oi[Di(gi(340202-301645),26674125045237-675184)]]=N q[oi[Di(gi(410892887%1850705),321537+30989125013597)]]=M q[oi[Di(gi(-899381-(-936867)),-643391+9780840538889)]]=-658831+658834 q[oi[Di(gi(1036448-1000680),1475526718656-504337)]]=i or HS local A=Instance[oi[Di(gi(330144928%2292427),-355524+35071060716687)]](oi[Di(gi(624631844%6863652),-104518+18556026599942)])A[oi[Di(gi(393266527%1548151),492539+9459015814457)]]=UDim[oi[Di(gi(666249+-629114),786327+23124631251577)]](75898990%15179798,544350-544341)A[oi[Di(gi(680442+-643027),1014450+862670505695)]]=q local c=Instance[oi[Di(gi(632934587%5318459),3825389937579-(-90954))]](oi[Di(gi(693517-655255),-279919+17076010460286)])c[oi[Di(gi(-739853+778197),13286453581502-704148)]]=313001554%5131173 c[oi[Di(gi(897704577%11508537),986299+14861519130189)]]=V c[oi[Di(gi(54281+-15034),934332+33297723128533)]]=.35 c[oi[Di(gi(991867+-955714),281111+4892533833423)]]=q local W=Instance[oi[Di(gi(2746683971%15968883),32701605660713-(-963410))]](oi[Di(gi(407508069%1997411),-979331+35104916713822)])W[oi[Di(gi(1893021509%9417823),2066240554521-(-458153))]]=UDim2[oi[Di(gi(15441+21641),612588+7430767342744)]](-853927+853928,-190984+190964,-589204-(-589204),523311+-523286)W[oi[Di(gi(-341742+378602),-394991+28665906346771)]]=UDim2[oi[Di(gi(166843+-130082),-161871+23251477373594)]](-742544+742544,2334749482%16213538,138088+-138088,789837+-789830)W[oi[Di(gi(57184581%7143477),23791319200281-(-178477))]]=-890242-(-890243)W[oi[Di(gi(593274-555313),24921699733491-795294)]]=L W[oi[Di(gi(-3847-(-41842)),877804+16548873812270)]]=V W[oi[Di(gi(902216+-864739),18669156042162-975805)]]=Enum[oi[Di(gi(2194348120%8812500),-201718+21775584279442)]][oi[Di(gi(922794+-885965),20496324024865-62681)]]W[oi[Di(gi(1842578690%12202268),2069013707995-(-50920))]]=221546+-221533 W[oi[Di(gi(-507676+544223),24496774005249-(-830094))]]=Enum[oi[Di(gi(1119481894%6018510),-650189+1555025342113)]][oi[Di(gi(2936482790%15536738),9835808549147-87863)]]W[oi[Di(gi(-542246+578478),15986527827594-711030)]]=14184+-14180 W[oi[Di(gi(-516792-(-552838)),-661928+32544150688986)]]=q local v=Instance[oi[Di(gi(-698566+737202),-619479+19616648992645)]](oi[Di(gi(-581391-(-618349)),745096+17462052585787)])v[oi[Di(gi(2065948780%8330294),32430838081429-(-201576))]]=UDim2[oi[Di(gi(694499+-658836),2988302013108-(-750267))]](1112495947%15033729,764694+-764714,-923923+923923,946815-946781)v[oi[Di(gi(-655909-(-694386)),26921068679876-(-958004))]]=UDim2[oi[Di(gi(1292256617%10095447),20371099191560-959482)]](-357809+357809,-58031+58041,868406+-868406,561739-561705)v[oi[Di(gi(-952148+987624),-937372+3850975220893)]]=-348163-(-348164)v[oi[Di(gi(2218884069%11378693),30746459195503-(-487294))]]=p v[oi[Di(gi(1537977585%10462167),52726+2262736254503)]]=Color3[oi[Di(gi(-246784-(-285947)),-510991+17137427671867)]](-701959-(-702194),30123072%493817,296490+-296250)v[oi[Di(gi(330714271%9725788),10423608178523-484454)]]=Enum[oi[Di(gi(-668603+705788),95902681371331%376088949238)]][oi[Di(gi(-322588+358677),22029960738141-(-553653))]]v[oi[Di(gi(137552+-101008),7940841431800-(-797561))]]=-416458-(-416469)v[oi[Di(gi(445479-406006),296631237852-(-672686))]]=true v[oi[Di(gi(54278482%4172523),24096203053577-749109)]]=Enum[oi[Di(gi(993924+-958383),15371610387259-202566)]][oi[Di(gi(824046-787356),227231+28962537635087)]]v[oi[Di(gi(834215+-797209),12163307804218-376859)]]=Enum[oi[Di(gi(250982+-212932),-480928+3978557955548)]][oi[Di(gi(-726651+762498),18699864770935-75636)]]v[oi[Di(gi(657270-619339),28712181429876-(-687558))]]=-458580+458584 v[oi[Di(gi(1026691+-987636),22647712644783-103805)]]=q end local M=Instance[oi[Di(gi(97183511%741560),5291075706693-(-977498))]](oi[Di(gi(51432574%7342279),-427913+14024134418699)])M[oi[Di(gi(-956540-(-995035)),24716727053488-753595)]]=oi[Di(gi(63729-25528),-125684+29787851645219)]M[oi[Di(gi(530878980%2249327),15579159583058-900348)]]=UDim2[oi[Di(gi(-133574-(-172741)),34552535738690-961129)]](-962283-(-962284),3112850295%14752845,110140620%7342708,759295-759213)M[oi[Di(gi(23854285%11907719),10590005743956-(-786927))]]=N M[oi[Di(gi(960891105%5138265),12938936886898-265961)]]=1335220992%10431414 M[oi[Di(gi(1955412717%12780238),18984811055298-9786)]]=oi[Di(gi(921417+-883511),28052059727508-(-134258))]M[oi[Di(gi(-260566-(-300010)),153864+10185402644862)]]=370647-370644 M[oi[Di(gi(-512834-(-551490)),21973112867573-(-941315))]]=HS local i=Instance[oi[Di(gi(1810803378%7838817),422484+19788756988330)]](oi[Di(gi(964231+-926531),30556501332719-301915)])i[oi[Di(gi(-750194-(-788807)),426535+25824087682258)]]=UDim[oi[Di(gi(257465231%14301486),15350845781365-792969)]](317547804%5991468,859185+-859176)i[oi[Di(gi(3700250625%16667626),55727+32819237282307)]]=M local E=Instance[oi[Di(gi(-409681-(-446114)),413468+7777142750985)]](oi[Di(gi(-37320+74468),25774451683515-(-998951))])E[oi[Di(gi(140539+-101613),373900+33195325245397)]]=656149+-656147.5 E[oi[Di(gi(104295519%5487271),-175371+29807104631619)]]=V E[oi[Di(gi(42136793%8419775),33715294228075-(-683752))]]=M local O=Instance[oi[Di(gi(332022251%14434040),33491958185476-655641)]](oi[Di(gi(1029892947%13550739),-369469+18718935041353)])O[oi[Di(gi(386759+-349865),13902532860373-(-147316))]]=UDim2[oi[Di(gi(-898111+937013),27270123328856-41918)]](2219497545%16200712,962153-962173,176466-176466,923813+-923788)O[oi[Di(gi(-1007268+1042825),30882242456785-357541)]]=UDim2[oi[Di(gi(972643-934566),17881091007541-525231)]](-931637+931637,-925155+925165,565417-565417,-820392-(-820399))O[oi[Di(gi(-500636-(-536808)),10785616711146-817740)]]=1755685669%7908494 O[oi[Di(gi(-325130+362007),669769+24410051441693)]]=oi[Di(gi(888645225%3583103),5344431334686-416614)]O[oi[Di(gi(867420+-828155),16076692063525-(-514073))]]=V O[oi[Di(gi(665736+-628203),62312+3249813934721)]]=Enum[oi[Di(gi(825613+-787898),-180988+30061157398954)]][oi[Di(gi(549139-512435),-500671+10680172492588)]]O[oi[Di(gi(981849-944425),18828971820375-(-875752))]]=515996701%10749931 O[oi[Di(gi(-23323-(-58831)),5.0618454166754e+15%29429333899328)]]=Enum[oi[Di(gi(-450573-(-487358)),-710027+21270179249211)]][oi[Di(gi(-217803-(-257336)),595512+31767908721553)]]O[oi[Di(gi(-402693-(-441362)),-853812+13229759684420)]]=681069-681065 O[oi[Di(gi(1029252-993642),14137865297221-(-998514))]]=M local q=Instance[oi[Di(gi(334194+-295093),6768940590241-579665)]](oi[Di(gi(-596869-(-634908)),277708465980%18514851094)])q[oi[Di(gi(-846461+883044),-258702+33926623965252)]]=UDim2[oi[Di(gi(-134901+173339),2141069328824-376275)]](214276266%4372985,642268-642288,1793875482%14237107,1239363238%9682525)q[oi[Di(gi(364688+-328487),25842587888952-(-770505))]]=UDim2[oi[Di(gi(1200546600%14640364),14093097252268-662538)]](441530284%1787572,-108975+108985,-296673+296673,774178043%3704201)q[oi[Di(gi(740253-701960),34960305635014-(-655569))]]=219810-219809 q[oi[Di(gi(-284991+323591),33619732489609-665698)]]=oi[Di(gi(2002307562%14301936),-933245+4683178116609)]q[oi[Di(gi(-740451-(-779112)),-786784+32971260591449)]]=Color3[oi[Di(gi(804374+-767001),-243144+28242464434471)]](701805819%3942728,-682682-(-682917),789028-788788)q[oi[Di(gi(1353422008%13399833),631893+3214099358083)]]=Enum[oi[Di(gi(-232226-(-269789)),362283+31278844867002)]][oi[Di(gi(-875226+913854),11777027500420-742424)]]q[oi[Di(gi(-562349+600118),363245+17116632634421)]]=1029159219%8505448 q[oi[Di(gi(-464209-(-500741)),23364596260641-(-166750))]]=true q[oi[Di(gi(654340+-617524),566789+7474896185235)]]=Enum[oi[Di(gi(561381-523443),34997723147053-(-332924))]][oi[Di(gi(174596619%964411),34150211295785-(-1025013))]]q[oi[Di(gi(1758537348%12211792),31884949670794-807307)]]=14652753%14652749 q[oi[Di(gi(395173+-355847),5157781250338-(-1042495))]]=M M[oi[Di(gi(474736-437618),1005746+15042531787434)]]:Connect(function()if setclipboard then pcall(function()setclipboard(oi[Di(gi(159108+-122938),809335+35134762067569)])end)end end)L(oi[Di(gi(1570038542%7696081),-1022002+34568443970)],oi[Di(gi(70412-34899),332017+25722704453081)],970073+-970072)L(oi[Di(gi(-2033-(-39737)),-845737+18779364313553)],oi[Di(gi(2866050238%14927155),29463886682288-(-629992))],1738788612%9151519)L(oi[Di(gi(464641+-427355),11808510183719-(-1035347))],oi[Di(gi(599199217%4993025),508964+15362900170701)],741921+-741918)if yi()then local L=Instance[oi[Di(gi(-349427+386888),718892+7509273335164)]](oi[Di(gi(-267767-(-306498)),25946376994365-(-536821))])L[oi[Di(gi(2652419428%11144460),-636659+22131841326900)]]=oi[Di(gi(3249933804%12947794),7527774382174-(-222547))]L[oi[Di(gi(80429-41528),328139+24688628804381)]]=UDim2[oi[Di(gi(657743102%2786894),644496+24272908998294)]](153086+-153085,2899446992%13939649,-350237-(-350237),185967+-185937)L[oi[Di(gi(2152846588%16688430),-74435+33370363338614)]]=-741472+741473 L[oi[Di(gi(60631787%1009893),3597353689572-56153)]]=oi[Di(gi(1877786174%9204649),887079+24048842957463)]L[oi[Di(gi(760710+-723468),31805723802164-819290)]]=V L[oi[Di(gi(-476532+514272),8280531659894-843111)]]=Enum[oi[Di(gi(848876-813046),21835730613460-(-930532))]][oi[Di(gi(-1030163+1067973),-523042+24863815592028)]]L[oi[Di(gi(274508293%1633753),380389+11494630426371)]]=2362748269%16407974 L[oi[Di(gi(-785633+823668),17930205428967-744522)]]=Enum[oi[Di(gi(467580+-428571),1456469766220-44454)]][oi[Di(gi(-458866-(-496371)),28611263305958-(-514853))]]L[oi[Di(gi(338772309%16130179),6110428290076-(-716545))]]=-435525+435529 L[oi[Di(gi(580710+-544307),-870724+8931367344514)]]=-123616-(-123620)L[oi[Di(gi(-184596-(-221378)),-748079+28424615943651)]]=HS local function M(L,M)if not L or not yi()or Ri[L[oi[Di(gi(1629292070%10718790),-684502+5076269906705)]]]then return end task[oi[Di(gi(-432368+468034),5631942947697-(-300749))]](function()local i,E=pcall(function()local i=string[oi[Di(gi(497604+-458137),33582397079714-(-425076))]](Pi,oi[Di(gi(234996024%2373329),633194+20118801382190)],oi[Di(gi(-1007163-(-1046306)),-194943+5582334215078)]..(tostring(L[oi[Di(gi(-125894-(-161339)),33616964554380-(-372378))]])..oi[Di(gi(-33515+70866),-582256+10657135277522)]))local E=vk({[oi[Di(gi(1206989986%5388185),961079+24361696526873)]]=i;[oi[Di(gi(75427926%414224),27896480823201-689379)]]=oi[Di(gi(489174-452636),715834+22465645214883)]})if not E or E[oi[Di(gi(888408-852571),-211010+4540226273412)]]~=-79523-(-79723)or not E[oi[Di(gi(228681-189133),15269+221382067394)]]or E[oi[Di(gi(-538757-(-574729)),7153+13227651349534)]]==oi[Di(gi(2282841418%12612186),-59478+26672066812122)]then error(oi[Di(gi(387221-350022),7749156236020-(-451364))])end local O=p:JSONDecode(E[oi[Di(gi(196217067%2547814),2731907361366-(-1022626))]])if type(O)~=oi[Di(gi(495584048%6435666),15760604449760-143157)]or not O[oi[Di(gi(1164070333%15316202),5935147049565-(-796782))]]then error(oi[Di(gi(-538634-(-575490)),6329262308129-290718)])end local q={[oi[Di(gi(336045-298592),4625076873188-827259)]]=M,[oi[Di(gi(848980+-810052),48969+2556498691421)]]=tostring(O[oi[Di(gi(-872313-(-910693)),14609792657151-(-177044))]]),[oi[Di(gi(-637402-(-674434)),-314355+26460807904276)]]=L[oi[Di(gi(852875+-816979),-890729+27420314700105)]];[oi[Di(gi(380274+-342264),26104424328748-671409)]]=L[oi[Di(gi(-254315+290625),9206641215494-1046343)]],[oi[Di(gi(-164674+201858),861370+28876782686156)]]=v[oi[Di(gi(611137755%11110893),19531315542650-169716)]];[oi[Di(gi(1010727+-971318),15317069354787-179015)]]=os[oi[Di(gi(-768751-(-804362)),4.5653828727692e+14%2623783291103)]]()}local A=string[oi[Di(gi(1041956136%9220527),12771558611657-148366)]](ei,oi[Di(gi(806865-768082),20393337702670-(-695306))],oi[Di(gi(38503715%9616807),99068681355864%8255723653756)]..(tostring(L[oi[Di(gi(734266175%10489004),11169583456793-(-406072))]])..oi[Di(gi(445086+-407290),5327767594755-(-713389))]))local c=vk({[oi[Di(gi(191955342%803008),127862+13838055056821)]]=A,[oi[Di(gi(-719558+758062),9602176395632-(-288775))]]=oi[Di(gi(-601933-(-640688)),-779171+15984903798966)],[oi[Di(gi(-621603+660447),3015380670406-102986)]]={[oi[Di(gi(-120717-(-158709)),2314284667658-(-61739))]]=oi[Di(gi(-817073+854037),6.9243010373111e+14%3266179748274)]};[oi[Di(gi(1245852643%13253349),7555607365124-735302)]]=p:JSONEncode(q)})if c and(c[oi[Di(gi(-640535-(-680072)),2535665776788-(-1035272))]]and c[oi[Di(gi(1936086699%12100295),-809268+16493829011252)]]>=-612474-(-612874))then error(oi[Di(gi(-457963-(-496018)),34227673977316-578466)])end addMessageToUI(nil,((M==oi[Di(gi(2202727935%15733514),-392691+10284823908520)]and oi[Di(gi(-249228-(-288484)),-139965+19225736725941)]or oi[Di(gi(991129+-952025),14803904991021-(-609216))]))..(L[oi[Di(gi(2403486842%10271155),16219970585967-(-776210))]]..oi[Di(gi(-685725-(-724825)),298565+25554998321206)]),nil,true)end)if not i then addMessageToUI(nil,tostring(E),nil,true)end end)end local function i(L)local p=ak:FindFirstChild(oi[Di(gi(-546373-(-583709)),-664899+19428982311066)])if p then p:Destroy()end local i=Instance[oi[Di(gi(28247055%3526175),238215+18776469864352)]](oi[Di(gi(755056+-715673),-869040+4980420217791)])i[oi[Di(gi(375166-338363),-552368+10705417683241)]]=oi[Di(gi(842805886%4299843),-126762+11012411949874)]i[oi[Di(gi(-763246-(-800771)),175876+31084842830215)]]=UDim2[oi[Di(gi(982899-944748),304427+19912057011981)]](133044-133044,-97910-(-98180),-851489+851489,-631191+631336)i[oi[Di(gi(-280496+317951),688671+4704822576751)]]=UDim2[oi[Di(gi(638177+-601437),15431785689928-(-583881))]](-37601.5-(-37602),528171+-528306,81566.5-81566,343331+-343403)i[oi[Di(gi(784771119%13767293),44753691441-(-695523))]]=N i[oi[Di(gi(-598470-(-636335)),7328601963306-781782)]]=-155584+155584 i[oi[Di(gi(975125-937602),28203344181641-(-571844))]]=176723992%14726991 i[oi[Di(gi(-313763+349831),20438091882518-(-918807))]]=ak;(Instance[oi[Di(gi(-975913-(-1014915)),15584322504647-142190)]](oi[Di(gi(413157+-375377),4188556332321-(-178813))],i))[oi[Di(gi(39962+-419),-557705+25765861667175)]]=UDim[oi[Di(gi(442241-402740),79598+29422377467542)]](337295-337295,54668850%5466884)local E=Instance[oi[Di(gi(493813+-455734),1038509+13790732173416)]](oi[Di(gi(-420954+456922),-374962+6566392399011)])E[oi[Di(gi(152074648%4223223),-284526+32437758415471)]]=UDim2[oi[Di(gi(-516141-(-552917)),16105017838541-(-102782))]](143769341%1105918,-169275-(-169255),639468144%7612716,-769960+769998)E[oi[Di(gi(-842033-(-879257)),9832569000338-130992)]]=UDim2[oi[Di(gi(3476145433%13631793),4808992557468-(-98083))]](208665+-208665,28039735%1335225,1454142914%14838193,1840731893%7422306)E[oi[Di(gi(220502-184147),18640685594157-840773)]]=-192036-(-192037)E[oi[Di(gi(-794132-(-831752)),26326396637170-(-434161))]]=oi[Di(gi(878452+-840821),3852293601271-(-347914))]..L[oi[Di(gi(878658+-842736),435188+28925507834025)]]E[oi[Di(gi(890870+-852298),10367761692519-124044)]]=V E[oi[Di(gi(260508828%3297085),-785592+18656200335015)]]=Enum[oi[Di(gi(245247903%1332674),9961107284109-(-258449))]][oi[Di(gi(3135896723%12249444),258317+738387824714)]]E[oi[Di(gi(3719482409%14937538),2900809152028-61654)]]=-881713-(-881726)E[oi[Di(gi(783827-746447),28737578054344-409219)]]=-912567-(-912668)E[oi[Di(gi(2365299727%15065354),227607+5718807204176)]]=i local function O(L,p,M,E)local O=Instance[oi[Di(gi(781027+-744982),13606225402869-(-834762))]](oi[Di(gi(1816000857%13352673),599634+4565616763388)])O[oi[Di(gi(139874895%902181),581984+1619277767058)]]=UDim2[oi[Di(gi(-119812+158428),33518283070401-(-483639))]](-74064+74065,612776+-612800,128463524%9175966,-948586-(-948620))O[oi[Di(gi(-669077-(-707237)),9270440834350-205906)]]=UDim2[oi[Di(gi(-482470-(-518086)),850401+17051063772451)]](302180-302180,940618460%10688846,613899+-613899,p)O[oi[Di(gi(711974+-676211),33563037876294-(-64711))]]=M O[oi[Di(gi(3517355804%14778655),-579782+16599042406135)]]=L O[oi[Di(gi(399426632%5255143),824966+10070036446155)]]=Color3[oi[Di(gi(921986+-884199),399062+18816758238052)]](-502520+502521,419350699%4071366,-472038-(-472039))O[oi[Di(gi(1677559481%11489873),-643365+32183364832175)]]=Enum[oi[Di(gi(393854001%9376558),14258594393597-594958)]][oi[Di(gi(-80086+116684),9398247744614-86862)]]O[oi[Di(gi(1328514165%8408087),603570+26421369027165)]]=-888181-(-888193)O[oi[Di(gi(1011330-972814),28049327789042-778477)]]=608882+-608781 O[oi[Di(gi(1236089990%12612775),15964640180050-498248)]]=i;(Instance[oi[Di(gi(103632+-65375),89849+23674755566615)]](oi[Di(gi(693164079%8059594),8969973338905-492233)],O))[oi[Di(gi(1644479875%10678201),25797208409239-(-158293))]]=UDim[oi[Di(gi(858971191%11011964),28483748686645-358246)]](547417442%3058198,-213631+213638)O[oi[Di(gi(981193-943810),27610657484050-(-116007))]]:Connect(function()i:Destroy()E()end)end O(oi[Di(gi(401555+-365898),16939232492011-(-1041636))],870286+-870239,Color3[oi[Di(gi(932235+-896056),32336041877822-(-399763))]](-457747-(-457907),32595723%2963238,1619337975%14721254),function()M(L,oi[Di(gi(-377595-(-417049)),21351794356267-575829)])end)O(oi[Di(gi(2164159630%14052744),27306994191735-(-910388))],247525-247438,Color3[oi[Di(gi(-510791+547625),1.6440195248422e+15%15807880146641)]](1467363574%6954329,446672-446617,844857-844792),function()M(L,oi[Di(gi(305064+-267583),31312902056711-733714)])end)end local E=576640517%3432384 for L,p in pairs(Ui)do local M=type(p)==oi[Di(gi(2767187983%14640999),-143617+28045383328772)]and tostring(p[oi[Di(gi(93631+-55654),18708678632068-(-196483))]]or oi[Di(gi(1895173526%13536683),24866106120816-(-742091))])or oi[Di(gi(-873516+911422),834612+33764189798710)]local O=type(p)==oi[Di(gi(-540794-(-579486)),265920+32314904800263)]and(p[oi[Di(gi(57486-19684),29431724894263-651950)]]and(M~=oi[Di(gi(178998198%6391439),660576+199096216572)]and(os[oi[Di(gi(807814540%4207163),-30117+30648816545124)]]()-((tonumber(p[oi[Di(gi(127219-87850),-159130+3517792924672)]])or-485372-(-485372))))<=-726738+726750))if tostring(L)~=tostring(v[oi[Di(gi(-613685-(-651382)),17250161626258-126258)]])and(not Ri[M]and O)then local p={[oi[Di(gi(268183+-230909),29027482035133-(-332047))]]=tonumber(L)or L,[oi[Di(gi(1364056825%7536029),20116834289066-(-302829))]]=M}local O=Instance[oi[Di(gi(1011895+-972501),27320199020204-232699)]](oi[Di(gi(603024-566588),-827241+12659869726320)])O[oi[Di(gi(387321228%2405485),-835797+17115827511287)]]=oi[Di(gi(931845-893456),6394419762642-(-718287))]..tostring(p[oi[Di(gi(-366461+402279),208148+22058116348683)]])O[oi[Di(gi(246536+-208477),757938+8352823459455)]]=UDim2[oi[Di(gi(364498-328750),1015880+34443746475615)]](535981-535980,262779+-262779,769633+-769633,-1019438-(-1019480))O[oi[Di(gi(133257-94327),2838385104890-955089)]]=N O[oi[Di(gi(1026433-991001),-1041298+32027580915156)]]=oi[Di(gi(2470588342%10741517),569673+8229347663279)]..(p[oi[Di(gi(327028+-289603),500569+28635592216765)]]..oi[Di(gi(681268737%5676916),25326956814929-717888)])O[oi[Di(gi(-372839+408529),15079759733093%655642091150)]]=Color3[oi[Di(gi(682781-643448),-69638+10390454215404)]](-490421+490666,714168298%11707673,-1020902-(-1021147))O[oi[Di(gi(1261267057%12244948),22478625346175-(-939620))]]=Enum[oi[Di(gi(61969-26037),22007427792882-284650)]][oi[Di(gi(715961277%4937405),-88094+2513077247152)]]O[oi[Di(gi(1029646+-993523),3102123331190-(-587566))]]=1948706615%8327806 O[oi[Di(gi(938352829%8530127),18135956255142-(-470871))]]=Enum[oi[Di(gi(-730357+769395),816434+30558459527779)]][oi[Di(gi(428769-390781),246847+21810802500461)]]O[oi[Di(gi(67254585%5601401),877437+7817690622651)]]=E O[oi[Di(gi(1553687876%13996853),29138278921324-49004)]]=-617494-(-617498)O[oi[Di(gi(518957-482475),18941335664528-(-60132))]]=HS;(Instance[oi[Di(gi(1481-(-34324)),2065043853664-216479)]](oi[Di(gi(956734+-921233),29337375632030-(-117439))],O))[oi[Di(gi(85877+-46479),14405780520988-386536)]]=UDim[oi[Di(gi(881313+-845202),5582835646246-(-756481))]](-995127-(-995127),-723640+723648)O[oi[Di(gi(1017158-978705),920320+11403164240318)]]:Connect(function()i(p)end)E=E+(690299-690298)end end if E==950210+-950205 then local L=Instance[oi[Di(gi(621301-583465),759354+8248889637063)]](oi[Di(gi(2278620741%9150931),1031990+25699669979017)])L[oi[Di(gi(108966-72398),3538991770658-(-72269))]]=UDim2[oi[Di(gi(-954980-(-992713)),20908759107686-(-204194))]](883352+-883351,-383230+383230,-159823-(-159823),-706354+706388)L[oi[Di(gi(273518334%8822023),-364970+7631125946251)]]=-165386-(-165387)L[oi[Di(gi(814949-775817),9933412641657-317800)]]=oi[Di(gi(119575-81990),7782503421180-(-342316))]L[oi[Di(gi(194314718%1646435),15983949469019-(-329656))]]=Color3[oi[Di(gi(-960962-(-996951)),870283+9192786839853)]](-925364+925584,960360+-960140,460895538%15892942)L[oi[Di(gi(1076993-1038226),479569+10620887433728)]]=Enum[oi[Di(gi(-436138+474397),-696491+12827158280192)]][oi[Di(gi(-706597-(-744439)),270900+17422135672188)]]L[oi[Di(gi(-612865+651255),-323401+4072108848817)]]=1358806187%11613728 L[oi[Di(gi(216709-177831),2969740794808-(-780718))]]=E L[oi[Di(gi(438794931%12187748),18077770619393-948511)]]=762321044%4012216 L[oi[Di(gi(405390-366242),-247068+14462562934634)]]=HS end end task[oi[Di(gi(230663880%3843792),260645+25448367600677)]](.1,function()HS[oi[Di(gi(326490-289686),539100+4900824551182)]]=UDim2[oi[Di(gi(1095753988%6805681),310073+16975639536551)]](843288+-843288,607199492%15978934,1985582285%8670665,tS[oi[Di(gi(718408+-681455),-116255+28550491896333)]][oi[Di(gi(-518779+555602),23036781238891-(-577404))]]+(312073-312058))end)end local Ni=false for L,p in ipairs(Ak)do local M=Instance[oi[Di(gi(510818-471697),12349727224933-(-860689))]](oi[Di(gi(367627+-331264),15176922872404-433849)])M[oi[Di(gi(2103218663%16560491),-110021+30854473426404)]]=p[oi[Di(gi(583958164%4634291),6303634735535-(-133576))]]M[oi[Di(gi(782418957%14225153),37786+34118258125429)]]=N M[oi[Di(gi(34854980%4352367),32919516117819-(-835750))]]=Color3[oi[Di(gi(962784-926542),-851147+456639364511)]](908674679%9272188,990973395%16516219,396279655%1801270)M[oi[Di(gi(626117+-587212),13339666303737-111286)]]=Enum[oi[Di(gi(5050-(-34121)),18703+3317981248762)]][oi[Di(gi(525625+-488486),97883+11859803576119)]]M[oi[Di(gi(940866+-903199),614041+21588555991211)]]=1181321732%8622786 M[oi[Di(gi(-663818-(-701912)),-706804+29017652985276)]]=DS[oi[Di(gi(-74933+111874),-1007220+15398796524150)]]local i=Instance[oi[Di(gi(1097825203%12915151),-110982+7312943922899)]](oi[Di(gi(-951109+987411),1464406046901-292364)])i[oi[Di(gi(709131729%3096483),874155+25332206966633)]]=UDim[oi[Di(gi(-608111-(-647489)),943701+15095446631712)]](-910827+910827,-585844-(-585850))i[oi[Di(gi(-104042+140600),17448356239187-669590)]]=M M[oi[Di(gi(799646+-762745),-267021+34524995817945)]]:Connect(function()Ni=false local L=O:Create(kS,TweenInfo[oi[Di(gi(98957+-60871),-866347+25716336371442)]](.2,Enum[oi[Di(gi(544444661%6559127),95285+30275513058013)]][oi[Di(gi(2525382051%11745797),-603512+16762759992309)]],Enum[oi[Di(gi(-659865-(-698082)),29788444947083-916572)]][oi[Di(gi(1072959192%4308916),-1042622+33245255771447)]]),{[oi[Di(gi(649604466%7060520),34840528263838-(-812225))]]=UDim2[oi[Di(gi(-277791+315125),-856678+9066635469539)]](778287+-778287,221443755%10544940,663414-663413,-531079+531089)})L:Play()L[oi[Di(gi(-924054-(-959897)),-636213+23509251137528)]]:Connect(function()if not Ni then kS[oi[Di(gi(-821068+857331),4556981549437-(-511693))]]=false end end)JS(p[oi[Di(gi(-452891-(-490453)),-524048+26042274983534)]])end)end task[oi[Di(gi(2411560345%11429017),198136+16875369978042)]](.1,function()jS[oi[Di(gi(-687389+726107),-78651+27593763956076)]]=UDim2[oi[Di(gi(58556+-19481),3207630547807-91530)]](-974571+974571,-499699-(-499699),1006432-1006432,DS[oi[Di(gi(-84332-(-122359)),22379+32052292592354)]][oi[Di(gi(851902-813851),23263865507490-402513)]]+(685897+-685887))end)FS[oi[Di(gi(962023+-925629),9511266226155-900766)]]:Connect(function()if not Ni then Ni=true kS[oi[Di(gi(-589423+627075),-893084+30986179565817)]]=true kS[oi[Di(gi(544082-507105),497789+20999009455541)]]=UDim2[oi[Di(gi(-852574-(-889496)),9967903642795-(-195958))]](150233998%8837294,399435415%2853110,-933818-(-933819),-271968+271978);(O:Create(kS,TweenInfo[oi[Di(gi(-415771+452840),9141473529093-752741)]](.3,Enum[oi[Di(gi(392094392%13068606),24316990588475-(-632320))]][oi[Di(gi(24670+12586),-42181+21827707571321)]],Enum[oi[Di(gi(874034+-838387),-492365+30730029873970)]][oi[Di(gi(-727406+765328),-688918+18150272082969)]]),{[oi[Di(gi(373048374%9325314),-144226+2042131085080)]]=UDim2[oi[Di(gi(-215001-(-251436)),2858602079978-991671)]](422418656%13200583,195490293%10860571,98382-98381,1012922+-1013160)})):Play()else Ni=false local L=O:Create(kS,TweenInfo[oi[Di(gi(-210259-(-248623)),-979446+19614678144419)]](.2,Enum[oi[Di(gi(-540071-(-579289)),807267+27374337990760)]][oi[Di(gi(-902415+938654),-516471+17954049180191)]],Enum[oi[Di(gi(1014892-976374),402143+1878660227211)]][oi[Di(gi(-350005-(-387083)),698656+26714961545080)]]),{[oi[Di(gi(831616+-794970),120605+8486011942994)]]=UDim2[oi[Di(gi(329551205%7163347),32154174364499-581847)]](716154-716154,317329+-317314,622181+-622180,3438688588%16692663)})L:Play()L[oi[Di(gi(-608311-(-647095)),8293348920282-(-623419))]]:Connect(function()if not Ni then kS[oi[Di(gi(860357-824641),972225+3090083033053)]]=false end end)end end)local ki=-381901+381901;(aS:GetPropertyChangedSignal(oi[Di(gi(521461-482446),-676191+30215057082452)])):Connect(function()if aS[oi[Di(gi(-830122+868591),617315+7949505897234)]]~=oi[Di(gi(1824045906%8897600),-741398+12156719359538)]and(tick()-ki)>397267-397265 then ki=tick()task[oi[Di(gi(441571+-405170),-258318+18539935060679)]](function()pcall(function()vk({[oi[Di(gi(219973-182601),698756+12506487876923)]]=oi[Di(gi(-66330+102307),-490993+3014621479788)]..(v[oi[Di(gi(-731739+768784),24942128148481%230945750082)]]..oi[Di(gi(-135250+172059),4915880998743-650854)]);[oi[Di(gi(499679-460598),-316306+6222251761379)]]=oi[Di(gi(511068-471679),-921272+32283226425713)];[oi[Di(gi(474824727%10321428),28179746432851-979985)]]={[oi[Di(gi(1025539550%9766672),15733517805482-1035020)]]=oi[Di(gi(-335027+372036),28085031288479-(-799863))]};[oi[Di(gi(460034+-422944),13994384337191-1019827)]]=p:JSONEncode({[oi[Di(gi(27732770%374274),25701421490731-881515)]]=v[oi[Di(gi(669226-632445),2042133752606-993128)]],[oi[Di(gi(594254-557341),875354+3127001557590)]]=os[oi[Di(gi(974162-935941),998856+12344755034284)]]()})})end)end)end end)local function xi(L)V=L for p,M in ipairs(Wk[oi[Di(gi(-113264+151479),-48853+32772162189937)]])do if M and M[oi[Di(gi(132049738%6286342),21277273326213-(-517167))]]then M[oi[Di(gi(-471599+508991),14386887852942-862563)]]=L end end for p,M in ipairs(Wk[oi[Di(gi(635078326%3159406),446391110896-(-13279))]])do if M and M[oi[Di(gi(-802153+839032),-282360+5707579185497)]]then M[oi[Di(gi(1788257112%12418191),-464192+6576854147382)]]=L end end for p,M in ipairs(Wk[oi[Di(gi(-149083+186141),-606933+18400440394829)]])do if M and M[oi[Di(gi(-87834+125674),7586238656772-(-875720))]]then M[oi[Di(gi(-808106-(-843844)),829031+33291815097895)]]=L end end if PS[oi[Di(gi(17490+18672),26886451739485-(-128394))]]then WS[oi[Di(gi(-237471+276334),4556042185751-975822)]]=L elseif yS[oi[Di(gi(359921-323542),135587+6400793229825)]]then vS[oi[Di(gi(831315+-793971),-10735+29976535883893)]]=L elseif XS[oi[Di(gi(-920015-(-955574)),1020943+34771096595248)]]then hS[oi[Di(gi(-33490-(-69628)),14350298910097-(-969865))]]=L elseif RS[oi[Di(gi(-470342+508293),1028871+6948881357212)]]then eS[oi[Di(gi(1020613-984185),-25625+18126660355345)]]=L end for p,M in ipairs(ak:GetChildren())do if M[oi[Di(gi(2014896454%9640465),26856788310821-(-144821))]]==oi[Di(gi(-436140-(-472565)),293494+9963503081385)]and M:IsA(oi[Di(gi(131473-95928),991083+18357592228345)])then M[oi[Di(gi(518034033%3984589),879211+31772667940704)]]=L end end end for L,p in ipairs(ik)do local M=Instance[oi[Di(gi(-515298-(-552624)),16185755393391-573438)]](oi[Di(gi(98385-59775),291142+15456446327511)])M[oi[Di(gi(1399801083%9720594),493248+24768041674317)]]=p[oi[Di(gi(1447246694%9521100),-782732+31919272373147)]]M[oi[Di(gi(-464133+501166),723137+8357105878642)]]=oi[Di(gi(328239802%9945512),9.0525153304799e+14%3578069363763)]M[oi[Di(gi(17602+19234),22436320185193-74394)]]=-277521-(-277571)M[oi[Di(gi(152886236%5270698),250455+10399239110803)]]=QS local i=Instance[oi[Di(gi(431836279%3690603),-41296+6705055870338)]](oi[Di(gi(1343670410%10102489),34781076034520-(-109420))])i[oi[Di(gi(3201090972%14550246),-500577+7987029897704)]]=UDim[oi[Di(gi(299457+-261632),-7193+27982329679615)]](3538895520%14745398,-414618+414630)i[oi[Di(gi(-744186+781358),13983590794125-(-234978))]]=M local E=Instance[oi[Di(gi(305331+-268395),880882+8433419640421)]](oi[Di(gi(195912-160123),33689909148155-572595)])E[oi[Di(gi(415063846%12576602),119442+20560444592852)]]=UDim2[oi[Di(gi(741209+-703531),26833860618637-293054)]](444275315%2759474,-689849+689849,527470+-527470,22947-22932)E[oi[Di(gi(2822210661%13633695),6091775186076-(-816760))]]=UDim2[oi[Di(gi(191588+-155059),18667889193584-643196)]](463268-463268,379275440%4462064,541761001%7223480,1040854-1040869)E[oi[Di(gi(4014440494%15742751),-874808+18535940963055)]]=809027+-809026 E[oi[Di(gi(273792794%4345338),188484+10647817024282)]]=p[oi[Di(gi(-587622-(-623933)),-955793+25068682871594)]]E[oi[Di(gi(3819464468%15717807),13328104038159-181969)]]=Color3[oi[Di(gi(-367253+404782),10234542130605-(-593136))]](7071355%1414220,813803-813548,-508561+508816)E[oi[Di(gi(-216390-(-255811)),1019834+4234608687097)]]=Enum[oi[Di(gi(420463883%13562189),481721+20276985760553)]][oi[Di(gi(-692727-(-732220)),28361203932824-879362)]]E[oi[Di(gi(961697+-926129),183091+31091397979483)]]=1023430038%14620429 E[oi[Di(gi(399132784%9977421),30240490496190-862653)]]=370111521%3664470 E[oi[Di(gi(108175917%639867),-60144+11534424227819)]]=M M[oi[Di(gi(15187764%202006),-650845+27679695528118)]]:Connect(function()xi(p[oi[Di(gi(530209+-491906),532575+11241871815699)]])end)end local function Yi()for L,p in ipairs(dS:GetChildren())do if p~=wS and p~=SS then p:Destroy()end end local L={}local p=tostring(game[oi[Di(gi(206215-166875),26990871290297-487585)]]or oi[Di(gi(-583126-(-621032)),-118492+17263365074498)])for M,i in pairs(Ui)do if type(i)==oi[Di(gi(448286-409752),7976772608145-758287)]and(tostring(M)~=tostring(v[oi[Di(gi(762339833%11910945),163605748462-449186)]])and(tostring(i[oi[Di(gi(-569457+608695),20841419067412-731691)]]or oi[Di(gi(1016651+-978745),30413091715636-(-245022))])~=oi[Di(gi(-210509-(-248415)),10562845450022-773104)]and(tostring(i[oi[Di(gi(-602236-(-640329)),27546474066324-(-98439))]]or oi[Di(gi(883067+-845161),30009795168594-(-830788))])~=oi[Di(gi(-980369-(-1018275)),363022+18549873711023)]and(tostring(i[oi[Di(gi(-527028-(-565049)),20344431526132-(-205837))]]or oi[Di(gi(-322385-(-360291)),8809015871852-932198)])==p and(os[oi[Di(gi(152864-115536),14504+26983294597229)]]()-((tonumber(i[oi[Di(gi(476303328%2737163),18849968312898-110585)]])or-25488-(-25488))))<=-266630-(-266642)))))then table[oi[Di(gi(-339781-(-379263)),-73588+29369459725536)]](L,{[oi[Di(gi(407848+-369528),526476+18632782305624)]]=tonumber(M)or M;[oi[Di(gi(1061520-1023667),-432651+24941744637801)]]=tostring(i[oi[Di(gi(-768343+804066),12852975609912-(-487209))]]);[oi[Di(gi(305250054%1393662),1984350107343-(-707789))]]=tostring(i[oi[Di(gi(645216+-608234),79085+405189233615)]]or i[oi[Di(gi(900818+-864580),-812124+2737286736214)]])})end end table[oi[Di(gi(129448-91351),-841371+15312455512693)]](L,function(L,p)return string[oi[Di(gi(1838942819%14594490),10639731304575-(-748251))]](L[oi[Di(gi(-755644-(-794912)),333992+6971895297030)]])<string[oi[Di(gi(754952-715548),377176+405068431204)]](p[oi[Di(gi(607426+-571687),23533+3816562977540)]])end)local M=2284810331%9102830 for L,p in ipairs(L)do local i=Instance[oi[Di(gi(-124183-(-161208)),2878920842070-(-846310))]](oi[Di(gi(659057+-619822),401015+30645558040903)])i[oi[Di(gi(369790+-333825),-399464+15350987584596)]]=oi[Di(gi(1582632907%16315429),30558617251493-669456)]..tostring(p[oi[Di(gi(203698-164890),6703058017837-(-683524))]])i[oi[Di(gi(-666237+702514),443451+7157485439177)]]=UDim2[oi[Di(gi(-717972-(-754793)),12637609407824-(-25004))]](-114990-(-114991),895539-895539,830645-830645,416883-416837)i[oi[Di(gi(1120476282%14551129),-696277+14679831247496)]]=N i[oi[Di(gi(-330371+368961),806378+7321090375527)]]=157223032%810428 i[oi[Di(gi(711187-675389),33479028474397-705848)]]=oi[Di(gi(764203-727405),-434096+9908550840758)]..(p[oi[Di(gi(659832+-622629),-304384+17883936163207)]]..(oi[Di(gi(1072324023%4394615),-983772+25841130828253)]..(p[oi[Di(gi(2338850655%11464776),-191093+4733974491921)]]..oi[Di(gi(-201654+240053),899295+1249436944742)])))i[oi[Di(gi(-758986+795886),-302135+11001189773369)]]=Color3[oi[Di(gi(286949844%11035063),13542989165079-(-75403))]](416583+-416338,-128547+128792,-943649+943894)i[oi[Di(gi(247505-208598),-28577+28232732484347)]]=Enum[oi[Di(gi(82682659%1271490),-818689+29851158508621)]][oi[Di(gi(926446+-887270),83467+7728076720131)]]i[oi[Di(gi(-130080+165777),581609+11681142601046)]]=1044805+-1044794 i[oi[Di(gi(1433566041%15414285),19608530244316-454450)]]=Enum[oi[Di(gi(444450+-406841),-51233+20581052951952)]][oi[Di(gi(304663761%1538516),13665493218404-(-779383))]]i[oi[Di(gi(-469179+506862),20013718668735-(-450216))]]=M i[oi[Di(gi(809260-772562),23318338913315-88505)]]=802963+-802959 i[oi[Di(gi(176349662%1745681),28977949661906-992797)]]=dS;(Instance[oi[Di(gi(728151515%9101445),680518+30653450491260)]](oi[Di(gi(216057+-176783),30290234356699-(-99133))],i))[oi[Di(gi(3528473712%15893862),-395391+29383017872881)]]=UDim[oi[Di(gi(762738+-725149),34470014797538-624687)]](2772558936%14669624,-451185-(-451193))local E=Instance[oi[Di(gi(-885311+921661),33169155695093-(-465504))]](oi[Di(gi(542598+-504357),-931409+24844204761985)])E[oi[Di(gi(47659160%1984189),252694+14636629000073)]]=UDim2[oi[Di(gi(89046+-52189),28543400082548-(-554871))]](31556-31556,-950631-(-950638),988678+-988678,130781582%5231263)E[oi[Di(gi(-738086+773644),-67999+31547262599937)]]=UDim2[oi[Di(gi(-367554-(-406438)),21794114994408-(-140988))]](560173-560173,-944458-(-944470),977500711.5%5888558.5,495142+-495145)E[oi[Di(gi(-834093+873599),5996637511861-(-453171))]]=Color3[oi[Di(gi(999532+-960792),521168+11042720456774)]](468436+-468376,175433244%13494848,556296-556186)E[oi[Di(gi(2062774345%14032235),560943+29115205772742)]]=2068335641%8876977 E[oi[Di(gi(127593+-90761),4291293966692-338326)]]=160620737%991486 E[oi[Di(gi(-53910+92992),205512+20951271179092)]]=i;(Instance[oi[Di(gi(929296-891920),-133914+11814770221207)]](oi[Di(gi(-33466+69673),30132423329885-(-142962))],E))[oi[Di(gi(-56880-(-93350)),25685244739475-(-945957))]]=UDim[oi[Di(gi(758790+-722215),13064207398588-(-532743))]](527888+-527887,429195-429195)i[oi[Di(gi(689396+-652843),5949241393588-538338)]]:Connect(function()mk(p[oi[Di(gi(612861-574147),4043862120851-(-716232))]],p[oi[Di(gi(469569045%4742733),377793+6112567904093)]])end)M=M+282781926%3177325 end if#L==385380396%14273348 then local L=Instance[oi[Di(gi(783669202%4991298),33266212060856%616041238130)]](oi[Di(gi(-806810-(-842555)),903919+11771938736762)])L[oi[Di(gi(-568944+608261),17793711890137-425596)]]=oi[Di(gi(417722+-382152),20224556957784-727951)]L[oi[Di(gi(-663021-(-701219)),32352992215406-(-325995))]]=UDim2[oi[Di(gi(629206-589661),-585847+31459206048176)]](105219500%1441363,347181+-347181,754594152%4336748,247250-247208)L[oi[Di(gi(741055+-701607),5053903139503-(-104066))]]=279376+-279375 L[oi[Di(gi(-136699-(-173586)),-672829+20486959950208)]]=oi[Di(gi(683200-645256),-395582+25252782421805)]L[oi[Di(gi(866181-829868),-640607+522982950738)]]=Color3[oi[Di(gi(173010-135499),15592822361393-733397)]](59854540%9975725,1882108513%14589987,653985+-653785)L[oi[Di(gi(159112370%3787483),2.3730750988769e+15%19451435301339)]]=Enum[oi[Di(gi(203807-165095),34992996440234-(-59132))]][oi[Di(gi(-67724-(-105219)),13577605080569-(-602809))]]L[oi[Di(gi(567281+-529543),9111258315926-(-824316))]]=425213+-425202 L[oi[Di(gi(355986+-317489),-512621+14445254159539)]]=1010449+-1010448 L[oi[Di(gi(203058+-165086),-245806+6936634461388)]]=348666-348662 L[oi[Di(gi(999972-962858),5474149210836-(-356129))]]=dS end task[oi[Di(gi(-814861-(-853923)),682038+1054996011445)]](function()dS[oi[Di(gi(-809866-(-846121)),-457227+12933272637841)]]=UDim2[oi[Di(gi(1039795-1003001),759240+16516869785667)]](-382017+382017,512168-512168,650917+-650917,wS[oi[Di(gi(339975+-301981),695993+30170202331176)]][oi[Di(gi(285214-246561),859709+17224564965655)]]+1431061178%8673098)end)end local function Gi(L)WS[oi[Di(gi(2428620330%10204135),2283770832634-1008339)]]=(L==oi[Di(gi(-295710+333527),6800601861922-852676)])and V or Color3[oi[Di(gi(-357732+393771),786422+12172616406574)]](970935+-970785,-425846+425996,576356920%4802973)vS[oi[Di(gi(786023+-750067),864668+27969014645060)]]=(L==oi[Di(gi(-542593-(-580857)),19864809236413-279451)])and V or Color3[oi[Di(gi(271821832%1461206),536167+18121857512079)]](-26111+26261,471019638%2981136,-495482+495642)hS[oi[Di(gi(200240+-160841),-697604+32012879044415)]]=(L==oi[Di(gi(706328+-668582),25977378247388-1008540)])and V or Color3[oi[Di(gi(-631939+670460),-1034877+18737885523090)]](-514325+514475,-821468-(-821618),-643527-(-643687))eS[oi[Di(gi(404226-365489),-872092+8600446754368)]]=(L==oi[Di(gi(883208-846188),8586716142676-(-471882))])and V or Color3[oi[Di(gi(51718549%283971),-1033121+3778069662336)]](-283389-(-283539),-216629+216779,82499395%2357121)PS[oi[Di(gi(194549518%5557455),5769066914809-579963)]]=(L==oi[Di(gi(458141-421167),-921242+4861550892913)])if L~=oi[Di(gi(162645343%7069869),-17455+8831971890239)]and IS then IS[oi[Di(gi(79031-41202),1014312+26256024597914)]]=false end yS[oi[Di(gi(1151087511%6255702),695959+30114331318320)]]=(L==oi[Di(gi(587362+-549664),-907885+9354955107185)])XS[oi[Di(gi(-768530+804522),-554488+6664475689495)]]=(L==oi[Di(gi(1000013%137279),14381387056096-(-267848))])RS[oi[Di(gi(-836192-(-872369)),-526075+9163579119526)]]=(L==oi[Di(gi(16856855%100125),-952024+20242081786793)])if L==oi[Di(gi(-361689-(-398473)),883851+23492645580336)]then buildLeaderboard()end if L==oi[Di(gi(2918414%2881739),1022030+23608831218339)]and type(Yi)==oi[Di(gi(-656089+691911),-797237+27178715847589)]then Yi()end end WS[oi[Di(gi(774929005%6981015),-1032421+28966797063573)]]:Connect(function()Gi(oi[Di(gi(-860790+898359),-230091+24663829163943)])end)vS[oi[Di(gi(763605+-725658),4927614164285-(-977849))]]:Connect(function()Gi(oi[Di(gi(416702312%2170130),-574519+10299295045362)])end)hS[oi[Di(gi(1488292968%6614470),-788449+19649660644255)]]:Connect(function()Gi(oi[Di(gi(721353+-684740),1039956+22152179927543)])end)eS[oi[Di(gi(419360+-382732),12583064440506-145367)]]:Connect(function()Gi(oi[Di(gi(-408536-(-444690)),-321238+26450261202674)])end)ZS[oi[Di(gi(-971388-(-1010093)),928599+34324797231896)]]:Connect(function()if aS[oi[Di(gi(256346225%1275168),262396+5367707437255)]]~=oi[Di(gi(55339+-17433),11130697243683-(-489500))]then JS(aS[oi[Di(gi(-18213-(-54170)),-408222+17262284528132)]])end end)aS[oi[Di(gi(183141504%7324166),2196213107070-(-850560))]]:Connect(function(L)if L and aS[oi[Di(gi(532064-494739),1923702379496-(-487319))]]~=oi[Di(gi(-47702+85608),815796870512-367605)]then JS(aS[oi[Di(gi(256619+-221177),-392662+10796660232569)]])end end)i[oi[Di(gi(379466-340488),-91780+10510419573154)]]:Connect(function(L,p)if L[oi[Di(gi(783147708%3915558),-584541+4593865716664)]]==Enum[oi[Di(gi(-621602+660587),577204+16565725597550)]][oi[Di(gi(3075220701%12551763),15371969939293-469863)]]or L[oi[Di(gi(758322+-719076),-504433+13425837525724)]]==Enum[oi[Di(gi(551220-513083),7637380487200-805436)]][oi[Di(gi(609152497%4511973),10301928331700-(-1046793))]]then if sk[oi[Di(gi(-113970-(-149991)),812597+22780790407995)]]then sk[oi[Di(gi(139321-101731),14301855546568-713413)]]=false end end end)local function ji(L,p)local M=false local E=nil local O=nil local q=nil p[oi[Di(gi(128243661%832501),-725633+24683317428071)]]:Connect(function(p)if p[oi[Di(gi(14719-(-21968)),-446182+31944370260225)]]==Enum[oi[Di(gi(841293886%10515718),8768+34543935659157)]][oi[Di(gi(264920824%1708924),613630+12991590447779)]]or p[oi[Di(gi(668074+-630115),260042+20368829689154)]]==Enum[oi[Di(gi(-173617-(-210996)),26538278240500-(-372561))]][oi[Di(gi(726899-689661),6774015587174-599828)]]then M=true O=p[oi[Di(gi(885883+-848408),9848285775117-(-1019100))]]q=L[oi[Di(gi(60511866%250933),31465894232658-477462)]]E=p end end)p[oi[Di(gi(966387427%9474013),-496271+17073309954461)]]:Connect(function(L)if L[oi[Di(gi(1932592336%11435229),995805+29497945654219)]]==Enum[oi[Di(gi(-398928+435983),18433702408398-(-209081))]][oi[Di(gi(629357579%5075178),29656373486767-(-266562))]]or L[oi[Di(gi(409436171%2026730),981024+20763834445220)]]==Enum[oi[Di(gi(237601+-198662),-600590+17574129289733)]][oi[Di(gi(-384003+421388),-299298+35024081752279)]]then E=L end end)i[oi[Di(gi(3453306023%14509538),-428207+31894533587635)]]:Connect(function(p)if M and((p==E or p[oi[Di(gi(58044-22144),34836413657671-848618)]]==Enum[oi[Di(gi(381024-344710),2035922608642-(-696754))]][oi[Di(gi(1158858819%6402335),-347203+33818236389830)]]))then local M=p[oi[Di(gi(256969+-217454),21267+467837185478)]]-O L[oi[Di(gi(903815-866684),102094+12832583059593)]]=UDim2[oi[Di(gi(354413406%5211423),9144282615660-(-803126))]](q[oi[Di(gi(-502014+537611),5061701428831-(-926422))]][oi[Di(gi(1005440672%11296666),29398309848387-511946)]],q[oi[Di(gi(-390544-(-428960)),6.1290668220132e+14%24516267888046)]][oi[Di(gi(-137131-(-172985)),-732520+18487540109064)]]+M[oi[Di(gi(-15851+53056),-545510+1851317474884)]],q[oi[Di(gi(-329454-(-366859)),-221177+34818182487886)]][oi[Di(gi(938271+-902663),6083958588966-97045)]],q[oi[Di(gi(-773873-(-811030)),16153172372578-610049)]][oi[Di(gi(-419738+457399),24317127424932-561001)]]+M[oi[Di(gi(1065870866%7836996),-558406+2843956759154)]])end end)i[oi[Di(gi(-257664-(-294631)),413238+15512734912001)]]:Connect(function(L)if L[oi[Di(gi(980676137%5571815),-292813+2124346112938)]]==Enum[oi[Di(gi(161522404%5568422),1030532+23212785119413)]][oi[Di(gi(-288214-(-324721)),6866642014433-181348)]]or L[oi[Di(gi(1506525812%14485474),8898361627935-820464)]]==Enum[oi[Di(gi(-837517+876079),33061073383994-439831)]][oi[Di(gi(-565281+601622),3148163849123-349674)]]then M=false E=nil end end)end ji(ak,OS)task[oi[Di(gi(-731344+769149),25971671228668-963006)]](function()local L={}pcall(function()local M=vk({[oi[Di(gi(1384715115%7735641),27374646510603-(-994752))]]=vi;[oi[Di(gi(-48105+86412),376201+21581865740728)]]=oi[Di(gi(232717-196154),321148+20443671592627)]})if M and(M[oi[Di(gi(757562309%12839434),12954110003979-(-822405))]]==1008481+-1008281 and M[oi[Di(gi(837677-799780),-19842+3971622720699)]]~=oi[Di(gi(755449+-716230),96997+20283381180928)])then local i=p:JSONDecode(M[oi[Di(gi(2705610172%11866545),9664271500744-(-396236))]])if type(i)==oi[Di(gi(23344501%219863),86968038505507%3623668482644)]then L=i for L,p in pairs(i)do t[tostring(L)]=true end end end end)local function M(M)if not M then return end local i=game[oi[Di(gi(155953796%3248269),336374+22319304246947)]]if not i or i==oi[Di(gi(920577326%14847410),8298135770457-(-63935))]then i=tostring(game[oi[Di(gi(247888+-208512),-248068+4091500875893)]])..(oi[Di(gi(-521076+557139),35151886740447-(-1004561))]..tostring(game[oi[Di(gi(277200-238969),17442420060358-807180)]]))end local E=oi[Di(gi(115631287%6421898),9153203597766-614688)]..(tostring(M[oi[Di(gi(-867696-(-903205)),29365825666838-674220)]])..(oi[Di(gi(1554404565%9089859),976068+6774299076494)]..tostring(i)))local O=p:JSONEncode({[oi[Di(gi(552215508%3248097),27640742289726-(-69897))]]=M[oi[Di(gi(-781185+819502),31217142550377-628385)]];[oi[Di(gi(76026842%737749),6408110864937-650881)]]=M[oi[Di(gi(635093-598550),33724700613091-(-238453))]],[oi[Di(gi(445620177%1928925),12185942289958-710652)]]=M[oi[Di(gi(658888-621065),951106+30725236143265)]]..oi[Di(gi(499470+-461392),1384285765484-818408)];[oi[Di(gi(565208+-529499),-870445+27698677774991)]]=os[oi[Di(gi(-363221+402179),5772+32849582908724)]](),[oi[Di(gi(908251-871142),24597071182041-85020)]]=M[oi[Di(gi(384453791%16713793),-393282+34565319130913)]];[oi[Di(gi(764024309%15916413),6563570758742-(-874394))]]=true,[oi[Di(gi(2384844776%13322949),-1013315+22473772965668)]]=oi[Di(gi(-564700+600855),2529110071686-(-60179))]})if L[E]then return end task[oi[Di(gi(50803762%5640798),1019038+32535240879760)]](function()pcall(function()local L=string[oi[Di(gi(449962+-412691),579566+14664046772926)]](vi,oi[Di(gi(268482759%8948162),383324+24110975881855)],oi[Di(gi(-362983+399963),17794541429048-(-294694))]..(E..oi[Di(gi(-281055+318820),310705+27618157868171)]))local p=vk({[oi[Di(gi(-187087-(-223601)),28082598352512-(-613524))]]=L,[oi[Di(gi(1014074-975267),2893551432807-536356)]]=oi[Di(gi(-306141-(-343353)),8392271885517%2098071304959)];[oi[Di(gi(-510314-(-549281)),-314358+31706262701474)]]={[oi[Di(gi(797508914%4405909),2.2187314020339e+15%25212856856944)]]=oi[Di(gi(-760390+796296),-398753+10396194203786)]};[oi[Di(gi(-823463-(-859699)),613390098867-(-810858))]]=O})if p and(p[oi[Di(gi(178045-141053),350503+25180370785446)]]and p[oi[Di(gi(942320-903954),-648648+27838613723243)]]>=473740-473340)then error(oi[Di(gi(762803-724415),132106+9766593760697)]..tostring(p[oi[Di(gi(-621937+659775),19361823424243-(-599109))]]))end end)end)end M(v)local function i()pcall(function()local L=string[oi[Di(gi(241823152%7111357),34612913085023-(-42134))]](Pi,oi[Di(gi(-832682+871822),-88913+2222964236124)],oi[Di(gi(-616375-(-653504)),229843+15394593610285)]..(tostring(v[oi[Di(gi(-314991-(-353423)),-53952+5836651289949)]])..oi[Di(gi(641124-604524),90193+763292803346)]))vk({[oi[Di(gi(595175+-559707),27580535191093-(-228342))]]=L;[oi[Di(gi(3151535669%15997450),-539697+1377516764850)]]=oi[Di(gi(768880428%4319351),2147578363657-523041)],[oi[Di(gi(49480875%16481213),20094840409327-190562)]]={[oi[Di(gi(1363867874%8913927),34227099999670-843636)]]=oi[Di(gi(2372895261%11088120),26744648154843-(-782794))]},[oi[Di(gi(-183820+219807),-155305+19475787006486)]]=p:JSONEncode({[oi[Di(gi(762712+-724654),5606298038088-(-645866))]]=v[oi[Di(gi(3201733269%13509267),14034047830031-(-954744))]];[oi[Di(gi(-206875-(-243547)),-596073+22004897595503)]]=v[oi[Di(gi(148023676%1072377),-626387+2957169103924)]];[oi[Di(gi(513601512%15104822),210136+28698095927131)]]=Xi;[oi[Di(gi(262500+-226756),10931501522857-363463)]]=os[oi[Di(gi(392617+-355042),20751710246816-45537)]](),[oi[Di(gi(-807090-(-843250)),-330793+21131882558105)]]=game[oi[Di(gi(169399-132839),904679+3829727115536)]],[oi[Di(gi(1024719-988436),23645261075420-(-22310))]]=game[oi[Di(gi(814436+-776000),23229940001257-(-196696))]]})})end)end i()d=true local E=false local O=771004-771004 local q=239956+-239956 while task[oi[Di(gi(884390371%3715765),351617856722-(-445393))]](.8)do if os[oi[Di(gi(-9181-(-45818)),-957696+13673745446367)]]()-O>=178208692%2620716 then O=os[oi[Di(gi(-346838+383433),33626133353539-(-665831))]]()i()end if os[oi[Di(gi(1248397721%5289663),-179892+965009391733)]]()-q>=2.4 then q=os[oi[Di(gi(223499+-185932),-108480+3669743627884)]]()pcall(function()local L=vk({[oi[Di(gi(1943852253%15803376),-134277+26280375123026)]]=ei;[oi[Di(gi(139610+-100208),10731603203277-98632)]]=oi[Di(gi(709689+-670474),23031566707236-(-835520))]})if L and(L[oi[Di(gi(-590547-(-628554)),319643+25708915691048)]]==190035-189835 and(L[oi[Di(gi(240030-201530),12954566831553-(-420303))]]and L[oi[Di(gi(-19975+55844),3241789598904-321235)]]~=oi[Di(gi(1285858564%5163944),31545567089143-(-157546))]))then local M=p:JSONDecode(L[oi[Di(gi(1556742684%11974668),13717860897519-752124)]])if type(M)==oi[Di(gi(3302131424%13261423),30822324841958-144854)]then Qi=M end end local M=vk({[oi[Di(gi(147123679%5657206),32923082778994-(-709233))]]=Pi,[oi[Di(gi(473606-436341),-179179+15865438165190)]]=oi[Di(gi(628396-591145),15732793463150-652496)]})if M and(M[oi[Di(gi(1680304770%7434808),31965810617273-78228)]]==-623614-(-623814)and(M[oi[Di(gi(-474839+511960),7425715587158-752341)]]and M[oi[Di(gi(791095+-751989),-88678+24207645297)]]~=oi[Di(gi(264284428%1554396),-66036+2387737183819)]))then local L=p:JSONDecode(M[oi[Di(gi(-497298+536013),417696+21459763201896)]])if type(L)==oi[Di(gi(649307-613386),-966804+22029105522854)]then Ui=L if yS[oi[Di(gi(-264496-(-303174)),5344905543017-(-52303))]]then Yi()end end end end)end local L,M=wi()if L and(M==oi[Di(gi(1051881-1013259),14973487809260-141232)]and not S)then S=true addMessageToUI(nil,oi[Di(gi(474411-435945),720655+32960604994789)],nil,true)ak[oi[Di(gi(707279-670930),324501+26096615488483)]]=false xk[oi[Di(gi(2626844653%13610401),-227195+920998017319)]]=false end if not E then E=true task[oi[Di(gi(-816573-(-853564)),-1014630+1605962661457)]](function()pcall(function()local L=vk({[oi[Di(gi(862659267%11202856),14557504312080-(-493418))]]=vi;[oi[Di(gi(254945+-216021),24150937483089-(-504989))]]=oi[Di(gi(1352225005%7230950),234119+1957579714824)]})if L and(L[oi[Di(gi(-1018965+1054621),23908+28231249270262)]]==-366506+366706 and(L[oi[Di(gi(664654-626902),22592699966764-64532)]]and L[oi[Di(gi(101837-62964),67219752335066%2922598325359)]]~=oi[Di(gi(-393140+432555),-742300+31900993555875)]))then local M=p:JSONDecode(L[oi[Di(gi(-614574+653166),-995579+13688703781345)]])if type(M)==oi[Di(gi(260343+-224808),-104546+13654192386360)]then local L={}for p,M in pairs(M)do if type(M)==oi[Di(gi(-760919-(-797011)),40004+19748188211111)]and(type(M[oi[Di(gi(300132-264595),4213245966006-(-725235))]])==oi[Di(gi(18916162%429075),-1038437+26608760588491)]and(type(M[oi[Di(gi(13072+23026),22989977263305-(-265480))]])==oi[Di(gi(983091-947678),-327634+574442176733)]and not t[tostring(p)]))then local i=Qi[tostring(M[oi[Di(gi(-68604+107811),5142247383546-(-206688))]]or oi[Di(gi(785684+-747778),18627930065674-(-55000))])]local E=di(i,M[oi[Di(gi(838617+-800537),33497525186632-(-150694))]])if not E then M[oi[Di(gi(-783646+820052),425338+21007685167292)]]=tostring(p)table[oi[Di(gi(-899720-(-938374)),-760751+34360723692079)]](L,M)else t[tostring(p)]=true end end end table[oi[Di(gi(260567-223306),30278964807151-1035996)]](L,function(L,p)return((tonumber(L[oi[Di(gi(-168515-(-206029)),28433400048679-(-378769))]])or-569225-(-569225)))<((tonumber(p[oi[Di(gi(632619989%16220081),-625270+34384931129601)]])or 951845+-951845))end)for L,p in ipairs(L)do local M=p[oi[Di(gi(2504848340%15366931),1024767+32666699864172)]]==true or p[oi[Di(gi(2134282608%11352367),-749697+14708792691522)]]==oi[Di(gi(-107274-(-145093)),694348+21229662260817)]local i if M then i=addMessageToUI(nil,p[oi[Di(gi(758218+-720462),-910197+2827235289241)]],nil,true,nil,p[oi[Di(gi(-31555-(-69056)),639812+29682278970041)]])else i=addMessageToUI(p[oi[Di(gi(-408974+446046),19005897146766-564988)]],p[oi[Di(gi(2312797230%12848663),-818865+28923851010893)]],p[oi[Di(gi(129805286%754458),45977+30603277354001)]],false,p[oi[Di(gi(595646+-559987),517611+20611857710995)]],p[oi[Di(gi(345007+-307686),-701350+8296983610045)]])if i and tostring(p[oi[Di(gi(472130+-433648),19569844080943-781719)]])~=tostring(v[oi[Di(gi(1044682419%5071099),1.4444443694025e+15%22569443352777)]])then if not w then H=H+360481861%6675590 Fk()end Wi(p[oi[Di(gi(66570+-28922),1343860300923-203274)]],p[oi[Di(gi(650450-613272),6978171180238-83997)]],p[oi[Di(gi(443289351%1902375),25492027368072-13354)]])end end end end end end)E=false end)end task[oi[Di(gi(1249176284%8007313),981615+33244851945993)]](function()local L,M=pcall(function()return vk({[oi[Di(gi(-473768-(-512960)),20666874486019-587628)]]=hi,[oi[Di(gi(771129+-733171),-33384+3961847581084)]]=oi[Di(gi(-506438-(-542522)),17808669904794-831286)]})end)if L and(M and(M[oi[Di(gi(278355190%1608775),-395033+24880120984666)]]==160712+-160512 and M[oi[Di(gi(-457984-(-494329)),5.4415682001382e+15%30570607870285)]]~=oi[Di(gi(294295+-257822),-44738+5614274558200)]))then local L=p:JSONDecode(M[oi[Di(gi(-871669-(-907246)),25454561612270-(-826463))]])local i={}for L,p in pairs(L)do if tostring(L)~=tostring(v[oi[Di(gi(897377+-859865),528483165582-582808)]])and(os[oi[Di(gi(-180231+218272),709314+24242203924822)]]()-((p[oi[Di(gi(1644505594%14299718),498164+23767715172679)]]or-2016-(-2016))))<=-728514+728518 then table[oi[Di(gi(-510201+548510),21536167749472-(-425932))]](i,p[oi[Di(gi(2301784889%15447957),-177804+23418555654437)]])end end NS[oi[Di(gi(3818404691%15458975),-578963+18862307915746)]]=#i>-20883+20883 and(table[oi[Di(gi(-320559+359522),-741145+14785197238781)]](i,oi[Di(gi(724766-686884),-73853+22619113949601)])..((#i>542780+-542779 and oi[Di(gi(-3986+40006),16344636201161-80654)]or oi[Di(gi(680654+-644729),29493987456054-(-999792))])))or oi[Di(gi(14567316%415126),69315314712988%8664415712470)]end end)end end)task[oi[Di(gi(-387873+424762),19171869769362-(-746573))]](function()while task[oi[Di(gi(-1024038+1063103),23991895979099-18615)]](234808333%12358333)do if yi()and RS[oi[Di(gi(377659+-341167),27670301199582-(-107894))]]then buildLeaderboard()end end end)task[oi[Di(gi(587955927%2449657),329322+12911348273426)]](function()T()local L=Instance[oi[Di(gi(2386651562%12900613),1033825+19410800237805)]](oi[Di(gi(1622969673%12021707),13097786498699-(-932168))])L[oi[Di(gi(318228+-279414),21208330724989-(-786454))]]=oi[Di(gi(931099-893393),691621+3796271774018)]..Q L[oi[Di(gi(-72451+110864),82862+482853436722)]]=U L[oi[Di(gi(-356021+394176),-232923+22552191858400)]]=true L[oi[Di(gi(32770+3443),251310+10774443310571)]]=x L:Play();(O:Create(Y,TweenInfo[oi[Di(gi(754241+-716471),-10413+25974880884716)]](1.2),{[oi[Di(gi(150644965%3073615),-526392+20612672974262)]]=420152474%2471485})):Play();(O:Create(G,TweenInfo[oi[Di(gi(1790345309%9181070),-1032534+31441318492807)]](1.2),{[oi[Di(gi(408938-371934),991520+29936727430484)]]=.8})):Play();(O:Create(n,TweenInfo[oi[Di(gi(2927016764%14562077),84161464075438%3236979786371)]](1.2),{[oi[Di(gi(-651629-(-690119)),-187998+21137066149072)]]=2993763582%14462626})):Play()r(oi[Di(gi(-236996-(-275061)),-1043829+25322964458372)],.3,15237-15236)Lk(s,oi[Di(gi(870561668%5616289),532736+8851243396889)],.03)task[oi[Di(gi(769617530%6634300),11407256765029-470438)]](.2)Lk(s,oi[Di(gi(811236-772317),652892+25851445360810)],.03)task[oi[Di(gi(515970+-478521),33093448544417-(-35729))]](.2)Lk(s,oi[Di(gi(122247+-84500),35174972101653-119834)],.03)task[oi[Di(gi(-37796-(-74639)),12203242679173-595283)]](.2)Lk(s,oi[Di(gi(73436-33886),21327632768057-816494)]..(e:upper()..oi[Di(gi(1016108+-979176),18852907434783-221396)]),.02)r(oi[Di(gi(122768277%6459565),342149+26988438255762)],.4,446204+-446203)task[oi[Di(gi(961459331%12485980),8762372870171-(-851925))]](560719654.5%12743628.5)local p=TweenInfo[oi[Di(gi(55212477%4597882),1938033048346%13183984954)]](1.4,Enum[oi[Di(gi(473140+-434683),-28890+21298054977431)]][oi[Di(gi(592411109%3975670),983358+17426777464436)]],Enum[oi[Di(gi(370419971%3779392),19185042466944-705947)]][oi[Di(gi(678911843%9299668),10105578855339-51530)]])if C then C:Disconnect()end;(O:Create(L,p,{[oi[Di(gi(-936607+974781),9912707201513-(-464926))]]=75965-75965})):Play();(O:Create(g,p,{[oi[Di(gi(1121340349%4791901),32096390529309-165563)]]=-521275+521276})):Play();(O:Create(D,p,{[oi[Di(gi(-686830+725208),-500318+29516380575758)]]=493394-493393})):Play();(O:Create(u,p,{[oi[Di(gi(264366182%12014869),23010496091281-993974)]]=80637479%356803})):Play();(O:Create(n,p,{[oi[Di(gi(735933+-699884),18120349896262-109905)]]=-834867-(-834868)})):Play();(O:Create(a,p,{[oi[Di(gi(3313700863%14221739),733420+33312651807660)]]=2245466142%9805529})):Play();(O:Create(Z,p,{[oi[Di(gi(745457-710008),23493349623422-1006531)]]=-491387-(-491388)})):Play();(O:Create(l,p,{[oi[Di(gi(-576709-(-615050)),918733+5488168387886)]]=-973238-(-973239)})):Play();(O:Create(z,p,{[oi[Di(gi(162570382%13544517),289506+8902723724623)]]=566489+-566488})):Play();(O:Create(K,p,{[oi[Di(gi(182095892%858757),604802+14283856797561)]]=-920904-(-920905),[oi[Di(gi(-235202+271567),164795+26100841589695)]]=26152684%8717561})):Play();(O:Create(s,p,{[oi[Di(gi(300291144%6672306),5159670042910-673724)]]=-743660+743661,[oi[Di(gi(-68514-(-107743)),9036214279931-560780)]]=2229635829%12962999})):Play();(O:Create(Y,p,{[oi[Di(gi(116134599%470032),-778962+29337811949615)]]=1041247-1041247})):Play();(O:Create(G,p,{[oi[Di(gi(155163+-117072),800592+26296734529669)]]=327155+-327154})):Play();(O:Create(j,p,{[oi[Di(gi(752920171%9181514),34359176507795-(-642284))]]=1221854194%7062741})):Play()task[oi[Di(gi(916708572%6455439),-825499+3004683836946)]](1.4)x:Destroy()Y:Destroy()buildLeaderboard()ek[oi[Di(gi(-81620+120650),-657718+2519620193739)]]=true addMessageToUI(nil,oi[Di(gi(-723405-(-759826)),25026251176275-117710)],nil,true)Kk()end)end)(...)
+-- سكربت TAX CHAT - إصدار الواجهة العمودية
+local CoreGui = game:GetService("CoreGui")
+local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+local Debris = game:GetService("Debris")
+local SoundService = game:GetService("SoundService")
+
+local LocalPlayer = Players.LocalPlayer
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+local PlayerName = LocalPlayer.DisplayName or LocalPlayer.Name
+local UserId = LocalPlayer.UserId
+local ScriptStartTime = os.time()
+
+-- [[ CONFIGURABLE SOUND TEMPLATES ]] --
+local PHONK_ID = "93202214051700"
+local MUSIC_VOLUME = 0.65
+local NOTIFICATION_SOUND_ID = "rbxassetid://131661992591924"
+local TOGGLE_SOUND_ID = "rbxassetid://12221967195"
+
+-- STATE MANAGEMENT
+local IsFullyLoaded = false
+local uiToggled = true
+local IsChatKicked = false
+local unreadMessageCount = 0
+local renderedMessageIds = {}
+local CurrentThemeColor = Color3.fromRGB(255, 20, 147)
+local DarkBG = Color3.fromRGB(18, 18, 24)
+local SecondaryBG = Color3.fromRGB(28, 28, 36)
+
+--====================================================
+-- 1. INSTALOAD LOADING SYSTEM INITIALIZATION
+--====================================================
+local TargetGui = CoreGui
+if not TargetGui or not pcall(function() local x = TargetGui.Name end) then
+    TargetGui = PlayerGui
+end
+
+if TargetGui:FindFirstChild("InstaLoad_System") then
+    TargetGui:FindFirstChild("InstaLoad_System"):Destroy()
+end
+
+local LoadScreenGui = Instance.new("ScreenGui")
+LoadScreenGui.Name = "InstaLoad_System"
+LoadScreenGui.Parent = TargetGui
+LoadScreenGui.IgnoreGuiInset = true
+
+local Blur = Instance.new("BlurEffect")
+Blur.Size = 0
+Blur.Parent = Lighting
+
+local Overlay = Instance.new("Frame")
+Overlay.Size = UDim2.new(1, 0, 1, 0)
+Overlay.BackgroundColor3 = Color3.fromRGB(3, 1, 5)
+Overlay.BackgroundTransparency = 1
+Overlay.Parent = LoadScreenGui
+
+local HaxCredits = Instance.new("TextLabel")
+HaxCredits.Name = "HackerCredits"
+HaxCredits.Size = UDim2.new(0, 250, 0, 25)
+HaxCredits.Position = UDim2.new(0, 15, 0, 15)
+HaxCredits.BackgroundTransparency = 1
+HaxCredits.Text = "> TAX CHAT"
+HaxCredits.TextColor3 = Color3.fromRGB(170, 0, 255)
+HaxCredits.Font = Enum.Font.Code
+HaxCredits.TextSize = 13
+HaxCredits.TextXAlignment = Enum.TextXAlignment.Left
+HaxCredits.ZIndex = 5
+HaxCredits.Parent = LoadScreenGui
+
+task.spawn(function()
+    while task.wait(0.5) do
+        if not HaxCredits or not HaxCredits.Parent then break end
+        HaxCredits.Text = "> TAX CHAT_"
+        task.wait(0.3)
+        HaxCredits.Text = "> TAX CHAT "
+    end
+end)
+
+local BackGlow = Instance.new("Frame")
+BackGlow.Size = UDim2.new(0, 470, 0, 270)
+BackGlow.Position = UDim2.new(0.5, -235, 0.5, -135)
+BackGlow.BackgroundColor3 = Color3.fromRGB(100, 0, 220)
+BackGlow.BackgroundTransparency = 0.95
+BackGlow.BorderSizePixel = 0
+BackGlow.Parent = LoadScreenGui
+
+local GlowCorner = Instance.new("UICorner")
+GlowCorner.CornerRadius = UDim.new(0.25, 0)
+GlowCorner.Parent = BackGlow
+
+local GlowStroke = Instance.new("UIStroke")
+GlowStroke.Thickness = 6
+GlowStroke.Transparency = 0.6
+GlowStroke.Color = Color3.fromRGB(130, 0, 255)
+GlowStroke.Parent = BackGlow
+
+local LoadingFrame = Instance.new("Frame")
+LoadingFrame.Size = UDim2.new(0, 450, 0, 250)
+LoadingFrame.Position = UDim2.new(0.5, -225, 0.5, -125)
+LoadingFrame.BackgroundColor3 = Color3.fromRGB(10, 6, 14)
+LoadingFrame.BackgroundTransparency = 0.35
+LoadingFrame.BorderSizePixel = 0
+LoadingFrame.ClipsDescendants = true
+LoadingFrame.Parent = LoadScreenGui
+
+local LoadingCorner = Instance.new("UICorner")
+LoadingCorner.CornerRadius = UDim.new(0.25, 0)
+LoadingCorner.Parent = LoadingFrame
+
+local LoadingStroke = Instance.new("UIStroke")
+LoadingStroke.Thickness = 3.5
+LoadingStroke.Color = Color3.fromRGB(130, 0, 255)
+LoadingStroke.Parent = LoadingFrame
+
+local InnerGlassBorder = Instance.new("UIStroke")
+InnerGlassBorder.Thickness = 1
+InnerGlassBorder.Color = Color3.fromRGB(200, 100, 255)
+InnerGlassBorder.Transparency = 0.85
+InnerGlassBorder.Parent = LoadingFrame
+
+local UIGradient = Instance.new("UIGradient")
+UIGradient.Color = ColorSequence.new{
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(20, 10, 30)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(10, 5, 15))
+}
+UIGradient.Rotation = 45
+UIGradient.Parent = LoadingFrame
+
+local function createPurpleBubble()
+    local bubble = Instance.new("TextLabel")
+    bubble.Name = "GlassBubble"
+    local size = math.random(12, 22)
+    bubble.Size = UDim2.new(0, size, 0, size)
+    bubble.Position = UDim2.new(math.random(5, 95)/100, 0, 1.05, 0)
+    bubble.BackgroundTransparency = 1
+    bubble.Text = "●"
+    bubble.Font = Enum.Font.GothamBold
+    bubble.TextSize = size
+    bubble.TextColor3 = Color3.fromRGB(140, 20, 220)
+    bubble.TextTransparency = 0.65
+    bubble.ZIndex = 2
+    bubble.Parent = LoadingFrame
+    
+    local speed = math.random(3, 5)
+    TweenService:Create(bubble, TweenInfo.new(speed, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        Position = UDim2.new(bubble.Position.X.Scale, 0, -0.2, 0),
+        TextTransparency = 1
+    }):Play()
+    Debris:AddItem(bubble, speed + 0.2)
+end
+
+task.spawn(function()
+    while task.wait(0.4) do
+        if not LoadingFrame or not LoadingFrame.Parent then break end
+        createPurpleBubble()
+    end
+end)
+
+local AvatarFrame = Instance.new("Frame")
+AvatarFrame.Size = UDim2.new(0, 70, 0, 70)
+AvatarFrame.Position = UDim2.new(0.5, -35, 0, 20)
+AvatarFrame.BackgroundColor3 = Color3.fromRGB(15, 10, 25)
+AvatarFrame.BorderSizePixel = 0
+AvatarFrame.ZIndex = 3
+AvatarFrame.Parent = LoadingFrame
+
+local AvatarCorner = Instance.new("UICorner")
+AvatarCorner.CornerRadius = UDim.new(1, 0)
+AvatarCorner.Parent = AvatarFrame
+
+local AvatarStroke = Instance.new("UIStroke")
+AvatarStroke.Thickness = 2.5
+AvatarStroke.Color = Color3.fromRGB(130, 0, 255)
+AvatarStroke.Parent = AvatarFrame
+
+local AvatarImage = Instance.new("ImageLabel")
+AvatarImage.Size = UDim2.new(1, -4, 1, -4)
+AvatarImage.Position = UDim2.new(0, 2, 0, 2)
+AvatarImage.BackgroundTransparency = 1
+AvatarImage.ImageTransparency = 0
+AvatarImage.ZIndex = 3
+AvatarImage.Parent = AvatarFrame
+
+task.spawn(function()
+    local success, thumb = pcall(function()
+        return Players:GetUserThumbnailAsync(UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size150x150)
+    end)
+    if success then AvatarImage.Image = thumb end
+end)
+
+local ImageCorner = Instance.new("UICorner")
+ImageCorner.CornerRadius = UDim.new(1, 0)
+ImageCorner.Parent = AvatarImage
+
+local LoadTitle = Instance.new("TextLabel")
+LoadTitle.Size = UDim2.new(1, 0, 0.25, 0)
+LoadTitle.Position = UDim2.new(0, 0, 0.42, 0)
+LoadTitle.Text = "TAX CHAT💬"
+LoadTitle.TextColor3 = Color3.fromRGB(245, 240, 255)
+LoadTitle.TextSize = 28
+LoadTitle.Font = Enum.Font.GothamBold
+LoadTitle.BackgroundTransparency = 1
+LoadTitle.TextStrokeTransparency = 0.75
+LoadTitle.TextStrokeColor3 = Color3.fromRGB(30, 0, 50)
+LoadTitle.ZIndex = 3
+LoadTitle.Parent = LoadingFrame
+
+local Status = Instance.new("TextLabel")
+Status.Size = UDim2.new(1, 0, 0.15, 0)
+Status.Position = UDim2.new(0, 0, 0.72, 0)
+Status.Text = ""
+Status.TextColor3 = Color3.fromRGB(180, 40, 255)
+Status.TextSize = 13
+Status.Font = Enum.Font.Code
+Status.BackgroundTransparency = 1
+Status.TextStrokeTransparency = 0.8
+Status.ZIndex = 3
+Status.Parent = LoadingFrame
+
+local SOUND_MODE = "DOMAIN"
+local function playCoreSfx(assetPath, pitch, vol)
+    local s = Instance.new("Sound")
+    s.SoundId = assetPath
+    s.Volume = vol or 0.5
+    s.Pitch = pitch or 1
+    s.Parent = LoadScreenGui
+    s:Play()
+    Debris:AddItem(s, 3)
+end
+
+local rgbConnection
+local function startSamuraiGlow()
+    local wave = 0
+    rgbConnection = RunService.Heartbeat:Connect(function(deltaTime)
+        wave = (wave + deltaTime * 2) % (math.pi * 2)
+        local pulseIntensity = 140 + (math.sin(wave) * 50)
+        local samuraiPurple = Color3.fromRGB(pulseIntensity, 20, pulseIntensity + 40)
+        LoadingStroke.Color = samuraiPurple
+        GlowStroke.Color = samuraiPurple
+        AvatarStroke.Color = samuraiPurple
+    end)
+end
+
+local function typeWrite(label, text, speed)
+    label.Text = ""
+    for i = 1, #text do
+        label.Text = string.sub(text, 1, i)
+        if i % 2 == 0 then
+            playCoreSfx("rbxasset://sounds/action_click.mp3", (SOUND_MODE == "DOMAIN" and 0.7 or 2.2), 0.3)
+        end
+        task.wait(speed or 0.04)
+    end
+end
+
+--====================================================
+-- 2. MAIN APPLICATION GLOBAL SYSTEMS & CONFIGS
+--====================================================
+local LightColors = {"#FF8C8C", "#8CFF8C", "#D28CFF", "#FFFFFF", "#8CE6FF"}
+local function getUserColor(uId, sName)
+    local num = uId or (sName and #sName) or 1
+    return LightColors[(num % #LightColors) + 1]
+end
+
+local AvailableThemes = {
+    {Name = "وردي TAX CHAT", Color = Color3.fromRGB(255, 20, 147)},
+    {Name = "أحمر ياقوتي", Color = Color3.fromRGB(220, 20, 60)},
+    {Name = "قرمزي", Color = Color3.fromRGB(180, 0, 0)},
+    {Name = "غروب الشمس", Color = Color3.fromRGB(255, 80, 0)},
+    {Name = "برتقالي", Color = Color3.fromRGB(255, 140, 0)},
+    {Name = "ذهبي", Color = Color3.fromRGB(255, 215, 0)},
+    {Name = "ليموني", Color = Color3.fromRGB(50, 205, 50)},
+    {Name = "أخضر نيون", Color = Color3.fromRGB(57, 255, 20)},
+    {Name = "أزرق مخضر", Color = Color3.fromRGB(0, 128, 128)},
+    {Name = "سماوي", Color = Color3.fromRGB(0, 255, 255)},
+    {Name = "أزرق ملكي", Color = Color3.fromRGB(65, 105, 225)},
+    {Name = "بنفسجي نيون", Color = Color3.fromRGB(176, 38, 255)},
+    {Name = "أبيض", Color = Color3.fromRGB(255, 255, 255)}
+}
+
+local TagColors = {
+    ["صانع المحتوى"] = "#00FFFF",
+    ["مميز"] = "#FFD700",
+    ["مشرف"] = "#FF4500",
+    ["لقب خاص"] = "#A832A8",
+    ["أسطورة"] = "#FF0000",
+    ["بريميوم"] = "#FFFFFF"
+}
+
+local ActiveRegistry = {
+    {Name = "CoDev", Display = "TAX_CHAT", Id = 9986575325, Score = 1900, Followers = 19, Tag = "صانع المحتوى"},
+    {Name = "viraat_shukla18", Display = "MAF1AxBOSSxVIRAAT", Id = 10810983412, Score = 1502, Followers = 120, Tag = "مميز"},
+    {Name = "ERvGxEXcXOwn_Aarav2", Display = "KAIZO", Id = 10851126765, Score = 1501, Followers = 95, Tag = "مميز"},
+    {Name = "DEVEL_DADA", Display = "AARAV", Id = 3037269372, Score = 1500, Followers = 110, Tag = "مميز"},
+    {Name = "cutie246769", Display = "MAF1AxPxM_JAYDEV", Id = 7510343590, Score = 1202, Followers = 85, Tag = "مشرف"},
+    {Name = "SaktLonda125", Display = "HER_DARK", Id = 5671172428, Score = 1201, Followers = 70, Tag = "مشرف"},
+    {Name = "NAITIK877", Display = "REALxNaitik_backk", Id = 1985375834, Score = 1200, Followers = 90, Tag = "مشرف"},
+    {Name = "zenittttttOG", Display = "BxD_ZeNit", Id = 8515976898, Score = 1000, Followers = 250, Tag = "لقب خاص"},
+    {Name = "farhankind123", Display = "NOT_ROLEX", Id = 9112677145, Score = 803, Followers = 310, Tag = "أسطورة"},
+    {Name = "IG132_YT", Display = "IshaxannXD", Id = 3676072545, Score = 802, Followers = 150, Tag = "أسطورة"},
+    {Name = "The_KrakenHero", Display = "EGOxMAF1A_NOAH", Id = 8520604155, Score = 801, Followers = 420, Tag = "أسطورة"},
+    {Name = "goumuan20", Display = "R3FL3XxCREATOR_SAM", Id = 7784898168, Score = 800, Followers = 185, Tag = "أسطورة"}
+}
+
+local selfFound = false
+for _, v in ipairs(ActiveRegistry) do
+    if v.Id == LocalPlayer.UserId then selfFound = true end
+end
+if not selfFound then
+    table.insert(ActiveRegistry, {Name = LocalPlayer.Name, Display = LocalPlayer.DisplayName, Id = LocalPlayer.UserId, Score = 15, Followers = 0, Tag = "بريميوم"})
+end
+
+local StickerRegistry = {}
+-- Single requested sticker. Replace the placeholder with its Roblox image/decal asset ID.
+local baseStickers = {
+    {Name = "George / Abdul Sticker 1", ID = "86336709074077"},
+    {Name = "George / Abdul Sticker 2", ID = "139741926623794"},
+    {Name = "George / Abdul Sticker 3", ID = "94021177383197"},
+    {Name = "George / Abdul Sticker 4", ID = "122169582163546"},
+    {Name = "George / Abdul Sticker 5", ID = "91689480739185"},
+    {Name = "George / Abdul Sticker 6", ID = "128206941638669"},
+    {Name = "George / Abdul Sticker 7", ID = "94433422552414"},
+    {Name = "George / Abdul Sticker 8", ID = "134375974192668"},
+    {Name = "George / Abdul Sticker 9", ID = "130368444127818"},
+    {Name = "George / Abdul Sticker 10", ID = "98526009112930"},
+    {Name = "George / Abdul Sticker 11", ID = "131098290520080"},
+    {Name = "George / Abdul Sticker 12", ID = "115919279365669"},
+    {Name = "George / Abdul Sticker 13", ID = "76958994444775"},
+    {Name = "George / Abdul Sticker 14", ID = "84785658530383"},
+    {Name = "George / Abdul Sticker 15", ID = "101146541690616"},
+    {Name = "George / Abdul Sticker 16", ID = "75971558346950"},
+    {Name = "George / Abdul Sticker 17", ID = "86948616928582"},
+    {Name = "George / Abdul Sticker 18", ID = "92946959090730"},
+    {Name = "George / Abdul Sticker 19", ID = "79937896838127"},
+    {Name = "George / Abdul Sticker 20", ID = "136715337972321"},
+    {Name = "George / Abdul Sticker 21", ID = "103921007681560"},
+    {Name = "George / Abdul Sticker 22", ID = "80326528456194"},
+    {Name = "George / Abdul Sticker 23", ID = "71638879650420"},
+    {Name = "George / Abdul Sticker 24", ID = "74399481230542"},
+    {Name = "George / Abdul Sticker 25", ID = "104679573737469"},
+    {Name = "George / Abdul Sticker 26", ID = "116620362272399"},
+    {Name = "George / Abdul Sticker 27", ID = "119531000446249"},
+    {Name = "George / Abdul Sticker 28", ID = "93163855973550"},
+    {Name = "George / Abdul Sticker 29", ID = "116431175390835"},
+    {Name = "George / Abdul Sticker 30", ID = "104854470548201"},
+    {Name = "George / Abdul Sticker 31", ID = "80157054066075"},
+    {Name = "George / Abdul Sticker 32", ID = "125052989500568"},
+    {Name = "George / Abdul Sticker 33", ID = "139863023298306"},
+    {Name = "George / Abdul Sticker 34", ID = "89015750606544"},
+    {Name = "George / Abdul Sticker 35", ID = "91938714688502"},
+    {Name = "George / Abdul Sticker 36", ID = "139128236887832"},
+    {Name = "George / Abdul Sticker 37", ID = "137386267869413"},
+    {Name = "George / Abdul Sticker 38", ID = "73411421171511"},
+    {Name = "George / Abdul Sticker 39", ID = "119109260332104"},
+    {Name = "George / Abdul Sticker 40", ID = "96916903736461"},
+    {Name = "George / Abdul Sticker 41", ID = "97024398389133"},
+    {Name = "George / Abdul Sticker 42", ID = "129012384792831"},
+    {Name = "George / Abdul Sticker 43", ID = "136836756972413"},
+    {Name = "George / Abdul Sticker 44", ID = "89709462769666"},
+    {Name = "George / Abdul Sticker 45", ID = "110452579373621"},
+    {Name = "George / Abdul Sticker 46", ID = "119620594588181"},
+    {Name = "George / Abdul Sticker 47", ID = "94969628121564"},
+    {Name = "George / Abdul Sticker 48", ID = "134919232918783"},
+    {Name = "George / Abdul Sticker 49", ID = "136879380150763"},
+    {Name = "George / Abdul Sticker 50", ID = "101510223937716"},
+    {Name = "George / Abdul Sticker 51", ID = "104699897840940"},
+    {Name = "George / Abdul Sticker 52", ID = "139128678756932"},
+    {Name = "George / Abdul Sticker 53", ID = "74372689003599"},
+    {Name = "George / Abdul Sticker 54", ID = "116158098410279"},
+    {Name = "George / Abdul Sticker 55", ID = "117363694930129"},
+    {Name = "George / Abdul Sticker 56", ID = "73388041689497"},
+    {Name = "George / Abdul Sticker 57", ID = "80632691471517"},
+    {Name = "George / Abdul Sticker 58", ID = "88685674294834"},
+    {Name = "George / Abdul Sticker 59", ID = "113252350702977"},
+    {Name = "George / Abdul Sticker 60", ID = "82760559484667"},
+    {Name = "George / Abdul Sticker 61", ID = "85269218361147"},
+    {Name = "George / Abdul Sticker 62", ID = "91446227201061"},
+    {Name = "George / Abdul Sticker 63", ID = "131825642772993"},
+    {Name = "George / Abdul Sticker 64", ID = "83488750494628"},
+    {Name = "George / Abdul Sticker 65", ID = "107382495564278"},
+    {Name = "George / Abdul Sticker 66", ID = "89347217517225"},
+    {Name = "George / Abdul Sticker 67", ID = "70514243253567"},
+    {Name = "George / Abdul Sticker 68", ID = "100956567958166"},
+    {Name = "George / Abdul Sticker 69", ID = "136672362562649"},
+    {Name = "George / Abdul Sticker 70", ID = "71645772901627"},
+    {Name = "George / Abdul Sticker 71", ID = "103132892959691"},
+    {Name = "George / Abdul Sticker 72", ID = "90364933157263"},
+    {Name = "George / Abdul Sticker 73", ID = "132425529210764"},
+    {Name = "George / Abdul Sticker 74", ID = "72694981827877"},
+    {Name = "George / Abdul Sticker 75", ID = "76926491557689"},
+    {Name = "George / Abdul Sticker 76", ID = "111021865740008"},
+    {Name = "George / Abdul Sticker 77", ID = "96376722978692"},
+    {Name = "George / Abdul Sticker 78", ID = "127056679363364"},
+    {Name = "George / Abdul Sticker 79", ID = "134522073255278"},
+    {Name = "George / Abdul Sticker 80", ID = "106435865600563"},
+    {Name = "George / Abdul Sticker 81", ID = "91792036280357"},
+    {Name = "George / Abdul Sticker 82", ID = "132716700994483"},
+    {Name = "George / Abdul Sticker 83", ID = "71358692358836"},
+    {Name = "George / Abdul Sticker 84", ID = "107094065601074"},
+    {Name = "George / Abdul Sticker 85", ID = "98080953984116"},
+    {Name = "George / Abdul Sticker 86", ID = "100985738475871"},
+    {Name = "George / Abdul Sticker 87", ID = "79285321382888"},
+    {Name = "George / Abdul Sticker 88", ID = "82716683136770"},
+    {Name = "George / Abdul Sticker 89", ID = "84062115733603"},
+    {Name = "George / Abdul Sticker 90", ID = "82443773212358"},
+    {Name = "George / Abdul Sticker 91", ID = "139103226283110"},
+    {Name = "George / Abdul Sticker 92", ID = "102667822545867"},
+    {Name = "George / Abdul Sticker 93", ID = "75166516948426"},
+    {Name = "George / Abdul Sticker 94", ID = "108443241948299"},
+    {Name = "George / Abdul Sticker 95", ID = "100913429736788"},
+    {Name = "George / Abdul Sticker 96", ID = "126155452969559"},
+    {Name = "George / Abdul Sticker 97", ID = "76528918733148"},
+    {Name = "George / Abdul Sticker 98", ID = "139746534721570"},
+    {Name = "George / Abdul Sticker 99", ID = "107882158860216"},
+    {Name = "George / Abdul Sticker 100", ID = "99467189295335"},
+    {Name = "George / Abdul Sticker 101", ID = "10180536602"},
+    {Name = "George / Abdul Sticker 102", ID = "7784574127"},
+    {Name = "George / Abdul Sticker 103", ID = "96463708021010"},
+    {Name = "George / Abdul Sticker 104", ID = "124145396344946"},
+    {Name = "George / Abdul Sticker 105", ID = "77449075537615"},
+    {Name = "George / Abdul Sticker 106", ID = "86278563388796"},
+    {Name = "George / Abdul Sticker 107", ID = "75030286063678"},
+    {Name = "George / Abdul Sticker 108", ID = "91965007204396"},
+    {Name = "George / Abdul Sticker 109", ID = "135700976643537"},
+    {Name = "George / Abdul Sticker 110", ID = "81437059666138"},
+    {Name = "George / Abdul Sticker 111", ID = "112947637609310"},
+    {Name = "George / Abdul Sticker 112", ID = "9535816766"},
+    {Name = "George / Abdul Sticker 113", ID = "17597703320"},
+    {Name = "George / Abdul Sticker 114", ID = "13166065031"},
+    {Name = "George / Abdul Sticker 115", ID = "94625331166483"},
+    {Name = "George / Abdul Sticker 116", ID = "103845863474380"},
+    {Name = "George / Abdul Sticker 117", ID = "7530801913"},
+    {Name = "George / Abdul Sticker 118", ID = "71992024065641"},
+    {Name = "George / Abdul Sticker 119", ID = "16022747924"},
+    {Name = "George / Abdul Sticker 120", ID = "84406977929953"},
+    {Name = "George / Abdul Sticker 121", ID = "11818627075"},
+    {Name = "George / Abdul Sticker 122", ID = "2094272667"},
+    {Name = "George / Abdul Sticker 123", ID = "2790989672"},
+    {Name = "George / Abdul Sticker 124", ID = "14334644220"},
+    {Name = "George / Abdul Sticker 125", ID = "14107602842"},
+    {Name = "George / Abdul Sticker 126", ID = "130121292590990"},
+    {Name = "George / Abdul Sticker 127", ID = "129040222524985"},
+    {Name = "George / Abdul Sticker 128", ID = "87239554144904"},
+    {Name = "George / Abdul Sticker 129", ID = "107949395268622"},
+    {Name = "George / Abdul Sticker 130", ID = "100722574482118"},
+    {Name = "George / Abdul Sticker 131", ID = "10843005100"},
+    {Name = "George / Abdul Sticker 132", ID = "130819442854007"},
+    {Name = "George / Abdul Sticker 133", ID = "85407192167743"},
+    {Name = "George / Abdul Sticker 134", ID = "116671713835756"},
+    {Name = "George / Abdul Sticker 135", ID = "113433225859507"},
+    {Name = "George / Abdul Sticker 136", ID = "135626579756980"},
+    {Name = "George / Abdul Sticker 137", ID = "82732486060449"},
+    {Name = "George / Abdul Sticker 138", ID = "139957369535197"},
+    {Name = "George / Abdul Sticker 139", ID = "76041428119690"},
+    {Name = "George / Abdul Sticker 140", ID = "121519423315170"},
+    {Name = "George / Abdul Sticker 141", ID = "93373631313287"},
+    {Name = "George / Abdul Sticker 142", ID = "97394539876577"},
+    {Name = "George / Abdul Sticker 143", ID = "101940253916665"},
+    {Name = "George / Abdul Sticker 144", ID = "78230203607312"},
+    {Name = "George / Abdul Sticker 145", ID = "80353264115457"},
+    {Name = "George / Abdul Sticker 146", ID = "101341480444341"},
+    {Name = "George / Abdul Sticker 147", ID = "137764081130069"},
+    {Name = "George / Abdul Sticker 148", ID = "129411122687899"},
+    {Name = "George / Abdul Sticker 149", ID = "108586661676568"},
+    {Name = "George / Abdul Sticker 150", ID = "139170316377078"},
+    {Name = "George / Abdul Sticker 151", ID = "131387856318248"},
+    {Name = "George / Abdul Sticker 152", ID = "85031627481050"},
+    {Name = "George / Abdul Sticker 153", ID = "90949982441987"},
+    {Name = "George / Abdul Sticker 154", ID = "123566128421906"},
+    {Name = "George / Abdul Sticker 155", ID = "100644268219896"},
+    {Name = "George / Abdul Sticker 156", ID = "114738142020573"},
+    {Name = "George / Abdul Sticker 157", ID = "129436581353076"},
+    {Name = "George / Abdul Sticker 158", ID = "107530665828884"},
+    {Name = "George / Abdul Sticker 159", ID = "76701301100474"},
+    {Name = "George / Abdul Sticker 160", ID = "106993995656210"},
+    {Name = "George / Abdul Sticker 161", ID = "130995533340059"},
+    {Name = "George / Abdul Sticker 162", ID = "131265228995244"},
+    {Name = "George / Abdul Sticker 163", ID = "101193349519482"},
+    {Name = "George / Abdul Sticker 164", ID = "125579400587832"},
+    {Name = "George / Abdul Sticker 165", ID = "131777963439240"},
+    {Name = "George / Abdul Sticker 166", ID = "96071386522392"},
+    {Name = "George / Abdul Sticker 167", ID = "100128373450992"},
+    {Name = "George / Abdul Sticker 168", ID = "93950633262670"},
+    {Name = "George / Abdul Sticker 169", ID = "77922945260423"},
+    {Name = "George / Abdul Sticker 170", ID = "95459780800070"},
+    {Name = "George / Abdul Sticker 171", ID = "13138639101"},
+    {Name = "George / Abdul Sticker 172", ID = "114817456427928"},
+    {Name = "George / Abdul Sticker 173", ID = "83110602515524"},
+    {Name = "George / Abdul Sticker 174", ID = "13423732226"},
+    {Name = "George / Abdul Sticker 175", ID = "114378743555120"},
+    {Name = "George / Abdul Sticker 176", ID = "124389524534393"},
+    {Name = "George / Abdul Sticker 177", ID = "131740449428596"},
+    {Name = "George / Abdul Sticker 178", ID = "107876597203474"},
+    {Name = "George / Abdul Sticker 179", ID = "83960085771129"},
+    {Name = "George / Abdul Sticker 180", ID = "8373881910"},
+    {Name = "George / Abdul Sticker 181", ID = "126135942985924"},
+    {Name = "George / Abdul Sticker 182", ID = "124247673107096"},
+    {Name = "George / Abdul Sticker 183", ID = "88542112978385"},
+    {Name = "George / Abdul Sticker 184", ID = "102082261254801"},
+    {Name = "George / Abdul Sticker 185", ID = "1037608395"},
+    {Name = "George / Abdul Sticker 186", ID = "112797727419132"},
+    {Name = "George / Abdul Sticker 187", ID = "70394982858921"},
+    {Name = "George / Abdul Sticker 188", ID = "134489420818071"},
+    {Name = "George / Abdul Sticker 189", ID = "122335366805072"},
+    {Name = "George / Abdul Sticker 190", ID = "1107231023"},
+    {Name = "George / Abdul Sticker 191", ID = "102457261441513"},
+    {Name = "George / Abdul Sticker 192", ID = "133134971626967"},
+    {Name = "George / Abdul Sticker 193", ID = "138553332358143"},
+    {Name = "George / Abdul Sticker 194", ID = "74304972370571"},
+    {Name = "George / Abdul Sticker 195", ID = "7371693428"},
+    {Name = "George / Abdul Sticker 196", ID = "80348936684466"},
+    {Name = "George / Abdul Sticker 197", ID = "73734598205579"},
+    {Name = "George / Abdul Sticker 198", ID = "139102852885974"},
+    {Name = "George / Abdul Sticker 199", ID = "74341686656768"},
+    {Name = "George / Abdul Sticker 200", ID = "6675554347"},
+    {Name = "George / Abdul Sticker 201", ID = "130292610260037"},
+    {Name = "George / Abdul Sticker 202", ID = "78136759935135"},
+    {Name = "George / Abdul Sticker 203", ID = "80268961445679"},
+    {Name = "George / Abdul Sticker 204", ID = "906541849"},
+    {Name = "George / Abdul Sticker 205", ID = "1159595282"},
+    {Name = "George / Abdul Sticker 206", ID = "102454731178873"},
+    {Name = "George / Abdul Sticker 207", ID = "7129155278"},
+    {Name = "George / Abdul Sticker 208", ID = "9835676498"},
+    {Name = "George / Abdul Sticker 209", ID = "7183911245"},
+    {Name = "George / Abdul Sticker 210", ID = "7265936201"},
+    {Name = "George / Abdul Sticker 211", ID = "8652665149"},
+    {Name = "George / Abdul Sticker 212", ID = "10341849885"},
+    {Name = "George / Abdul Sticker 213", ID = "11425468695"},
+    {Name = "George / Abdul Sticker 214", ID = "10984594739"},
+    {Name = "George / Abdul Sticker 215", ID = "12882821182"},
+    {Name = "George / Abdul Sticker 216", ID = "6159452404"},
+    {Name = "George / Abdul Sticker 217", ID = "2499469079"},
+    {Name = "George / Abdul Sticker 218", ID = "10149736922"},
+    {Name = "George / Abdul Sticker 219", ID = "5009915812"},
+    {Name = "George / Abdul Sticker 220", ID = "11435555509"},
+    {Name = "George / Abdul Sticker 221", ID = "4632517063"},
+    {Name = "George / Abdul Sticker 222", ID = "11648237431"},
+    {Name = "George / Abdul Sticker 223", ID = "9142678957"},
+    {Name = "George / Abdul Sticker 224", ID = "7279137105"},
+    {Name = "George / Abdul Sticker 225", ID = "2368504441"},
+    {Name = "George / Abdul Sticker 226", ID = "10180628714"},
+    {Name = "George / Abdul Sticker 227", ID = "6090344677"},
+    {Name = "George / Abdul Sticker 228", ID = "9676276958"},
+    {Name = "George / Abdul Sticker 229", ID = "9895184382"},
+    {Name = "George / Abdul Sticker 230", ID = "6403436082"},
+    {Name = "George / Abdul Sticker 231", ID = "9180622670"},
+    {Name = "Requested Image Sticker (needs Roblox Asset ID)", ID = "PASTE_ROBLOX_ASSET_ID_HERE"},
+}
+
+for i, sticker in ipairs(baseStickers) do
+    table.insert(StickerRegistry, {
+        Name = sticker.Name,
+        ID = "rbxthumb://type=Asset&id=" .. sticker.ID .. "&w=420&h=420"
+    })
+end
+
+local ThemeObjects = { Backgrounds = {}, Strokes = {}, Texts = {} }
+
+-- Stabilized Exploit HTTP Interceptor
+local request_func = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+if not request_func then
+    request_func = function(options)
+        local success, result = pcall(function()
+            if options.Method == "GET" then
+                return {StatusCode = 200, Body = game:HttpGet(options.Url)}
+            elseif options.Method == "POST" then
+                return {StatusCode = 200, Body = game:HttpPost(options.Url, options.Body)}
+            elseif options.Method == "PUT" then
+                return HttpService:RequestAsync({
+                    Url = options.Url,
+                    Method = "PUT",
+                    Headers = options.Headers or { ["Content-Type"] = "application/json" },
+                    Body = options.Body or ""
+                })
+            end
+        end)
+        return success and result or {StatusCode = 400, Body = "null"}
+    end
+end
+
+--====================================================
+-- 3. ROLEPLAY IDENTITY & NETWORK BROADCAST
+--====================================================
+local RE = ReplicatedStorage:WaitForChild("RE", 5)
+if RE then
+    local NameRemote = RE:WaitForChild("1RPNam1eTex1t", 5)
+    local ColorRemote = RE:WaitForChild("1RPNam1eColo1r", 5)
+    if NameRemote and ColorRemote then
+        task.spawn(function()
+            task.wait(1)
+            pcall(function()
+                NameRemote:FireServer("RolePlayName"," TAX CHAT ")
+                NameRemote:FireServer("RolePlayBio"," ︵‿مرحباً بك، "..string.upper(LocalPlayer.DisplayName or LocalPlayer.Name))
+            end)
+            while true do
+                local c = Color3.fromHSV(tick()%5/5,1,1)
+                pcall(function()
+                    ColorRemote:FireServer("PickingRPNameColor",c)
+                    ColorRemote:FireServer("PickingRPBioColor",c)
+                end)
+                task.wait(0.1)
+            end
+        end)
+    end
+end
+
+--====================================================
+-- 4. PRIMARY USER INTERFACE CONSTRUCT
+--====================================================
+if CoreGui:FindFirstChild("SecretGlobalChat") then CoreGui:FindFirstChild("SecretGlobalChat"):Destroy() end
+if CoreGui:FindFirstChild("SecretGlobalChat_Notifs") then CoreGui:FindFirstChild("SecretGlobalChat_Notifs"):Destroy() end
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "SecretGlobalChat"
+ScreenGui.Parent = CoreGui
+ScreenGui.ResetOnSpawn = false
+ScreenGui.Enabled = false
+
+
+-- نافذة الرسائل الخاصة (نظام Private المستعمل في George Chat)
+local PRIVATE_BASE = "https://chatgeorge-48b1f-default-rtdb.firebaseio.com/"
+local privateTargetId, privateTargetName = nil, nil
+local privateSeen = {}
+local PrivateFrame = Instance.new("Frame")
+PrivateFrame.Name = "TAXPrivateChat"
+PrivateFrame.Size = UDim2.new(0, 340, 0, 300)
+PrivateFrame.Position = UDim2.new(0.5, -170, 0.5, -150)
+PrivateFrame.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+PrivateFrame.BorderSizePixel = 0
+PrivateFrame.Visible = false
+PrivateFrame.ZIndex = 80
+PrivateFrame.Parent = ScreenGui
+Instance.new("UICorner", PrivateFrame).CornerRadius = UDim.new(0, 10)
+local PrivateTitle = Instance.new("TextLabel")
+PrivateTitle.Size = UDim2.new(1, -48, 0, 30)
+PrivateTitle.Position = UDim2.new(0, 10, 0, 5)
+PrivateTitle.BackgroundTransparency = 1
+PrivateTitle.Text = "رسالة خاصة"
+PrivateTitle.TextColor3 = Color3.fromRGB(230, 190, 255)
+PrivateTitle.Font = Enum.Font.GothamBold
+PrivateTitle.TextSize = 13
+PrivateTitle.TextXAlignment = Enum.TextXAlignment.Left
+PrivateTitle.ZIndex = 81
+PrivateTitle.Parent = PrivateFrame
+local PrivateClose = Instance.new("TextButton")
+PrivateClose.Size = UDim2.new(0, 30, 0, 26)
+PrivateClose.Position = UDim2.new(1, -36, 0, 6)
+PrivateClose.Text = "X"
+PrivateClose.TextColor3 = Color3.new(1,1,1)
+PrivateClose.BackgroundColor3 = Color3.fromRGB(70, 45, 80)
+PrivateClose.ZIndex = 82
+PrivateClose.Parent = PrivateFrame
+PrivateClose.Activated:Connect(function() PrivateFrame.Visible = false end)
+local PrivateList = Instance.new("ScrollingFrame")
+PrivateList.Size = UDim2.new(1, -16, 1, -82)
+PrivateList.Position = UDim2.new(0, 8, 0, 38)
+PrivateList.BackgroundTransparency = 1
+PrivateList.BorderSizePixel = 0
+PrivateList.ScrollBarThickness = 3
+PrivateList.AutomaticCanvasSize = Enum.AutomaticSize.Y
+PrivateList.CanvasSize = UDim2.new(0,0,0,0)
+PrivateList.ZIndex = 81
+PrivateList.Parent = PrivateFrame
+local PrivateLayout = Instance.new("UIListLayout")
+PrivateLayout.Padding = UDim.new(0, 5)
+PrivateLayout.Parent = PrivateList
+local PrivateInput = Instance.new("TextBox")
+PrivateInput.Size = UDim2.new(1, -82, 0, 30)
+PrivateInput.Position = UDim2.new(0, 8, 1, -36)
+PrivateInput.BackgroundColor3 = Color3.fromRGB(35, 35, 42)
+PrivateInput.TextColor3 = Color3.new(1,1,1)
+PrivateInput.PlaceholderText = "اكتب رسالة خاصة..."
+PrivateInput.Text = ""
+PrivateInput.ClearTextOnFocus = false
+PrivateInput.ZIndex = 82
+PrivateInput.Parent = PrivateFrame
+local PrivateSend = Instance.new("TextButton")
+PrivateSend.Size = UDim2.new(0, 66, 0, 30)
+PrivateSend.Position = UDim2.new(1, -74, 1, -36)
+PrivateSend.BackgroundColor3 = CurrentThemeColor
+PrivateSend.Text = "إرسال"
+PrivateSend.TextColor3 = Color3.new(1,1,1)
+PrivateSend.ZIndex = 82
+PrivateSend.Parent = PrivateFrame
+local function addPrivateLine(who, body, mine)
+    local line = Instance.new("TextLabel")
+    line.BackgroundTransparency = 1
+    line.Size = UDim2.new(1, -8, 0, 0)
+    line.AutomaticSize = Enum.AutomaticSize.Y
+    line.TextWrapped = true
+    line.TextXAlignment = Enum.TextXAlignment.Left
+    line.Font = Enum.Font.Gotham
+    line.TextSize = 12
+    line.TextColor3 = mine and Color3.fromRGB(190, 255, 200) or Color3.fromRGB(255,255,255)
+    line.Text = tostring(who) .. ": " .. tostring(body)
+    line.ZIndex = 82
+    line.Parent = PrivateList
+    task.defer(function() PrivateList.CanvasPosition = Vector2.new(0, math.max(0, PrivateList.AbsoluteCanvasSize.Y)) end)
+end
+local function openPrivateChat(targetId, targetName)
+    targetId = tonumber(targetId)
+    if not targetId or targetId == LocalPlayer.UserId then return end
+    privateTargetId, privateTargetName = targetId, tostring(targetName or targetId)
+    PrivateTitle.Text = "✉ خاص مع " .. privateTargetName
+    PrivateFrame.Visible = true
+    for _, child in ipairs(PrivateList:GetChildren()) do if child ~= PrivateLayout then child:Destroy() end end
+    table.clear(privateSeen)
+    PrivateInput:CaptureFocus()
+end
+local function sendPrivateMessage()
+    local body = tostring(PrivateInput.Text or ""):gsub("^%s+", ""):gsub("%s+$", "")
+    if body == "" or not privateTargetId then return end
+    if #body > 200 then body = string.sub(body, 1, 200) end
+    PrivateInput.Text = ""
+    local id = HttpService:GenerateGUID(false)
+    local payload = HttpService:JSONEncode({From=LocalPlayer.DisplayName, FromId=LocalPlayer.UserId, To=privateTargetName, ToId=privateTargetId, Message=body, Time=os.time(), MsgId=id})
+    privateSeen[id] = true
+    addPrivateLine("أنت", body, true)
+    task.spawn(function()
+        pcall(function() request_func({Url=PRIVATE_BASE .. "Private/" .. tostring(privateTargetId) .. ".json", Method="POST", Headers={["Content-Type"]="application/json"}, Body=payload}) end)
+    end)
+end
+PrivateSend.Activated:Connect(sendPrivateMessage)
+PrivateInput.FocusLost:Connect(function(enterPressed) if enterPressed then sendPrivateMessage() end end)
+task.spawn(function()
+    while ScreenGui.Parent do
+        task.wait(3)
+        if privateTargetId then
+            local ok, response = pcall(function() return request_func({Url=PRIVATE_BASE .. "Private/" .. tostring(LocalPlayer.UserId) .. ".json", Method="GET"}) end)
+            if ok and response and response.Body then
+                local decodedOk, data = pcall(function() return HttpService:JSONDecode(response.Body) end)
+                if decodedOk and type(data) == "table" then
+                    local messages = {}
+                    for key, item in pairs(data) do
+                        if type(item) == "table" then table.insert(messages, {key=key, value=item}) end
+                    end
+                    table.sort(messages, function(a,b) return (tonumber(a.value.Time) or 0) < (tonumber(b.value.Time) or 0) end)
+                    for _, entry in ipairs(messages) do
+                        local m = entry.value
+                        local id = tostring(m.MsgId or entry.key)
+                        if not privateSeen[id] and tonumber(m.FromId) == privateTargetId and tonumber(m.ToId) == LocalPlayer.UserId then
+                            privateSeen[id] = true
+                            addPrivateLine(m.From or privateTargetName, m.Message or "", false)
+                        end
+                    end
+                end
+            end
+        end
+    end
+end)
+
+local NotifGui = Instance.new("ScreenGui")
+NotifGui.Name = "SecretGlobalChat_Notifs"
+NotifGui.Parent = CoreGui
+NotifGui.ResetOnSpawn = false
+
+local VerticalToggle = Instance.new("Frame")
+VerticalToggle.Size = UDim2.new(0, 54, 0, 160)
+VerticalToggle.Position = UDim2.new(0, 10, 0.4, -80)
+VerticalToggle.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+VerticalToggle.BackgroundTransparency = 0.4
+VerticalToggle.BorderSizePixel = 0
+VerticalToggle.Active = true
+VerticalToggle.ZIndex = 20
+VerticalToggle.Parent = ScreenGui
+
+local VTCorner = Instance.new("UICorner")
+VTCorner.CornerRadius = UDim.new(0, 12)
+VTCorner.Parent = VerticalToggle
+
+local VTStroke = Instance.new("UIStroke")
+VTStroke.Thickness = 1.5
+VTStroke.Color = Color3.fromRGB(80,80,90)
+VTStroke.Parent = VerticalToggle
+
+local TopIcon = Instance.new("ImageLabel")
+TopIcon.Size = UDim2.new(0, 32, 0, 32)
+TopIcon.Position = UDim2.new(0.5, -16, 0, 10)
+TopIcon.BackgroundTransparency = 1
+TopIcon.Image = "rbxassetid://6031763426"
+TopIcon.ImageColor3 = Color3.fromRGB(255, 255, 255)
+pcall(function() TopIcon.Selectable = false end)
+TopIcon.ZIndex = 21
+TopIcon.Parent = VerticalToggle
+
+local ToggleButton = Instance.new("TextButton")
+ToggleButton.Size = UDim2.new(1, 0, 1, -45)
+ToggleButton.Position = UDim2.new(0, 0, 0, 45)
+ToggleButton.BackgroundTransparency = 1
+ToggleButton.Text = "T\nA\nX"
+ToggleButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+ToggleButton.TextSize = 16
+ToggleButton.Font = Enum.Font.GothamBold
+ToggleButton.Active = true
+ToggleButton.ZIndex = 22
+ToggleButton.AutoButtonColor = false
+ToggleButton.Parent = VerticalToggle
+
+-- عدّاد الرسائل الجديدة التي وصلت والنافذة مغلقة.
+local UnreadBadge = Instance.new("TextLabel")
+UnreadBadge.Name = "UnreadBadge"
+UnreadBadge.Size = UDim2.new(0, 23, 0, 23)
+UnreadBadge.Position = UDim2.new(1, -10, 0, -8)
+UnreadBadge.BackgroundColor3 = Color3.fromRGB(235, 55, 75)
+UnreadBadge.TextColor3 = Color3.fromRGB(255, 255, 255)
+UnreadBadge.Text = ""
+UnreadBadge.TextSize = 13
+UnreadBadge.Font = Enum.Font.GothamBold
+UnreadBadge.Visible = false
+UnreadBadge.BorderSizePixel = 0
+UnreadBadge.ZIndex = 30
+UnreadBadge.Parent = VerticalToggle
+
+local UnreadBadgeCorner = Instance.new("UICorner")
+UnreadBadgeCorner.CornerRadius = UDim.new(1, 0)
+UnreadBadgeCorner.Parent = UnreadBadge
+
+local UnreadBadgeStroke = Instance.new("UIStroke")
+UnreadBadgeStroke.Thickness = 1.5
+UnreadBadgeStroke.Color = Color3.fromRGB(255, 255, 255)
+UnreadBadgeStroke.Parent = UnreadBadge
+
+local function updateUnreadBadge()
+    if unreadMessageCount > 0 then
+        UnreadBadge.Text = unreadMessageCount > 99 and "99+" or tostring(unreadMessageCount)
+        UnreadBadge.Visible = true
+    else
+        UnreadBadge.Text = ""
+        UnreadBadge.Visible = false
+    end
+end
+
+local MainFrame = Instance.new("CanvasGroup")
+MainFrame.Size = UDim2.new(0, 460, 0, 440)
+MainFrame.Position = UDim2.new(0.5, -230, 0.4, -190)
+MainFrame.BackgroundColor3 = DarkBG
+MainFrame.GroupTransparency = 0
+MainFrame.BorderSizePixel = 0
+MainFrame.Active = true
+MainFrame.Parent = ScreenGui
+
+local MainCorner = Instance.new("UICorner")
+MainCorner.CornerRadius = UDim.new(0, 16)
+MainCorner.Parent = MainFrame
+
+local MainStroke = Instance.new("UIStroke")
+MainStroke.Thickness = 2
+MainStroke.Color = CurrentThemeColor
+MainStroke.Parent = MainFrame
+table.insert(ThemeObjects.Strokes, MainStroke)
+
+--====================================================
+-- INSTANT TOGGLE EVENT BINDINGS
+--====================================================
+local function toggleMenu()
+    if not IsFullyLoaded or IsChatKicked then return end
+    uiToggled = not uiToggled
+    local sfx = Instance.new("Sound")
+    sfx.SoundId = TOGGLE_SOUND_ID
+    sfx.Volume = 0.8
+    sfx.Parent = MainFrame
+    sfx:Play()
+    Debris:AddItem(sfx, 2)
+    
+    if uiToggled then
+        unreadMessageCount = 0
+        updateUnreadBadge()
+        MainFrame.Visible = true
+        TweenService:Create(MainFrame, TweenInfo.new(0.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {GroupTransparency = 0}):Play()
+    else
+        local fadeTween = TweenService:Create(MainFrame, TweenInfo.new(0.3, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {GroupTransparency = 1})
+        fadeTween:Play()
+        fadeTween.Completed:Connect(function()
+            if not uiToggled then MainFrame.Visible = false end
+        end)
+    end
+end
+
+-- زر الفتح والإغلاق: سحب بالماوس أو اللمس، والنقرة العادية تفتح/تخفي الواجهة.
+-- فصلنا السحب عن Activated حتى لا تتعارض حركة الزر مع النقر عليه.
+local togglePressInput = nil
+local togglePressPosition = nil
+local toggleStartPosition = nil
+local toggleWasDragged = false
+local toggleDragThreshold = 7
+
+ToggleButton.InputBegan:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton1
+        or input.UserInputType == Enum.UserInputType.Touch then
+        togglePressInput = input
+        togglePressPosition = input.Position
+        toggleStartPosition = VerticalToggle.Position
+        toggleWasDragged = false
+    end
+end)
+
+UserInputService.InputChanged:Connect(function(input)
+    if not togglePressInput then return end
+
+    local isMouseMove = togglePressInput.UserInputType == Enum.UserInputType.MouseButton1
+        and input.UserInputType == Enum.UserInputType.MouseMovement
+    local isTouchMove = togglePressInput.UserInputType == Enum.UserInputType.Touch
+        and input == togglePressInput
+
+    if isMouseMove or isTouchMove then
+        local delta = input.Position - togglePressPosition
+        if math.abs(delta.X) > toggleDragThreshold or math.abs(delta.Y) > toggleDragThreshold then
+            toggleWasDragged = true
+        end
+        if toggleWasDragged then
+            VerticalToggle.Position = UDim2.new(
+                toggleStartPosition.X.Scale, toggleStartPosition.X.Offset + delta.X,
+                toggleStartPosition.Y.Scale, toggleStartPosition.Y.Offset + delta.Y
+            )
+        end
+    end
+end)
+
+UserInputService.InputEnded:Connect(function(input)
+    if togglePressInput and (
+        input.UserInputType == Enum.UserInputType.MouseButton1
+        or input.UserInputType == Enum.UserInputType.Touch
+    ) then
+        local wasClick = not toggleWasDragged
+        togglePressInput = nil
+        togglePressPosition = nil
+        toggleStartPosition = nil
+        toggleWasDragged = false
+        if wasClick then
+            toggleMenu()
+        end
+    end
+end)
+
+UserInputService.InputBegan:Connect(function(i, gp)
+    if not gp and i.KeyCode == Enum.KeyCode.X then
+        toggleMenu()
+    end
+end)
+
+local function startModernBackgroundBubbles()
+    task.spawn(function()
+        while true do
+            task.wait(math.random(6, 12) / 10)
+            if not MainFrame or not MainFrame.Parent then break end
+            if MainFrame.Visible and MainFrame.GroupTransparency < 0.9 then
+                local b = Instance.new("TextLabel")
+                b.Name = "AmbientBubble"
+                local diameter = math.random(14, 28)
+                b.Size = UDim2.new(0, diameter, 0, diameter)
+                b.Position = UDim2.new(math.random(3, 93) / 100, 0, 1, 5)
+                b.BackgroundTransparency = 1
+                b.Text = "●"
+                b.Font = Enum.Font.GothamBold
+                b.TextSize = diameter
+                b.TextColor3 = CurrentThemeColor
+                b.TextTransparency = 0.95
+                b.ZIndex = 1
+                b.Parent = MainFrame
+                
+                local duration = math.random(4, 7)
+                TweenService:Create(b, TweenInfo.new(duration * 0.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+                    Position = UDim2.new(b.Position.X.Scale, 0, 0.5, 0),
+                    TextTransparency = 0.55
+                }):Play()
+                
+                task.delay(duration * 0.4, function()
+                    if b and b.Parent then
+                        TweenService:Create(b, TweenInfo.new(duration * 0.6, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+                            Position = UDim2.new(b.Position.X.Scale, 0, -0.1, 0),
+                            TextTransparency = 1
+                        }):Play()
+                    end
+                end)
+                Debris:AddItem(b, duration + 0.5)
+            end
+        end
+    end)
+end
+
+local ContextMenu = Instance.new("Frame")
+ContextMenu.Size = UDim2.new(0, 158, 0, 102)
+ContextMenu.BackgroundColor3 = SecondaryBG
+ContextMenu.BorderSizePixel = 0
+ContextMenu.Visible = false
+ContextMenu.ZIndex = 100
+ContextMenu.Parent = ScreenGui
+
+local CMCorn = Instance.new("UICorner")
+CMCorn.CornerRadius = UDim.new(0, 6)
+CMCorn.Parent = ContextMenu
+
+local CMStroke = Instance.new("UIStroke")
+CMStroke.Thickness = 1
+CMStroke.Color = CurrentThemeColor
+CMStroke.Parent = ContextMenu
+table.insert(ThemeObjects.Strokes, CMStroke)
+
+local CMCopyBtn = Instance.new("TextButton")
+CMCopyBtn.Size = UDim2.new(1, 0, 0, 34)
+CMCopyBtn.BackgroundTransparency = 1
+CMCopyBtn.Text = "نسخ الرسالة"
+CMCopyBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+CMCopyBtn.Font = Enum.Font.GothamBold
+CMCopyBtn.TextSize = 12
+CMCopyBtn.ZIndex = 101
+CMCopyBtn.Parent = ContextMenu
+
+local CMProfileBtn = Instance.new("TextButton")
+CMProfileBtn.Name = "ViewSenderProfile"
+CMProfileBtn.Position = UDim2.new(0, 0, 0, 34)
+CMProfileBtn.Size = UDim2.new(1, 0, 0, 34)
+CMProfileBtn.BackgroundTransparency = 1
+CMProfileBtn.Text = "👤 عرض الملف الشخصي"
+CMProfileBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+CMProfileBtn.Font = Enum.Font.GothamBold
+CMProfileBtn.TextSize = 11
+CMProfileBtn.ZIndex = 101
+CMProfileBtn.Parent = ContextMenu
+
+local CMPrivateBtn = Instance.new("TextButton")
+CMPrivateBtn.Name = "PrivateMessageAction"
+CMPrivateBtn.Position = UDim2.new(0, 0, 0, 68)
+CMPrivateBtn.Size = UDim2.new(1, 0, 0, 34)
+CMPrivateBtn.BackgroundTransparency = 1
+CMPrivateBtn.Text = "إرسال خاص"
+CMPrivateBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+CMPrivateBtn.Font = Enum.Font.GothamBold
+CMPrivateBtn.TextSize = 12
+CMPrivateBtn.ZIndex = 101
+CMPrivateBtn.Parent = ContextMenu
+
+local contextCopyText = ""
+local contextTargetId, contextTargetName = nil, nil
+local function showSenderProfile()
+    if not contextTargetId then return end
+    local old = ScreenGui:FindFirstChild("TAXSenderProfile")
+    if old then old:Destroy() end
+
+    local profile = Instance.new("Frame")
+    profile.Name = "TAXSenderProfile"
+    profile.Size = UDim2.new(0, 290, 0, 220)
+    profile.Position = UDim2.new(0.5, -145, 0.5, -110)
+    profile.BackgroundColor3 = SecondaryBG
+    profile.BorderSizePixel = 0
+    profile.ZIndex = 150
+    profile.Parent = ScreenGui
+    Instance.new("UICorner", profile).CornerRadius = UDim.new(0, 12)
+    local stroke = Instance.new("UIStroke")
+    stroke.Color = CurrentThemeColor
+    stroke.Thickness = 2
+    stroke.Parent = profile
+
+    local avatar = Instance.new("ImageLabel")
+    avatar.Size = UDim2.new(0, 64, 0, 64)
+    avatar.Position = UDim2.new(0.5, -32, 0, 14)
+    avatar.BackgroundTransparency = 1
+    avatar.Image = "rbxthumb://type=AvatarHeadShot&id=" .. tostring(contextTargetId) .. "&w=150&h=150"
+    avatar.ZIndex = 151
+    avatar.Parent = profile
+    Instance.new("UICorner", avatar).CornerRadius = UDim.new(1, 0)
+
+    local title = Instance.new("TextLabel")
+    title.Size = UDim2.new(1, -20, 0, 24)
+    title.Position = UDim2.new(0, 10, 0, 84)
+    title.BackgroundTransparency = 1
+    title.Text = contextTargetName
+    title.TextColor3 = CurrentThemeColor
+    title.Font = Enum.Font.GothamBold
+    title.TextSize = 15
+    title.ZIndex = 151
+    title.Parent = profile
+
+    local account = Instance.new("TextLabel")
+    account.Size = UDim2.new(1, -20, 0, 42)
+    account.Position = UDim2.new(0, 10, 0, 110)
+    account.BackgroundTransparency = 1
+    account.Text = "Roblox User ID: " .. tostring(contextTargetId)
+    account.TextColor3 = Color3.fromRGB(230, 230, 235)
+    account.Font = Enum.Font.Gotham
+    account.TextSize = 12
+    account.TextWrapped = true
+    account.ZIndex = 151
+    account.Parent = profile
+
+    local function profileButton(label, x, width, callback)
+        local b = Instance.new("TextButton")
+        b.Size = UDim2.new(width, -8, 0, 34)
+        b.Position = UDim2.new(x, 4, 1, -44)
+        b.BackgroundColor3 = CurrentThemeColor
+        b.Text = label
+        b.TextColor3 = Color3.new(1, 1, 1)
+        b.Font = Enum.Font.GothamBold
+        b.TextSize = 11
+        b.ZIndex = 152
+        b.Parent = profile
+        Instance.new("UICorner", b).CornerRadius = UDim.new(0, 7)
+        b.Activated:Connect(callback)
+    end
+
+    profileButton("✉ رسالة خاصة", 0, 0.5, function()
+        local id, name = contextTargetId, contextTargetName
+        profile:Destroy()
+        openPrivateChat(id, name)
+    end)
+    profileButton("نسخ الحساب", 0.5, 0.5, function()
+        if setclipboard then pcall(function() setclipboard(tostring(contextTargetName) .. " | ID: " .. tostring(contextTargetId)) end) end
+        profile:Destroy()
+    end)
+
+    local close = Instance.new("TextButton")
+    close.Size = UDim2.new(0, 28, 0, 26)
+    close.Position = UDim2.new(1, -34, 0, 5)
+    close.BackgroundTransparency = 1
+    close.Text = "×"
+    close.TextColor3 = Color3.new(1, 1, 1)
+    close.TextSize = 18
+    close.ZIndex = 152
+    close.Parent = profile
+    close.Activated:Connect(function() profile:Destroy() end)
+end
+
+CMCopyBtn.Activated:Connect(function()
+    local copier = setclipboard or toclipboard
+    local copied = false
+    if type(copier) == "function" then
+        copied = pcall(copier, tostring(contextCopyText or ""))
+    end
+    ContextMenu.Visible = false
+    if copied then
+        addMessageToUI(nil, "✓ تم نسخ الرسالة إلى الحافظة.", nil, true)
+    else
+        addMessageToUI(nil, "هذا المشغل لا يدعم نسخ النصوص (clipboard).", nil, true)
+    end
+end)
+CMProfileBtn.Activated:Connect(function()
+    ContextMenu.Visible = false
+    showSenderProfile()
+end)
+CMPrivateBtn.Activated:Connect(function()
+    ContextMenu.Visible = false
+    if contextTargetId then openPrivateChat(contextTargetId, contextTargetName) end
+end)
+
+local Header = Instance.new("Frame")
+Header.Size = UDim2.new(1, 0, 0, 45)
+Header.BackgroundTransparency = 1
+Header.ZIndex = 3
+Header.Parent = MainFrame
+
+local Title = Instance.new("TextLabel")
+Title.Size = UDim2.new(0.4, 0, 1, 0)
+Title.Position = UDim2.new(0, 15, 0, 0)
+Title.BackgroundTransparency = 1
+Title.Text = "TAX CHAT "
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title.TextSize = 13
+Title.Font = Enum.Font.GothamBold
+Title.TextXAlignment = Enum.TextXAlignment.Left
+Title.ZIndex = 3
+Title.Parent = Header
+
+local TabContainer = Instance.new("Frame")
+TabContainer.Size = UDim2.new(0, 340, 0, 30)
+TabContainer.Position = UDim2.new(1, -355, 0, 7)
+TabContainer.BackgroundColor3 = SecondaryBG
+TabContainer.ZIndex = 3
+TabContainer.Parent = Header
+
+local TCInfo = Instance.new("UICorner")
+TCInfo.CornerRadius = UDim.new(0,8)
+TCInfo.Parent = TabContainer
+
+local ChatTabBtn = Instance.new("TextButton")
+ChatTabBtn.Size = UDim2.new(0.2, 0, 1, 0)
+ChatTabBtn.BackgroundTransparency = 1
+ChatTabBtn.Text = "دردشة"
+ChatTabBtn.TextColor3 = CurrentThemeColor
+ChatTabBtn.Font = Enum.Font.GothamBold
+ChatTabBtn.TextSize = 9
+ChatTabBtn.ZIndex = 50
+ChatTabBtn.Parent = TabContainer
+
+local PrivateTabBtn = Instance.new("TextButton")
+PrivateTabBtn.Size = UDim2.new(0.2, 0, 1, 0)
+PrivateTabBtn.Position = UDim2.new(0.2, 0, 0, 0)
+PrivateTabBtn.BackgroundTransparency = 1
+PrivateTabBtn.Text = "الخاص"
+PrivateTabBtn.TextColor3 = Color3.fromRGB(150, 150, 160)
+PrivateTabBtn.Font = Enum.Font.GothamBold
+PrivateTabBtn.TextSize = 9
+PrivateTabBtn.ZIndex = 50
+PrivateTabBtn.Parent = TabContainer
+
+local ThemeTabBtn = Instance.new("TextButton")
+ThemeTabBtn.Size = UDim2.new(0.2, 0, 1, 0)
+ThemeTabBtn.Position = UDim2.new(0.4, 0, 0, 0)
+ThemeTabBtn.BackgroundTransparency = 1
+ThemeTabBtn.Text = "المظهر"
+ThemeTabBtn.TextColor3 = Color3.fromRGB(150, 150, 160)
+ThemeTabBtn.Font = Enum.Font.GothamBold
+ThemeTabBtn.TextSize = 9
+ThemeTabBtn.ZIndex = 50
+ThemeTabBtn.Parent = TabContainer
+
+local TopTabBtn = Instance.new("TextButton")
+TopTabBtn.Size = UDim2.new(0.2, 0, 1, 0)
+TopTabBtn.Position = UDim2.new(0.6, 0, 0, 0)
+TopTabBtn.BackgroundTransparency = 1
+TopTabBtn.Text = "المطورون"
+TopTabBtn.TextColor3 = Color3.fromRGB(150, 150, 160)
+TopTabBtn.Font = Enum.Font.GothamBold
+TopTabBtn.TextSize = 9
+TopTabBtn.ZIndex = 50
+TopTabBtn.Parent = TabContainer
+
+local ProfileTabBtn = Instance.new("TextButton")
+ProfileTabBtn.Name = "ProfileSettingsTab"
+ProfileTabBtn.Size = UDim2.new(0.2, 0, 1, 0)
+ProfileTabBtn.Position = UDim2.new(0.8, 0, 0, 0)
+ProfileTabBtn.BackgroundTransparency = 1
+ProfileTabBtn.Text = "اسمي"
+ProfileTabBtn.TextColor3 = Color3.fromRGB(150, 150, 160)
+ProfileTabBtn.Font = Enum.Font.GothamBold
+ProfileTabBtn.TextSize = 9
+ProfileTabBtn.ZIndex = 50
+ProfileTabBtn.Parent = TabContainer
+
+local AdminTabBtn
+if LocalPlayer.Name == "TOMETO_OFICIAL" or LocalPlayer.Name == "N_apoleon2" or LocalPlayer.Name == "AHDBCBMF" then
+    local tabButtons = {ChatTabBtn, PrivateTabBtn, ThemeTabBtn, TopTabBtn, ProfileTabBtn}
+    for index, tabButton in ipairs(tabButtons) do
+        tabButton.Size = UDim2.new(1/6, 0, 1, 0)
+        tabButton.Position = UDim2.new((index-1)/6, 0, 0, 0)
+    end
+    AdminTabBtn = Instance.new("TextButton")
+    AdminTabBtn.Name = "DeveloperAdminTab"
+    AdminTabBtn.Size = UDim2.new(1/6, 0, 1, 0)
+    AdminTabBtn.Position = UDim2.new(5/6, 0, 0, 0)
+    AdminTabBtn.BackgroundTransparency = 1
+    AdminTabBtn.Text = "الإدارة"
+    AdminTabBtn.TextColor3 = Color3.fromRGB(150, 150, 160)
+    AdminTabBtn.Font = Enum.Font.GothamBold
+    AdminTabBtn.TextSize = 9
+    AdminTabBtn.ZIndex = 50
+    AdminTabBtn.Parent = TabContainer
+end
+
+--====================================================
+-- 5. TAB VIEW FRAMES CONTENT SYSTEM
+--====================================================
+local ChatContentFrame = Instance.new("Frame", MainFrame)
+ChatContentFrame.Size = UDim2.new(1, 0, 1, -45)
+ChatContentFrame.Position = UDim2.new(0, 0, 0, 45)
+ChatContentFrame.BackgroundTransparency = 1
+
+local ThemeContentFrame = Instance.new("Frame", MainFrame)
+ThemeContentFrame.Size = UDim2.new(1, 0, 1, -45)
+ThemeContentFrame.Position = UDim2.new(0, 0, 0, 45)
+ThemeContentFrame.BackgroundTransparency = 1
+ThemeContentFrame.Visible = false
+
+local ThemeDisplay = Instance.new("ScrollingFrame")
+ThemeDisplay.Size = UDim2.new(1, -30, 1, -20)
+ThemeDisplay.Position = UDim2.new(0, 15, 0, 10)
+ThemeDisplay.BackgroundTransparency = 1
+ThemeDisplay.CanvasSize = UDim2.new(0, 0, 0, 0)
+ThemeDisplay.ScrollBarThickness = 2
+ThemeDisplay.ZIndex = 2
+ThemeDisplay.Parent = ThemeContentFrame
+
+local ThemeGrid = Instance.new("UIGridLayout")
+ThemeGrid.CellSize = UDim2.new(0, 70, 0, 60)
+ThemeGrid.CellPadding = UDim2.new(0, 10, 0, 10)
+ThemeGrid.Parent = ThemeDisplay
+
+local TopContentFrame = Instance.new("Frame", MainFrame)
+TopContentFrame.Size = UDim2.new(1, 0, 1, -45)
+TopContentFrame.Position = UDim2.new(0, 0, 0, 45)
+TopContentFrame.BackgroundTransparency = 1
+TopContentFrame.Visible = false
+TopContentFrame.ZIndex = 2
+
+local PrivateContentFrame = Instance.new("Frame", MainFrame)
+PrivateContentFrame.Size = UDim2.new(1, 0, 1, -45)
+PrivateContentFrame.Position = UDim2.new(0, 0, 0, 45)
+PrivateContentFrame.BackgroundTransparency = 1
+PrivateContentFrame.Visible = false
+PrivateContentFrame.ZIndex = 2
+
+local ProfileContentFrame = Instance.new("Frame", MainFrame)
+ProfileContentFrame.Name = "ProfileSettingsContent"
+ProfileContentFrame.Size = UDim2.new(1, 0, 1, -45)
+ProfileContentFrame.Position = UDim2.new(0, 0, 0, 45)
+ProfileContentFrame.BackgroundTransparency = 1
+ProfileContentFrame.Visible = false
+ProfileContentFrame.ZIndex = 2
+
+local AdminContentFrame
+if AdminTabBtn then
+    AdminContentFrame = Instance.new("Frame", MainFrame)
+    AdminContentFrame.Name = "DeveloperAdminContent"
+    AdminContentFrame.Size = UDim2.new(1, 0, 1, -45)
+    AdminContentFrame.Position = UDim2.new(0, 0, 0, 45)
+    AdminContentFrame.BackgroundTransparency = 1
+    AdminContentFrame.Visible = false
+    AdminContentFrame.ZIndex = 2
+end
+
+local ProfileSettingsTitle = Instance.new("TextLabel")
+ProfileSettingsTitle.Size = UDim2.new(1, -24, 0, 28)
+ProfileSettingsTitle.Position = UDim2.new(0, 12, 0, 8)
+ProfileSettingsTitle.BackgroundTransparency = 1
+ProfileSettingsTitle.Text = "🎨 تخصيص اسمك في TAX CHAT"
+ProfileSettingsTitle.TextColor3 = CurrentThemeColor
+ProfileSettingsTitle.Font = Enum.Font.GothamBold
+ProfileSettingsTitle.TextSize = 14
+ProfileSettingsTitle.TextXAlignment = Enum.TextXAlignment.Right
+ProfileSettingsTitle.ZIndex = 4
+ProfileSettingsTitle.Parent = ProfileContentFrame
+
+local ProfileNamePreview = Instance.new("TextLabel")
+ProfileNamePreview.Size = UDim2.new(1, -24, 0, 34)
+ProfileNamePreview.Position = UDim2.new(0, 12, 0, 40)
+ProfileNamePreview.BackgroundColor3 = SecondaryBG
+ProfileNamePreview.Text = "🔥  " .. tostring(LocalPlayer.DisplayName or LocalPlayer.Name)
+ProfileNamePreview.TextColor3 = Color3.fromRGB(255, 255, 255)
+ProfileNamePreview.Font = Enum.Font.GothamBold
+ProfileNamePreview.TextSize = 16
+ProfileNamePreview.ZIndex = 4
+ProfileNamePreview.Parent = ProfileContentFrame
+Instance.new("UICorner", ProfileNamePreview).CornerRadius = UDim.new(0, 8)
+
+local ProfileColorHint = Instance.new("TextLabel")
+ProfileColorHint.Size = UDim2.new(1, -24, 0, 22)
+ProfileColorHint.Position = UDim2.new(0, 12, 0, 82)
+ProfileColorHint.BackgroundTransparency = 1
+ProfileColorHint.Text = "لون اسمك"
+ProfileColorHint.TextColor3 = Color3.fromRGB(220, 220, 230)
+ProfileColorHint.Font = Enum.Font.GothamBold
+ProfileColorHint.TextSize = 12
+ProfileColorHint.TextXAlignment = Enum.TextXAlignment.Right
+ProfileColorHint.ZIndex = 4
+ProfileColorHint.Parent = ProfileContentFrame
+
+local ProfileColorGrid = Instance.new("Frame")
+ProfileColorGrid.Size = UDim2.new(1, -24, 0, 62)
+ProfileColorGrid.Position = UDim2.new(0, 12, 0, 106)
+ProfileColorGrid.BackgroundTransparency = 1
+ProfileColorGrid.ZIndex = 4
+ProfileColorGrid.Parent = ProfileContentFrame
+local ProfileColorLayout = Instance.new("UIGridLayout")
+ProfileColorLayout.CellSize = UDim2.new(0, 42, 0, 25)
+ProfileColorLayout.CellPadding = UDim2.new(0, 7, 0, 7)
+ProfileColorLayout.Parent = ProfileColorGrid
+
+local ProfileEmojiHint = Instance.new("TextLabel")
+ProfileEmojiHint.Size = UDim2.new(1, -24, 0, 22)
+ProfileEmojiHint.Position = UDim2.new(0, 12, 0, 208)
+ProfileEmojiHint.BackgroundTransparency = 1
+ProfileEmojiHint.Text = "اختر إيموجي للبداية أو النهاية (تقدر تختار الاثنين)"
+ProfileEmojiHint.TextColor3 = Color3.fromRGB(220, 220, 230)
+ProfileEmojiHint.Font = Enum.Font.GothamBold
+ProfileEmojiHint.TextSize = 12
+ProfileEmojiHint.TextXAlignment = Enum.TextXAlignment.Right
+ProfileEmojiHint.ZIndex = 4
+ProfileEmojiHint.Parent = ProfileContentFrame
+
+local ProfileEmojiGrid = Instance.new("ScrollingFrame")
+ProfileEmojiGrid.Size = UDim2.new(1, -24, 0, 76)
+ProfileEmojiGrid.Position = UDim2.new(0, 12, 0, 270)
+ProfileEmojiGrid.BackgroundTransparency = 1
+ProfileEmojiGrid.BorderSizePixel = 0
+ProfileEmojiGrid.ScrollBarThickness = 2
+ProfileEmojiGrid.CanvasSize = UDim2.new(0, 0, 0, 0)
+ProfileEmojiGrid.AutomaticCanvasSize = Enum.AutomaticSize.Y
+ProfileEmojiGrid.ZIndex = 4
+ProfileEmojiGrid.Parent = ProfileContentFrame
+local ProfileEmojiLayout = Instance.new("UIGridLayout")
+ProfileEmojiLayout.CellSize = UDim2.new(0, 38, 0, 27)
+ProfileEmojiLayout.CellPadding = UDim2.new(0, 5, 0, 5)
+ProfileEmojiLayout.Parent = ProfileEmojiGrid
+
+local SaveProfileBtn = Instance.new("TextButton")
+SaveProfileBtn.Size = UDim2.new(1, -24, 0, 36)
+SaveProfileBtn.Position = UDim2.new(0, 12, 1, -45)
+SaveProfileBtn.BackgroundColor3 = CurrentThemeColor
+SaveProfileBtn.Text = "💾 حفظ التخصيص"
+SaveProfileBtn.TextColor3 = Color3.new(1, 1, 1)
+SaveProfileBtn.Font = Enum.Font.GothamBold
+SaveProfileBtn.TextSize = 12
+SaveProfileBtn.ZIndex = 5
+SaveProfileBtn.Parent = ProfileContentFrame
+Instance.new("UICorner", SaveProfileBtn).CornerRadius = UDim.new(0, 8)
+
+local PrivatePlayersDisplay = Instance.new("ScrollingFrame")
+PrivatePlayersDisplay.Name = "ActivePrivatePlayers"
+PrivatePlayersDisplay.Size = UDim2.new(1, -30, 1, -20)
+PrivatePlayersDisplay.Position = UDim2.new(0, 15, 0, 10)
+PrivatePlayersDisplay.BackgroundTransparency = 1
+PrivatePlayersDisplay.BorderSizePixel = 0
+PrivatePlayersDisplay.CanvasSize = UDim2.new(0, 0, 0, 0)
+PrivatePlayersDisplay.ScrollBarThickness = 3
+PrivatePlayersDisplay.ZIndex = 3
+PrivatePlayersDisplay.Parent = PrivateContentFrame
+
+local PrivatePlayersLayout = Instance.new("UIListLayout")
+PrivatePlayersLayout.SortOrder = Enum.SortOrder.LayoutOrder
+PrivatePlayersLayout.Padding = UDim.new(0, 7)
+PrivatePlayersLayout.Parent = PrivatePlayersDisplay
+
+local PrivatePlayersHint = Instance.new("TextLabel")
+PrivatePlayersHint.Name = "ActivePlayersHint"
+PrivatePlayersHint.Size = UDim2.new(1, 0, 0, 28)
+PrivatePlayersHint.BackgroundTransparency = 1
+PrivatePlayersHint.Text = "اللاعبون الذين فعّلوا TAX CHAT في هذا السيرفر"
+PrivatePlayersHint.TextColor3 = Color3.fromRGB(190, 190, 200)
+PrivatePlayersHint.Font = Enum.Font.Gotham
+PrivatePlayersHint.TextSize = 11
+PrivatePlayersHint.TextXAlignment = Enum.TextXAlignment.Right
+PrivatePlayersHint.LayoutOrder = 0
+PrivatePlayersHint.ZIndex = 4
+PrivatePlayersHint.Parent = PrivatePlayersDisplay
+
+local TopDisplay = Instance.new("ScrollingFrame")
+TopDisplay.Size = UDim2.new(1, -30, 1, -20)
+TopDisplay.Position = UDim2.new(0, 15, 0, 10)
+TopDisplay.BackgroundTransparency = 1
+TopDisplay.CanvasSize = UDim2.new(0, 0, 0, 0)
+TopDisplay.ScrollBarThickness = 2
+TopDisplay.ZIndex = 2
+TopDisplay.Parent = TopContentFrame
+
+local TopListLayout = Instance.new("UIListLayout")
+TopListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+TopListLayout.Padding = UDim.new(0, 6)
+TopListLayout.Parent = TopDisplay
+
+local ChatDisplay = Instance.new("ScrollingFrame")
+ChatDisplay.Size = UDim2.new(1, -30, 1, -110)
+ChatDisplay.Position = UDim2.new(0, 15, 0, 5)
+ChatDisplay.BackgroundTransparency = 1
+ChatDisplay.CanvasSize = UDim2.new(0, 0, 0, 0)
+ChatDisplay.ScrollBarThickness = 2
+ChatDisplay.ZIndex = 2
+ChatDisplay.Parent = ChatContentFrame
+
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Padding = UDim.new(0, 8)
+UIListLayout.Parent = ChatDisplay
+
+local TypingLabel = Instance.new("TextLabel")
+TypingLabel.Size = UDim2.new(1, -30, 0, 15)
+TypingLabel.Position = UDim2.new(0, 15, 1, -70)
+TypingLabel.BackgroundTransparency = 1
+TypingLabel.Text = ""
+TypingLabel.TextColor3 = Color3.fromRGB(180, 180, 180)
+TypingLabel.Font = Enum.Font.Gotham
+TypingLabel.TextSize = 11
+TypingLabel.TextXAlignment = Enum.TextXAlignment.Left
+TypingLabel.ZIndex = 3
+TypingLabel.Parent = ChatContentFrame
+
+local StickerPanel = Instance.new("Frame")
+StickerPanel.Size = UDim2.new(1, -30, 0, 180)
+StickerPanel.Position = UDim2.new(0, 15, 1, 10)
+StickerPanel.BackgroundColor3 = Color3.fromRGB(12, 12, 16)
+StickerPanel.Visible = false
+StickerPanel.ClipsDescendants = true
+StickerPanel.ZIndex = 10
+StickerPanel.Parent = ChatContentFrame
+
+local SPCorn = Instance.new("UICorner")
+SPCorn.CornerRadius = UDim.new(0, 10)
+SPCorn.Parent = StickerPanel
+
+local SPStroke = Instance.new("UIStroke")
+SPStroke.Thickness = 1.5
+SPStroke.Color = CurrentThemeColor
+SPStroke.Parent = StickerPanel
+table.insert(ThemeObjects.Strokes, SPStroke)
+
+local PanelHeaderTitle = Instance.new("TextLabel")
+PanelHeaderTitle.Size = UDim2.new(1, 0, 0, 28)
+PanelHeaderTitle.BackgroundTransparency = 1
+PanelHeaderTitle.Text = "مكتبة الملصقات"
+PanelHeaderTitle.Font = Enum.Font.GothamBold
+PanelHeaderTitle.TextColor3 = Color3.fromRGB(180, 180, 190)
+PanelHeaderTitle.TextSize = 11
+PanelHeaderTitle.ZIndex = 11
+PanelHeaderTitle.Parent = StickerPanel
+
+local StickerScroller = Instance.new("ScrollingFrame")
+StickerScroller.Size = UDim2.new(1, -10, 1, -32)
+StickerScroller.Position = UDim2.new(0, 5, 0, 28)
+StickerScroller.BackgroundTransparency = 1
+StickerScroller.CanvasSize = UDim2.new(0, 0, 0, 0)
+StickerScroller.ScrollBarThickness = 4
+StickerScroller.ZIndex = 11
+StickerScroller.Parent = StickerPanel
+
+local StickerLayout = Instance.new("UIGridLayout")
+StickerLayout.CellSize = UDim2.new(0, 85, 0, 85)
+StickerLayout.CellPadding = UDim2.new(0, 15, 0, 15)
+StickerLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+StickerLayout.SortOrder = Enum.SortOrder.LayoutOrder
+StickerLayout.Parent = StickerScroller
+
+local InputBar = Instance.new("Frame")
+InputBar.Size = UDim2.new(1, -30, 0, 42)
+InputBar.Position = UDim2.new(0, 15, 1, -52)
+InputBar.BackgroundColor3 = Color3.fromRGB(12, 12, 16)
+InputBar.ZIndex = 3
+InputBar.Parent = ChatContentFrame
+
+local InputCorner = Instance.new("UICorner")
+InputCorner.CornerRadius = UDim.new(0, 20)
+InputCorner.Parent = InputBar
+
+local InputStroke = Instance.new("UIStroke")
+InputStroke.Thickness = 1.5
+InputStroke.Color = CurrentThemeColor
+InputStroke.Parent = InputBar
+table.insert(ThemeObjects.Strokes, InputStroke)
+
+local ImageMenuBtn = Instance.new("TextButton")
+ImageMenuBtn.Size = UDim2.new(0, 32, 0, 32)
+ImageMenuBtn.Position = UDim2.new(0, 6, 0, 5)
+ImageMenuBtn.BackgroundTransparency = 1
+ImageMenuBtn.Text = "📁"
+ImageMenuBtn.TextSize = 16
+ImageMenuBtn.ZIndex = 50
+ImageMenuBtn.Parent = InputBar
+
+local TextBox = Instance.new("TextBox")
+TextBox.Size = UDim2.new(1, -150, 1, 0)
+TextBox.Position = UDim2.new(0, 45, 0, 0)
+TextBox.BackgroundTransparency = 1
+TextBox.PlaceholderText = "اكتب رسالتك هنا... (/help للمساعدة)"
+TextBox.PlaceholderColor3 = Color3.fromRGB(120, 120, 130)
+TextBox.Text = ""
+TextBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextBox.Font = Enum.Font.Gotham
+TextBox.TextSize = 13
+TextBox.TextXAlignment = Enum.TextXAlignment.Left
+TextBox.ZIndex = 3
+TextBox.Parent = InputBar
+
+local SendBtn = Instance.new("TextButton")
+SendBtn.Size = UDim2.new(0, 32, 0, 32)
+SendBtn.Position = UDim2.new(1, -38, 0, 5)
+SendBtn.BackgroundColor3 = CurrentThemeColor
+SendBtn.Text = "↑"
+SendBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+SendBtn.Font = Enum.Font.GothamBold
+SendBtn.TextSize = 16
+SendBtn.ZIndex = 50
+SendBtn.Parent = InputBar
+
+local SendCorner = Instance.new("UICorner")
+SendCorner.CornerRadius = UDim.new(1, 0)
+SendCorner.Parent = SendBtn
+table.insert(ThemeObjects.Backgrounds, SendBtn)
+
+local sendSecretMessage
+
+-- Shared audio-message picker. Selecting a sound sends its ID as a chat message;
+-- every client running this updated script renders a playable audio bubble.
+local AudioMenuBtn = Instance.new("TextButton")
+AudioMenuBtn.Name = "AudioMessageButton"
+AudioMenuBtn.Size = UDim2.new(0, 30, 0, 30)
+AudioMenuBtn.Position = UDim2.new(0, 42, 0, 6)
+AudioMenuBtn.BackgroundTransparency = 1
+AudioMenuBtn.Text = "♫"
+AudioMenuBtn.TextColor3 = Color3.fromRGB(255, 255, 255)
+AudioMenuBtn.TextSize = 19
+AudioMenuBtn.ZIndex = 50
+AudioMenuBtn.Parent = InputBar
+TextBox.Position = UDim2.new(0, 78, 0, 0)
+TextBox.Size = UDim2.new(1, -183, 1, 0)
+
+local AudioPicker = Instance.new("Frame")
+AudioPicker.Name = "TAXAudioPicker"
+AudioPicker.Size = UDim2.new(0, 245, 0, 220)
+AudioPicker.Position = UDim2.new(0, 15, 1, -278)
+AudioPicker.BackgroundColor3 = Color3.fromRGB(20, 20, 27)
+AudioPicker.BorderSizePixel = 0
+AudioPicker.Visible = false
+AudioPicker.ZIndex = 30
+AudioPicker.Parent = ChatContentFrame
+Instance.new("UICorner", AudioPicker).CornerRadius = UDim.new(0, 10)
+local AudioPickerStroke = Instance.new("UIStroke")
+AudioPickerStroke.Color = CurrentThemeColor
+AudioPickerStroke.Thickness = 1.3
+AudioPickerStroke.Parent = AudioPicker
+
+local AudioPickerTitle = Instance.new("TextLabel")
+AudioPickerTitle.Size = UDim2.new(1, -12, 0, 28)
+AudioPickerTitle.Position = UDim2.new(0, 6, 0, 3)
+AudioPickerTitle.BackgroundTransparency = 1
+AudioPickerTitle.Text = "اختر صوتاً لإرساله في الشات"
+AudioPickerTitle.TextColor3 = Color3.fromRGB(245, 220, 255)
+AudioPickerTitle.Font = Enum.Font.GothamBold
+AudioPickerTitle.TextSize = 12
+AudioPickerTitle.ZIndex = 31
+AudioPickerTitle.Parent = AudioPicker
+
+local AudioList = Instance.new("ScrollingFrame")
+AudioList.Size = UDim2.new(1, -12, 1, -38)
+AudioList.Position = UDim2.new(0, 6, 0, 34)
+AudioList.BackgroundTransparency = 1
+AudioList.BorderSizePixel = 0
+AudioList.ScrollBarThickness = 3
+AudioList.AutomaticCanvasSize = Enum.AutomaticSize.Y
+AudioList.CanvasSize = UDim2.new(0, 0, 0, 0)
+AudioList.ZIndex = 31
+AudioList.Parent = AudioPicker
+local AudioListLayout = Instance.new("UIListLayout")
+AudioListLayout.Padding = UDim.new(0, 5)
+AudioListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+AudioListLayout.Parent = AudioList
+
+local TAX_AUDIO_SOUNDS = {
+    {Name = "مادا تريد أيها العبد", Id = "136789813621839"},
+    {Name = "سيد مالك", Id = "136567226775990"},
+    {Name = "سيكس سيفن", Id = "103561309094892"},
+    {Name = "رياكشن أبو عيير يا مجنون", Id = "72631772042241"},
+    {Name = "يا كذاب", Id = "7173348285"},
+    {Name = "لحومي - 999 - القرد", Id = "13194565505360"},
+    {Name = "تعالي عند دادي", Id = "136852664458926"},
+    {Name = "رياكشن محسن مضحك", Id = "99663240898044"},
+    {Name = "رياكشن محسن مضحك 2", Id = "118601190028891"},
+    {Name = "أغنية طرب", Id = "131070552720374"},
+    {Name = "دبكة", Id = "90060098919854"},
+    {Name = "أغنية إسلامية", Id = "113052183515304"},
+    {Name = "أمي يا ورداً في الدار", Id = "122268584750241"},
+    {Name = "أحمر أخضر أصفر", Id = "90390662535933"},
+    {Name = "GET OUT", Id = "99796748877356"},
+    {Name = "صوت مهرج", Id = "108896377576102"},
+    {Name = "صوت قرد", Id = "7196237097"},
+    {Name = "دجاجة تصرخ", Id = "117909139728666"},
+    {Name = "ضحكة شريرة", Id = "91169856615626"},
+    {Name = "ميمز عراقي", Id = "104478883440821"},
+    {Name = "عندكو شامبو", Id = "113979649468645"},
+}
+for index, audioInfo in ipairs(TAX_AUDIO_SOUNDS) do
+    local pick = Instance.new("TextButton")
+    pick.Name = "AudioPick_" .. tostring(index)
+    pick.Size = UDim2.new(1, -4, 0, 29)
+    pick.BackgroundColor3 = Color3.fromRGB(38, 35, 47)
+    pick.BorderSizePixel = 0
+    pick.Text = "♫  " .. audioInfo.Name
+    pick.TextColor3 = Color3.fromRGB(255, 255, 255)
+    pick.Font = Enum.Font.Gotham
+    pick.TextSize = 11
+    pick.ZIndex = 32
+    pick.Parent = AudioList
+    Instance.new("UICorner", pick).CornerRadius = UDim.new(0, 6)
+    pick.Activated:Connect(function()
+        AudioPicker.Visible = false
+        sendSecretMessage("TAXAUDIO|" .. audioInfo.Id .. "|" .. audioInfo.Name)
+    end)
+end
+AudioMenuBtn.Activated:Connect(function()
+    AudioPicker.Visible = not AudioPicker.Visible
+    StickerPanel.Visible = false
+end)
+
+local ProfileOverlay = Instance.new("Frame")
+ProfileOverlay.Size = UDim2.new(0, 260, 0, 180)
+ProfileOverlay.Position = UDim2.new(0.5, -130, 0.5, -90)
+ProfileOverlay.BackgroundColor3 = SecondaryBG
+ProfileOverlay.ZIndex = 10
+ProfileOverlay.Visible = false
+ProfileOverlay.Parent = MainFrame
+
+local POCorner = Instance.new("UICorner")
+POCorner.CornerRadius = UDim.new(0,12)
+POCorner.Parent = ProfileOverlay
+
+local POStroke = Instance.new("UIStroke")
+POStroke.Thickness = 2
+POStroke.Color = CurrentThemeColor
+POStroke.Parent = ProfileOverlay
+table.insert(ThemeObjects.Strokes, ProfileOverlay)
+
+local ProPic = Instance.new("ImageLabel")
+ProPic.Size = UDim2.new(0, 50, 0, 50)
+ProPic.Position = UDim2.new(0, 15, 0, 15)
+ProPic.BackgroundColor3 = DarkBG
+ProPic.ZIndex = 11
+ProPic.Parent = ProfileOverlay
+
+local ProPicCorner = Instance.new("UICorner")
+ProPicCorner.CornerRadius = UDim.new(1,0)
+ProPicCorner.Parent = ProPic
+
+local ProName = Instance.new("TextLabel")
+ProName.Size = UDim2.new(1, -85, 0, 25)
+ProName.Position = UDim2.new(0, 75, 0, 15)
+ProName.BackgroundTransparency = 1
+ProName.Font = Enum.Font.GothamBold
+ProName.TextSize = 14
+ProName.TextColor3 = Color3.fromRGB(255,255,255)
+ProName.TextXAlignment = Enum.TextXAlignment.Left
+ProName.ZIndex = 11
+ProName.Parent = ProfileOverlay
+
+local FollowCountLabel = Instance.new("TextLabel")
+FollowCountLabel.Size = UDim2.new(1, -20, 0, 20)
+FollowCountLabel.Position = UDim2.new(0, 15, 0, 75)
+FollowCountLabel.BackgroundTransparency = 1
+FollowCountLabel.Font = Enum.Font.GothamMedium
+FollowCountLabel.TextSize = 12
+FollowCountLabel.TextColor3 = Color3.fromRGB(180, 180, 190)
+FollowCountLabel.TextXAlignment = Enum.TextXAlignment.Left
+FollowCountLabel.ZIndex = 11
+local ProFollowCountLabel = FollowCountLabel
+FollowCountLabel.Parent = ProfileOverlay
+
+local FollowActionBtn = Instance.new("TextButton")
+FollowActionBtn.Size = UDim2.new(1, -30, 0, 35)
+FollowActionBtn.Position = UDim2.new(0, 15, 1, -50)
+FollowActionBtn.BackgroundColor3 = CurrentThemeColor
+FollowActionBtn.Text = "متابعة اللاعب"
+FollowActionBtn.TextColor3 = Color3.fromRGB(255,255,255)
+FollowActionBtn.Font = Enum.Font.GothamBold
+FollowActionBtn.TextSize = 13
+FollowActionBtn.ZIndex = 50
+FollowActionBtn.Parent = ProfileOverlay
+
+local FABCorner = Instance.new("UICorner")
+FABCorner.CornerRadius = UDim.new(0,8)
+FABCorner.Parent = FollowActionBtn
+table.insert(ThemeObjects.Backgrounds, FollowActionBtn)
+
+local CloseProBtn = Instance.new("TextButton")
+CloseProBtn.Size = UDim2.new(0, 20, 0, 20)
+CloseProBtn.Position = UDim2.new(1, -25, 0, 10)
+CloseProBtn.BackgroundTransparency = 1
+CloseProBtn.Text = "✕"
+CloseProBtn.TextColor3 = Color3.fromRGB(150,150,160)
+CloseProBtn.Font = Enum.Font.GothamBold
+CloseProBtn.TextSize = 14
+CloseProBtn.ZIndex = 50
+CloseProBtn.Parent = ProfileOverlay
+
+CloseProBtn.Activated:Connect(function()
+    ProfileOverlay.Visible = false
+end)
+
+--====================================================
+-- 6. CORE UTILITIES & REALTIME RENDERER
+--====================================================
+local function createOverheadBubble(player, text)
+    if not player or not player.Character then return end
+    local head = player.Character:FindFirstChild("Head")
+    if not head then return end
+
+    local oldBubble = head:FindFirstChild("RechatOverhead")
+    if oldBubble then oldBubble:Destroy() end
+
+    local billboard = Instance.new("BillboardGui")
+    billboard.Name = "RechatOverhead"
+    billboard.Adornee = head
+    billboard.Size = UDim2.new(0, 200, 0, 50)
+    billboard.StudsOffset = Vector3.new(0, 2.5, 0)
+    billboard.AlwaysOnTop = false
+    billboard.ResetOnSpawn = false
+    billboard.Parent = head
+
+    local background = Instance.new("Frame")
+    background.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    background.BackgroundTransparency = 0.1
+    background.Size = UDim2.new(1, 0, 1, 0)
+    background.BorderSizePixel = 0
+    background.Parent = billboard
+
+    local corner = Instance.new("UICorner")
+    corner.CornerRadius = UDim.new(0, 8)
+    corner.Parent = background
+
+    local label = Instance.new("TextLabel")
+    label.BackgroundTransparency = 1
+    label.Size = UDim2.new(1, -10, 1, 0)
+    label.Position = UDim2.new(0, 5, 0, 0)
+    label.Font = Enum.Font.GothamMedium
+    label.TextSize = 13
+    label.TextColor3 = Color3.fromRGB(0, 0, 0)
+    label.TextWrapped = true
+    label.Text = (string.find(text, "roblox.com/asset") or string.find(text, "rbxassetid://") or string.find(text, "rbxthumb://")) and "[أرسل ملصقاً أو صورة]" or text
+    label.TextXAlignment = Enum.TextXAlignment.Center
+    label.Parent = background
+
+    task.defer(function()
+        if label.Parent then
+            billboard.Size = UDim2.new(0, 200, 0, math.clamp(label.TextBounds.Y + 16, 36, 80))
+        end
+    end)
+
+    task.delay(5, function()
+        if billboard and billboard.Parent then billboard:Destroy() end
+    end)
+end
+
+local function assignMessageClickMenu(uiObject, textToCopy, targetId, targetName)
+    local isAssetMedia = string.find(textToCopy, "roblox.com/asset") ~= nil or string.find(textToCopy, "rbxassetid://") ~= nil or string.find(textToCopy, "rbxthumb://") ~= nil
+    uiObject.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            contextCopyText = tostring(textToCopy or "")
+            contextTargetId = targetId and tonumber(targetId) or nil
+            contextTargetName = tostring(targetName or "مستخدم")
+            CMCopyBtn.Text = isAssetMedia and "نسخ الرابط" or "نسخ الرسالة"
+            CMPrivateBtn.Visible = contextTargetId ~= nil and contextTargetId ~= LocalPlayer.UserId
+            CMProfileBtn.Visible = contextTargetId ~= nil
+            ContextMenu.Size = UDim2.new(0, 158, 0, contextTargetId and 102 or 34)
+            ContextMenu.Position = UDim2.new(0, math.clamp(input.Position.X, 0, math.max(0, ScreenGui.AbsoluteSize.X - 166)), 0, math.clamp(input.Position.Y, 0, math.max(0, ScreenGui.AbsoluteSize.Y - 110)))
+            ContextMenu.Visible = true
+        end
+    end)
+end
+
+local function sendNotification(senderName, text, userId)
+    if NotifGui:FindFirstChild("CurrentNotif") then
+        NotifGui.CurrentNotif:Destroy()
+    end
+    
+    local NotifGroup = Instance.new("CanvasGroup")
+    NotifGroup.Name = "CurrentNotif"
+    NotifGroup.Size = UDim2.new(0, 270, 0, 65)
+    NotifGroup.Position = UDim2.new(0, -300, 1, -100)
+    NotifGroup.BackgroundColor3 = DarkBG
+    NotifGroup.GroupTransparency = 1
+    NotifGroup.Parent = NotifGui
+    
+    local NCorner = Instance.new("UICorner")
+    NCorner.CornerRadius = UDim.new(0, 12)
+    NCorner.Parent = NotifGroup
+    
+    local NStroke = Instance.new("UIStroke")
+    NStroke.Thickness = 2
+    NStroke.Color = CurrentThemeColor
+    NStroke.Parent = NotifGroup
+    
+    local NAvatar = Instance.new("ImageLabel")
+    NAvatar.Size = UDim2.new(0, 44, 0, 44)
+    NAvatar.Position = UDim2.new(0, 12, 0.5, -22)
+    NAvatar.BackgroundColor3 = SecondaryBG
+    NAvatar.Image = "rbxthumb://type=AvatarHeadShot&id=" .. tostring(userId or 0) .. "&w=48&h=48"
+    NAvatar.ImageColor3 = Color3.fromRGB(255, 255, 255)
+    NAvatar.Parent = NotifGroup
+    
+    local NACorner = Instance.new("UICorner")
+    NACorner.CornerRadius = UDim.new(1, 0)
+    NACorner.Parent = NAvatar
+    
+    local NName = Instance.new("TextLabel")
+    NName.Size = UDim2.new(1, -75, 0, 18)
+    NName.Position = UDim2.new(0, 65, 0, 12)
+    NName.BackgroundTransparency = 1
+    NName.Text = senderName or "مستخدم عام"
+    NName.TextColor3 = CurrentThemeColor
+    NName.Font = Enum.Font.GothamBold
+    NName.TextSize = 13
+    NName.TextXAlignment = Enum.TextXAlignment.Left
+    NName.Parent = NotifGroup
+    
+    local NText = Instance.new("TextLabel")
+    NText.Size = UDim2.new(1, -75, 0, 25)
+    NText.Position = UDim2.new(0, 65, 0, 28)
+    NText.BackgroundTransparency = 1
+    
+    local parsedPreviewText = text or ""
+    if string.find(parsedPreviewText, "roblox.com/asset") or string.find(parsedPreviewText, "rbxassetid://") or string.find(parsedPreviewText, "rbxthumb://") then
+        parsedPreviewText = "أرسل ملصقاً"
+    else
+        parsedPreviewText = "الرسالة: " .. parsedPreviewText
+    end
+    
+    if #parsedPreviewText > 28 then
+        parsedPreviewText = string.sub(parsedPreviewText, 1, 25) .. "..."
+    end
+    NText.Text = parsedPreviewText
+    NText.TextColor3 = Color3.fromRGB(255, 255, 255)
+    NText.Font = Enum.Font.Gotham
+    NText.TextSize = 11
+    NText.TextXAlignment = Enum.TextXAlignment.Left
+    NText.TextWrapped = true
+    NText.Parent = NotifGroup
+    
+    local Sound = Instance.new("Sound")
+    Sound.SoundId = NOTIFICATION_SOUND_ID
+    Sound.Volume = 1
+    Sound.Parent = NotifGroup
+    Sound:Play()
+    
+    TweenService:Create(NotifGroup, TweenInfo.new(0.4, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {GroupTransparency = 0, Position = UDim2.new(0, 15, 1, -100)}):Play()
+    
+    task.delay(4, function()
+        if NotifGroup and NotifGroup.Parent then
+            local fadeOut = TweenService:Create(NotifGroup, TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {GroupTransparency = 1, Position = UDim2.new(0, -300, 1, -100)})
+            fadeOut:Play()
+            fadeOut.Completed:Connect(function()
+                NotifGroup:Destroy()
+            end)
+        end
+    end)
+end
+
+-- NEW FIREBASE URLS INTEGRATED
+local FirebaseURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretChat.json"
+
+-- User-selected display styling (stored separately so it syncs to every TAX CHAT user).
+local ProfileBaseURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretProfiles/"
+local ProfileCache = {}
+local MyProfileStyle = {NameColor = "#FF1493", Emoji = "🔥", EmojiPosition = "Start", EmojiStart = "🔥", EmojiEnd = "", Rainbow = false}
+local selectedEmojiSlot = "Start"
+local selectedProfileColor = MyProfileStyle.NameColor
+local selectedProfileEmoji = MyProfileStyle.Emoji
+local ProfileStyleLoading = {}
+local AllowedProfileEmojis = {
+    ["🔥"] = true, ["😎"] = true, ["💀"] = true, ["❤️"] = true, ["👑"] = true,
+    ["⚡"] = true, ["🌙"] = true, ["🐉"] = true, ["🥶"] = true, ["✨"] = true,
+    ["🖤"] = true, ["🎮"] = true, ["🦋"] = true, ["🚀"] = true, ["🌸"] = true,
+    ["🎀"] = true, ["🩷"] = true, ["🪽"] = true, ["🌷"] = true, ["🧸"] = true,
+    ["🐰"] = true, ["💗"] = true, ["🪄"] = true, ["💎"] = true, ["🪷"] = true,
+    ["🐾"] = true, ["🍓"] = true, ["🫧"] = true, ["🦢"] = true, ["🌺"] = true
+}
+
+local function validProfileColor(value)
+    return type(value) == "string" and value:match("^#%x%x%x%x%x%x$") ~= nil
+end
+
+local function fetchProfileStyle(userId)
+    local key = tostring(userId or "")
+    if key == "" or ProfileCache[key] or ProfileStyleLoading[key] then return end
+    ProfileStyleLoading[key] = true
+    task.spawn(function()
+        local ok, response = pcall(function()
+            return request_func({Url = ProfileBaseURL .. key .. ".json", Method = "GET", Headers = {["Content-Type"] = "application/json"}})
+        end)
+        if ok and response and response.StatusCode and response.StatusCode >= 200 and response.StatusCode < 300 then
+            local decodedOk, data = pcall(function() return HttpService:JSONDecode(response.Body or "null") end)
+            if decodedOk and type(data) == "table" then
+                ProfileCache[key] = {
+                    NameColor = validProfileColor(data.NameColor) and string.upper(data.NameColor) or nil,
+                    Emoji = type(data.Emoji) == "string" and AllowedProfileEmojis[data.Emoji] and data.Emoji or "",
+                    EmojiPosition = data.EmojiPosition == "End" and "End" or "Start",
+                    EmojiStart = (type(data.EmojiStart) == "string" and (data.EmojiStart == "" or AllowedProfileEmojis[data.EmojiStart]) and data.EmojiStart)
+                        or ((data.EmojiPosition ~= "End" and type(data.Emoji) == "string" and AllowedProfileEmojis[data.Emoji]) and data.Emoji or ""),
+                    EmojiEnd = (type(data.EmojiEnd) == "string" and (data.EmojiEnd == "" or AllowedProfileEmojis[data.EmojiEnd]) and data.EmojiEnd)
+                        or ((data.EmojiPosition == "End" and type(data.Emoji) == "string" and AllowedProfileEmojis[data.Emoji]) and data.Emoji or ""),
+                    Rainbow = data.Rainbow == true
+                }
+            else
+                ProfileCache[key] = {NameColor = nil, Emoji = "", EmojiPosition = "Start", EmojiStart = "", EmojiEnd = ""}
+            end
+        else
+            ProfileCache[key] = {NameColor = nil, Emoji = "", EmojiPosition = "Start", EmojiStart = "", EmojiEnd = ""}
+        end
+        ProfileStyleLoading[key] = nil
+    end)
+end
+
+task.spawn(function()
+    fetchProfileStyle(LocalPlayer.UserId)
+    local started = os.clock()
+    while ProfileStyleLoading[tostring(LocalPlayer.UserId)] and os.clock() - started < 8 do task.wait(0.1) end
+    local loaded = ProfileCache[tostring(LocalPlayer.UserId)]
+    if loaded then
+        MyProfileStyle.NameColor = loaded.NameColor or MyProfileStyle.NameColor
+        MyProfileStyle.Emoji = loaded.Emoji or ""
+        MyProfileStyle.EmojiPosition = loaded.EmojiPosition or "Start"
+        MyProfileStyle.EmojiStart = loaded.EmojiStart or (loaded.EmojiPosition == "End" and "" or loaded.Emoji or "")
+        MyProfileStyle.EmojiEnd = loaded.EmojiEnd or (loaded.EmojiPosition == "End" and loaded.Emoji or "")
+        MyProfileStyle.Rainbow = loaded.Rainbow == true
+        selectedProfileColor = MyProfileStyle.NameColor
+        selectedProfileEmoji = MyProfileStyle.Emoji
+    end
+end)
+
+local function saveMyProfileStyle()
+    local payload = HttpService:JSONEncode(MyProfileStyle)
+    local ok, response = pcall(function()
+        return request_func({
+            Url = ProfileBaseURL .. tostring(LocalPlayer.UserId) .. ".json",
+            Method = "PUT",
+            Headers = {["Content-Type"] = "application/json"},
+            Body = payload
+        })
+    end)
+    if ok and response and ((response.StatusCode and response.StatusCode >= 200 and response.StatusCode < 300) or response.Success == true) then
+        ProfileCache[tostring(LocalPlayer.UserId)] = {
+            NameColor = MyProfileStyle.NameColor,
+            Emoji = MyProfileStyle.Emoji,
+            EmojiPosition = MyProfileStyle.EmojiPosition or "Start",
+            EmojiStart = MyProfileStyle.EmojiStart or "",
+            EmojiEnd = MyProfileStyle.EmojiEnd or "",
+            Rainbow = MyProfileStyle.Rainbow == true
+        }
+        return true
+    end
+    return false
+end
+local FirebaseTypingURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretTyping.json"
+local FirebaseModerationURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretChatModeration.json"
+local FirebasePresenceURL = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretChatPresence.json"
+local LocalChatSessionToken = HttpService:GenerateGUID(false)
+local ModerationCache = {}
+local PresenceCache = {}
+
+-- صلاحيات الإدارة محصورة بهذه الحسابات داخل واجهة السكربت.
+local DeveloperUsers = {
+    ["TOMETO_OFICIAL"] = "مطور 1 — TOMETO",
+    ["N_apoleon2"] = "مطور سكربت 2 — GERO",
+    ["AHDBCBMF"] = "مطور سكربت 3 — ESKANOR"
+}
+
+local function isDeveloper()
+    return DeveloperUsers[LocalPlayer.Name] ~= nil
+end
+
+-- لوحة التحكم العليا لا تظهر إلا لصاحب السكربت.
+local function isOwner()
+    return LocalPlayer.Name == "TOMETO_OFICIAL"
+end
+
+local function moderationApplies(record, sessionToken)
+    return type(record) == "table"
+        and tostring(record.SessionToken or "") == tostring(sessionToken or "")
+        and (record.Action == "MUTE" or record.Action == "KICK")
+end
+
+local function isCurrentUserBlocked()
+    local record = ModerationCache[tostring(LocalPlayer.UserId)]
+    return moderationApplies(record, LocalChatSessionToken), record and record.Action
+end
+
+function addMessageToUI(sender, text, userId, isSystem, username, messageId)
+    -- Deduplicate every Firebase message, including system/join notices.
+    -- System messages without a Firebase ID (local warnings) remain unaffected.
+    if messageId then
+        messageId = tostring(messageId)
+        if renderedMessageIds[messageId] then
+            return false
+        end
+        renderedMessageIds[messageId] = true
+    end
+
+    local MsgFrame = Instance.new("Frame")
+    MsgFrame.Size = UDim2.new(1, 0, 0, 0)
+    MsgFrame.AutomaticSize = Enum.AutomaticSize.Y
+    MsgFrame.BackgroundTransparency = 1
+    MsgFrame.Active = true
+    MsgFrame.ZIndex = 2
+    MsgFrame.Parent = ChatDisplay
+    
+    local Padding = Instance.new("UIPadding")
+    Padding.PaddingLeft = UDim.new(0, 35)
+    Padding.Parent = MsgFrame
+    
+    local UIScale = Instance.new("UIScale")
+    UIScale.Scale = 0.3
+    UIScale.Parent = MsgFrame
+    TweenService:Create(UIScale, TweenInfo.new(0.25, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Scale = 1}):Play()
+    
+    if userId and not isSystem then
+        local MiniAvatar = Instance.new("ImageLabel")
+        MiniAvatar.Size = UDim2.new(0, 24, 0, 24)
+        MiniAvatar.Position = UDim2.new(0, -30, 0, 2)
+        MiniAvatar.BackgroundColor3 = SecondaryBG
+        MiniAvatar.Image = "rbxthumb://type=AvatarHeadShot&id=" .. tostring(userId) .. "&w=48&h=48"
+        MiniAvatar.ImageColor3 = Color3.fromRGB(255, 255, 255)
+        MiniAvatar.ZIndex = 2
+        MiniAvatar.Parent = MsgFrame
+        
+        local MACorner = Instance.new("UICorner")
+        MACorner.CornerRadius = UDim.new(1,0)
+        MACorner.Parent = MiniAvatar
+        
+        local matchPlr = Players:GetPlayerByUserId(userId)
+        if matchPlr then 
+            createOverheadBubble(matchPlr, text)
+        end
+    end
+    
+    local audioId, audioName = tostring(text):match("^TAXAUDIO|(%d+)|(.+)$")
+    local isAudioMessage = audioId ~= nil
+    local isImageMessage = string.find(text, "roblox.com/asset") ~= nil or string.find(text, "rbxassetid://") ~= nil or string.find(text, "rbxthumb://") ~= nil
+    -- Single click opens message actions (copy / private), no long press required.
+    assignMessageClickMenu(MsgFrame, text, (not isSystem) and userId or nil, username or sender)
+    
+    if isSystem then
+        Padding.PaddingLeft = UDim.new(0, 10)
+        MsgFrame.BackgroundColor3 = Color3.fromRGB(45, 20, 35)
+        MsgFrame.BackgroundTransparency = 0.5
+        local c = Instance.new("UICorner")
+        c.CornerRadius = UDim.new(0,6)
+        c.Parent = MsgFrame
+        
+        local Label = Instance.new("TextLabel")
+        Label.Size = UDim2.new(1, 0, 1, 0)
+        Label.AutomaticSize = Enum.AutomaticSize.Y
+        Label.BackgroundTransparency = 1
+        Label.TextSize = 13
+        Label.Font = Enum.Font.GothamMedium
+        Label.TextXAlignment = Enum.TextXAlignment.Left
+        Label.TextWrapped = true
+        Label.RichText = true
+        Label.ZIndex = 2
+        Label.Parent = MsgFrame
+        Label.TextColor3 = CurrentThemeColor
+        table.insert(ThemeObjects.Texts, Label)
+        Label.Text = "⚡ <b>[النظام] :</b> " .. text
+    else
+        local Label = Instance.new("TextLabel")
+        Label.Size = UDim2.new(1, 0, 0, 16)
+        Label.BackgroundTransparency = 1
+        Label.TextSize = 13
+        Label.Font = Enum.Font.GothamMedium
+        Label.TextXAlignment = Enum.TextXAlignment.Left
+        Label.RichText = true
+        Label.ZIndex = 2
+        Label.Parent = MsgFrame
+
+        local nameHex = getUserColor(userId, sender)
+        if userId then
+            fetchProfileStyle(userId)
+            local savedStyle = ProfileCache[tostring(userId)]
+            if savedStyle and validProfileColor(savedStyle.NameColor) then
+                nameHex = savedStyle.NameColor
+            end
+        end
+        local actualUsername = username
+        if (not actualUsername or actualUsername == "") and userId then
+            local onlinePlayer = Players:GetPlayerByUserId(tonumber(userId) or userId)
+            if onlinePlayer then
+                actualUsername = onlinePlayer.Name
+            end
+        end
+        local developerTitle = actualUsername and DeveloperUsers[actualUsername]
+
+        local function updateSenderName()
+            local savedStyle = userId and ProfileCache[tostring(userId)] or nil
+            local legacyEmoji = savedStyle and savedStyle.Emoji or ""
+            local legacyPosition = savedStyle and savedStyle.EmojiPosition or "Start"
+            local emojiStart = savedStyle and savedStyle.EmojiStart
+            local emojiEnd = savedStyle and savedStyle.EmojiEnd
+            if emojiStart == nil then emojiStart = legacyPosition == "End" and "" or legacyEmoji end
+            if emojiEnd == nil then emojiEnd = legacyPosition == "End" and legacyEmoji or "" end
+            local emojiPrefix = (emojiStart ~= "" and emojiStart ~= nil) and (emojiStart .. " ") or ""
+            local emojiSuffix = (emojiEnd ~= "" and emojiEnd ~= nil) and (" " .. emojiEnd) or ""
+            local color = (savedStyle and validProfileColor(savedStyle.NameColor)) and savedStyle.NameColor or nameHex
+            if savedStyle and savedStyle.Rainbow then
+                local hue = (os.clock() * 0.22) % 1
+                local rainbow = Color3.fromHSV(hue, 1, 1)
+                color = string.format("#%02X%02X%02X", math.floor(rainbow.R * 255), math.floor(rainbow.G * 255), math.floor(rainbow.B * 255))
+            end
+            if developerTitle then
+                Label.Text = '<font color="#FFD700"><b>【 ' .. developerTitle .. ' 】</b></font> <font color="' .. color .. '"><b>' .. emojiPrefix .. sender .. emojiSuffix .. '</b></font>:'
+            else
+                Label.Text = '<font color="' .. color .. '"><b>' .. emojiPrefix .. sender .. emojiSuffix .. '</b></font>:'
+            end
+        end
+        updateSenderName()
+        if userId then
+            task.spawn(function()
+                while Label and Label.Parent do
+                    local style = ProfileCache[tostring(userId)]
+                    if style and style.Rainbow then updateSenderName() end
+                    task.wait(0.12)
+                end
+            end)
+        end
+        if userId and ProfileStyleLoading[tostring(userId)] then
+            task.spawn(function()
+                local started = os.clock()
+                while ProfileStyleLoading[tostring(userId)] and os.clock() - started < 5 do task.wait(0.1) end
+                if Label and Label.Parent then updateSenderName() end
+            end)
+        end
+        
+        if isAudioMessage then
+            local AudioBubble = Instance.new("TextButton")
+            AudioBubble.Name = "SharedAudioMessage"
+            AudioBubble.Size = UDim2.new(0, 220, 0, 38)
+            AudioBubble.Position = UDim2.new(0, 0, 0, 20)
+            AudioBubble.BackgroundColor3 = Color3.fromRGB(42, 34, 54)
+            AudioBubble.BorderSizePixel = 0
+            AudioBubble.Text = "▶  " .. audioName
+            AudioBubble.TextColor3 = Color3.fromRGB(255, 255, 255)
+            AudioBubble.Font = Enum.Font.GothamMedium
+            AudioBubble.TextSize = 12
+            AudioBubble.ZIndex = 3
+            AudioBubble.Parent = MsgFrame
+            Instance.new("UICorner", AudioBubble).CornerRadius = UDim.new(0, 9)
+            local audioPlaying = false
+            local audioObject = nil
+            AudioBubble.Activated:Connect(function()
+                if audioPlaying then
+                    if audioObject then audioObject:Stop(); audioObject:Destroy(); audioObject = nil end
+                    audioPlaying = false
+                    AudioBubble.Text = "▶  " .. audioName
+                    return
+                end
+                local sound = Instance.new("Sound")
+                sound.Name = "TAXSharedChatAudio"
+                sound.SoundId = "rbxassetid://" .. audioId
+                sound.Volume = 0.8
+                sound.Parent = SoundService
+                audioObject = sound
+                audioPlaying = true
+                AudioBubble.Text = "■  " .. audioName
+                local ok = pcall(function() sound:Play() end)
+                if not ok then
+                    audioPlaying = false
+                    AudioBubble.Text = "تعذر تشغيل الصوت"
+                    sound:Destroy()
+                    audioObject = nil
+                    return
+                end
+                sound.Ended:Connect(function()
+                    audioPlaying = false
+                    AudioBubble.Text = "▶  " .. audioName
+                    if audioObject == sound then audioObject = nil end
+                    sound:Destroy()
+                end)
+            end)
+            local Spacer = Instance.new("Frame")
+            Spacer.Size = UDim2.new(1, 0, 0, 62)
+            Spacer.BackgroundTransparency = 1
+            Spacer.Parent = MsgFrame
+        elseif isImageMessage then
+            local SharedImg = Instance.new("ImageLabel")
+            SharedImg.Size = UDim2.new(0, 110, 0, 110)
+            SharedImg.Position = UDim2.new(0, 0, 0, 20)
+            SharedImg.BackgroundColor3 = SecondaryBG
+            SharedImg.Image = text
+            SharedImg.ImageColor3 = Color3.fromRGB(255, 255, 255)
+            SharedImg.ScaleType = Enum.ScaleType.Fit
+            SharedImg.ZIndex = 2
+            SharedImg.Parent = MsgFrame
+            
+            local SICorn = Instance.new("UICorner")
+            SICorn.CornerRadius = UDim.new(0, 8)
+            SICorn.Parent = SharedImg
+            
+            local Spacer = Instance.new("Frame")
+            Spacer.Size = UDim2.new(1,0,0,135)
+            Spacer.BackgroundTransparency = 1
+            Spacer.Parent = MsgFrame
+        else
+            local TextBlock = Instance.new("TextLabel")
+            TextBlock.Size = UDim2.new(1, 0, 0, 0)
+            TextBlock.Position = UDim2.new(0,0,0,20)
+            TextBlock.AutomaticSize = Enum.AutomaticSize.Y
+            TextBlock.BackgroundTransparency = 1
+            TextBlock.TextSize = 13
+            TextBlock.Font = Enum.Font.Gotham
+            TextBlock.TextColor3 = Color3.fromRGB(255,255,255)
+            TextBlock.TextXAlignment = Enum.TextXAlignment.Left
+            TextBlock.TextWrapped = true
+            TextBlock.Text = text
+            TextBlock.ZIndex = 2
+            TextBlock.Parent = MsgFrame
+            
+            local Spacer = Instance.new("Frame")
+            Spacer.Size = UDim2.new(1,0,0,22)
+            Spacer.AutomaticSize = Enum.AutomaticSize.Y
+            Spacer.BackgroundTransparency = 1
+            Spacer.Parent = MsgFrame
+        end
+    end
+    return true
+end
+
+UIListLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
+    ChatDisplay.CanvasSize = UDim2.new(0, 0, 0, UIListLayout.AbsoluteContentSize.Y + 45)
+    TweenService:Create(ChatDisplay, TweenInfo.new(0.18, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+        CanvasPosition = Vector2.new(0, math.max(0, UIListLayout.AbsoluteContentSize.Y - ChatDisplay.AbsoluteWindowSize.Y + 45))
+    }):Play()
+end)
+
+-- Fast send path: only guard the short local submission step, never wait for the network.
+local isSendingMessage = false
+local MAX_MESSAGE_WORDS = 20
+local SEND_COOLDOWN_SECONDS = 2
+local nextAllowedSendAt = 0
+
+local function countMessageWords(value)
+    local count = 0
+    for _ in value:gmatch("%S+") do
+        count = count + 1
+    end
+    return count
+end
+
+sendSecretMessage = function(message)
+    if type(message) ~= "string" then return end
+
+    message = message:gsub("^%s+", ""):gsub("%s+$", "")
+    if message == "" then return end
+
+    local blocked, blockAction = isCurrentUserBlocked()
+    if blocked then
+        addMessageToUI(nil, blockAction == "KICK" and "تم منعك من استخدام TAX CHAT في هذه الجلسة." or "أنت مكتوم في TAX CHAT حتى تخرج وتعود إلى السيرفر.", nil, true)
+        return
+    end
+    -- Validate before checking the send lock so an over-limit message always shows its warning.
+    -- Sticker asset identifiers are media, not ordinary text messages.
+    local isStickerMessage = message:match("^rbxthumb://") or message:match("^rbxassetid://")
+    local isAudioPayload = message:match("^TAXAUDIO|%d+|.+$") ~= nil
+    if not isStickerMessage and not isAudioPayload and string.lower(message) ~= "/help" then
+        local wordCount = countMessageWords(message)
+        if wordCount > MAX_MESSAGE_WORDS then
+            addMessageToUI(nil, "الحد الأقصى للرسالة هو 20 كلمة. اختصر رسالتك ثم أرسلها.", nil, true)
+            return
+        end
+    end
+
+    if isSendingMessage then return end
+
+    local now = os.clock()
+    if now < nextAllowedSendAt then
+        local remaining = math.max(1, math.ceil(nextAllowedSendAt - now))
+        addMessageToUI(nil, "انتظر " .. tostring(remaining) .. " ثانية قبل إرسال رسالة أخرى.", nil, true)
+        return
+    end
+
+    isSendingMessage = true
+    nextAllowedSendAt = now + SEND_COOLDOWN_SECONDS
+
+    if string.lower(message) == "/help" then
+        TextBox.Text = ""
+        isSendingMessage = false
+        if setclipboard then
+            pcall(function() setclipboard("mx_Mickey1199_49693") end)
+        end
+        addMessageToUI(nil, "تم نسخ رابط الدعم إلى الحافظة: mx_Mickey1199_49693", nil, true)
+        return
+    end
+
+    TextBox.Text = ""
+    local msgId = "msg_" .. tostring(LocalPlayer.UserId) .. "_" .. HttpService:GenerateGUID(false)
+    addMessageToUI(LocalPlayer.DisplayName, message, LocalPlayer.UserId, false, LocalPlayer.Name, msgId)
+
+    local payload = HttpService:JSONEncode({
+        Sender = LocalPlayer.DisplayName,
+        Text = message,
+        Timestamp = os.time(),
+        UserId = LocalPlayer.UserId,
+        Username = LocalPlayer.Name,
+        SessionToken = LocalChatSessionToken
+    })
+
+    -- Release immediately. Each message gets its own async request, so a slow
+    -- previous request cannot block the next message.
+    isSendingMessage = false
+    task.spawn(function()
+        local ok, err = pcall(function()
+            local putUrl = string.gsub(FirebaseURL, "%.json$", "/" .. msgId .. ".json")
+            local response = request_func({
+                Url = putUrl,
+                Method = "PUT",
+                Headers = { ["Content-Type"] = "application/json" },
+                Body = payload
+            })
+            if response and response.StatusCode and response.StatusCode >= 400 then
+                error("Firebase returned HTTP " .. tostring(response.StatusCode))
+            end
+        end)
+        if not ok then
+            warn("TAX CHAT send failed: " .. tostring(err))
+            renderedMessageIds[msgId] = nil
+        end
+    end)
+end
+
+function buildLeaderboard()
+    for _, item in ipairs(TopDisplay:GetChildren()) do
+        if item:IsA("Frame") or item:IsA("TextButton") or item:IsA("TextLabel") then item:Destroy() end
+    end
+
+    local function addDeveloperCard(title, details, order, parent, width, xPosition)
+        local card = Instance.new("Frame")
+        card.Name = "DeveloperCard_" .. tostring(order)
+        card.Size = UDim2.new(width or 1, 0, 0, 76)
+        card.Position = UDim2.new(xPosition or 0, 0, 0, 0)
+        card.BackgroundColor3 = SecondaryBG
+        card.LayoutOrder = order
+        card.ZIndex = 3
+        card.Parent = parent or TopDisplay
+
+        local corner = Instance.new("UICorner")
+        corner.CornerRadius = UDim.new(0, 9)
+        corner.Parent = card
+
+        local stroke = Instance.new("UIStroke")
+        stroke.Thickness = 1
+        stroke.Color = CurrentThemeColor
+        stroke.Transparency = 0.35
+        stroke.Parent = card
+
+        local heading = Instance.new("TextLabel")
+        heading.Size = UDim2.new(1, -20, 0, 25)
+        heading.Position = UDim2.new(0, 10, 0, 7)
+        heading.BackgroundTransparency = 1
+        heading.Text = title
+        heading.TextColor3 = CurrentThemeColor
+        heading.Font = Enum.Font.GothamBold
+        heading.TextSize = 13
+        heading.TextXAlignment = Enum.TextXAlignment.Right
+        heading.ZIndex = 4
+        heading.Parent = card
+
+        local body = Instance.new("TextLabel")
+        body.Size = UDim2.new(1, -20, 0, 34)
+        body.Position = UDim2.new(0, 10, 0, 34)
+        body.BackgroundTransparency = 1
+        body.Text = details
+        body.TextColor3 = Color3.fromRGB(235, 235, 240)
+        body.Font = Enum.Font.Gotham
+        body.TextSize = 11
+        body.TextWrapped = true
+        body.TextXAlignment = Enum.TextXAlignment.Right
+        body.TextYAlignment = Enum.TextYAlignment.Center
+        body.ZIndex = 4
+        body.Parent = card
+    end
+
+    local discord = Instance.new("TextButton")
+    discord.Name = "OurDiscordServer"
+    discord.Size = UDim2.new(1, 0, 0, 82)
+    discord.BackgroundColor3 = SecondaryBG
+    discord.LayoutOrder = 0
+    discord.Text = ""
+    discord.ZIndex = 3
+    discord.Parent = TopDisplay
+    local dcCorner = Instance.new("UICorner")
+    dcCorner.CornerRadius = UDim.new(0, 9)
+    dcCorner.Parent = discord
+    local dcStroke = Instance.new("UIStroke")
+    dcStroke.Thickness = 1.5
+    dcStroke.Color = CurrentThemeColor
+    dcStroke.Parent = discord
+
+    local dcTitle = Instance.new("TextLabel")
+    dcTitle.Size = UDim2.new(1, -20, 0, 25)
+    dcTitle.Position = UDim2.new(0, 10, 0, 7)
+    dcTitle.BackgroundTransparency = 1
+    dcTitle.Text = "سيرفرنا على Discord"
+    dcTitle.TextColor3 = CurrentThemeColor
+    dcTitle.Font = Enum.Font.GothamBold
+    dcTitle.TextSize = 13
+    dcTitle.TextXAlignment = Enum.TextXAlignment.Right
+    dcTitle.ZIndex = 4
+    dcTitle.Parent = discord
+
+    local dcInfo = Instance.new("TextLabel")
+    dcInfo.Size = UDim2.new(1, -20, 0, 38)
+    dcInfo.Position = UDim2.new(0, 10, 0, 34)
+    dcInfo.BackgroundTransparency = 1
+    dcInfo.Text = "discord.gg/nBmkJCvhG  |  الكود: u2aMhYCQA4\nاضغط لنسخ رابط الدعوة"
+    dcInfo.TextColor3 = Color3.fromRGB(235, 235, 240)
+    dcInfo.Font = Enum.Font.Gotham
+    dcInfo.TextSize = 11
+    dcInfo.TextWrapped = true
+    dcInfo.TextXAlignment = Enum.TextXAlignment.Right
+    dcInfo.ZIndex = 4
+    dcInfo.Parent = discord
+
+    discord.Activated:Connect(function()
+        if setclipboard then
+            pcall(function() setclipboard("https://discord.gg/nBmkJCvhG") end)
+        end
+    end)
+
+    -- بطاقات المطورين
+    addDeveloperCard("مطور 1 — TOMETO", "USER ROBLOX: TOMETO_OFICIAL   |   TikTok: tometo.111   |   Instagram: abdelmalek__w", 1)
+    addDeveloperCard("مطور سكربت 2 — GERO", "USER ROBLOX: N_apoleon2   |   TikTok: gero_255", 2)
+    addDeveloperCard("مطور سكربت 3 — ESKANOR", "USER ROBLOX: AHDBCBMF", 3)
+  
+
+    task.delay(0.1, function()
+        TopDisplay.CanvasSize = UDim2.new(0, 0, 0, TopListLayout.AbsoluteContentSize.Y + 15)
+    end)
+end
+
+-- لوحة الإدارة مستقلة عن صفحة تعريف المطورين، ولا تظهر إلا للمطورين الثلاثة.
+function buildAdminPanel()
+    if not AdminContentFrame or not isDeveloper() then return end
+    for _, child in ipairs(AdminContentFrame:GetChildren()) do child:Destroy() end
+
+    local list = Instance.new("ScrollingFrame")
+    list.Name = "DeveloperModerationList"
+    list.Size = UDim2.new(1, -24, 1, -18)
+    list.Position = UDim2.new(0, 12, 0, 9)
+    list.BackgroundTransparency = 1
+    list.BorderSizePixel = 0
+    list.ScrollBarThickness = 3
+    list.CanvasSize = UDim2.new(0, 0, 0, 0)
+    list.ZIndex = 3
+    list.Parent = AdminContentFrame
+
+    local layout = Instance.new("UIListLayout")
+    layout.Padding = UDim.new(0, 7)
+    layout.SortOrder = Enum.SortOrder.LayoutOrder
+    layout.Parent = list
+
+    local header = Instance.new("TextLabel")
+    header.Size = UDim2.new(1, 0, 0, 38)
+    header.BackgroundTransparency = 1
+    header.Text = "🔒 إدارة مستخدمي TAX CHAT النشطين"
+    header.TextColor3 = CurrentThemeColor
+    header.Font = Enum.Font.GothamBold
+    header.TextSize = 13
+    header.TextXAlignment = Enum.TextXAlignment.Right
+    header.LayoutOrder = 0
+    header.ZIndex = 4
+    header.Parent = list
+
+    local function canModerate(targetUsername)
+        if targetUsername == LocalPlayer.Name then return false end
+        if isOwner() then return true end
+        return targetUsername ~= "TOMETO_OFICIAL"
+    end
+
+    local function openModerationChoice(target)
+        local old = MainFrame:FindFirstChild("ModerationChoice")
+        if old then
+            -- الضغط مرة ثانية على نفس زر الأوامر يغلق الواجهة، والضغط على لاعب آخر ينقلها له.
+            if old:GetAttribute("TargetUserId") == tostring(target.UserId) then
+                old:Destroy()
+                return
+            end
+            old:Destroy()
+        end
+        local modal = Instance.new("Frame")
+        modal.Name = "ModerationChoice"
+        modal:SetAttribute("TargetUserId", tostring(target.UserId))
+        modal.Size = UDim2.new(0, 270, 0, 175)
+        modal.Position = UDim2.new(0.5, -135, 0.5, -87)
+        modal.BackgroundColor3 = SecondaryBG
+        modal.BorderSizePixel = 0
+        modal.ZIndex = 100
+        modal.Parent = MainFrame
+        Instance.new("UICorner", modal).CornerRadius = UDim.new(0, 10)
+
+        local title = Instance.new("TextLabel")
+        title.Size = UDim2.new(1, -20, 0, 38)
+        title.Position = UDim2.new(0, 10, 0, 5)
+        title.BackgroundTransparency = 1
+        title.Text = "أوامر @" .. target.Name
+        title.TextColor3 = CurrentThemeColor
+        title.Font = Enum.Font.GothamBold
+        title.TextSize = 13
+        title.ZIndex = 101
+        title.Parent = modal
+
+        local function choiceButton(label, y, color, action)
+            local button = Instance.new("TextButton")
+            button.Size = UDim2.new(1, -24, 0, 34)
+            button.Position = UDim2.new(0, 12, 0, y)
+            button.BackgroundColor3 = color
+            button.Text = label
+            button.TextColor3 = Color3.new(1,1,1)
+            button.Font = Enum.Font.GothamBold
+            button.TextSize = 12
+            button.ZIndex = 101
+            button.Parent = modal
+            Instance.new("UICorner", button).CornerRadius = UDim.new(0, 7)
+            button.Activated:Connect(function() modal:Destroy(); action() end)
+        end
+
+        local function applyModeration(action)
+            if not canModerate(target.Name) then return end
+            task.spawn(function()
+                local ok, err = pcall(function()
+                    local presenceUrl = string.gsub(FirebasePresenceURL, "%.json$", "/" .. tostring(target.UserId) .. ".json")
+                    local presenceResponse = request_func({Url = presenceUrl, Method = "GET"})
+                    if not presenceResponse or presenceResponse.StatusCode ~= 200 or not presenceResponse.Body or presenceResponse.Body == "null" then
+                        error("المستخدم غير متصل بـ TAX CHAT حالياً.")
+                    end
+                    local presence = HttpService:JSONDecode(presenceResponse.Body)
+                    if type(presence) ~= "table" or not presence.SessionToken then
+                        error("جلسة المستخدم غير متاحة.")
+                    end
+                    local record = {
+                        Action = action,
+                        SessionToken = tostring(presence.SessionToken),
+                        TargetUserId = target.UserId,
+                        TargetUsername = target.Name,
+                        Moderator = LocalPlayer.Name,
+                        Timestamp = os.time()
+                    }
+                    local modUrl = string.gsub(FirebaseModerationURL, "%.json$", "/" .. tostring(target.UserId) .. ".json")
+                    local response = request_func({Url = modUrl, Method = "PUT", Headers = {["Content-Type"] = "application/json"}, Body = HttpService:JSONEncode(record)})
+                    if not response or (response.StatusCode and response.StatusCode >= 400) then
+                        error("تعذر إرسال إجراء الإدارة.")
+                    end
+                    local actionText = ({
+                        MUTE = "تم كتم @",
+                        UNMUTE = "تم فك الكتم عن @",
+                        KICK = "تم طرد @",
+                        UNKICK = "تم إلغاء الطرد عن @"
+                    })[action] or "تم تنفيذ أمر على @"
+                    addMessageToUI(nil, actionText .. target.Name .. " في TAX CHAT.", nil, true)
+                end)
+                if not ok then addMessageToUI(nil, tostring(err), nil, true) end
+            end)
+        end
+
+        local currentRecord = ModerationCache[tostring(target.UserId)]
+        local targetPresence = PresenceCache[tostring(target.UserId)]
+        local sameSession = type(currentRecord) == "table"
+            and type(targetPresence) == "table"
+            and tostring(currentRecord.SessionToken or "") == tostring(targetPresence.SessionToken or "")
+        local isMuted = sameSession and currentRecord.Action == "MUTE"
+        local isKicked = sameSession and currentRecord.Action == "KICK"
+
+        choiceButton(isMuted and "🔊 فك الكتم" or "🔇 كتم المستخدم", 52,
+            isMuted and Color3.fromRGB(55, 135, 100) or Color3.fromRGB(160, 105, 35),
+            function() applyModeration(isMuted and "UNMUTE" or "MUTE") end)
+        choiceButton(isKicked and "↩️ إلغاء الطرد" or "⛔ طرد من TAX CHAT", 96,
+            isKicked and Color3.fromRGB(55, 135, 100) or Color3.fromRGB(155, 55, 65),
+            function() applyModeration(isKicked and "UNKICK" or "KICK") end)
+    end
+
+    local activeUsers = {}
+    for userId, presence in pairs(PresenceCache) do
+        if type(presence) == "table"
+            and tostring(presence.Username or "") ~= ""
+            and tostring(presence.SessionToken or "") ~= ""
+            and (os.time() - (tonumber(presence.Time) or 0)) <= 12
+            and canModerate(tostring(presence.Username)) then
+            table.insert(activeUsers, {
+                UserId = tonumber(userId) or userId,
+                Name = tostring(presence.Username),
+                DisplayName = tostring(presence.DisplayName or presence.Username)
+            })
+        end
+    end
+    table.sort(activeUsers, function(a,b) return string.lower(a.Name) < string.lower(b.Name) end)
+
+    local order = 1
+    for _, target in ipairs(activeUsers) do
+        local row = Instance.new("Frame")
+        row.Name = "ModerationTarget_" .. target.Name
+        row.Size = UDim2.new(1, 0, 0, 50)
+        row.BackgroundColor3 = SecondaryBG
+        row.LayoutOrder = order
+        row.ZIndex = 4
+        row.Parent = list
+        Instance.new("UICorner", row).CornerRadius = UDim.new(0, 8)
+
+        local label = Instance.new("TextLabel")
+        label.Size = UDim2.new(1, -112, 1, 0)
+        label.Position = UDim2.new(0, 8, 0, 0)
+        label.BackgroundTransparency = 1
+        label.Text = target.DisplayName .. "  @" .. target.Name
+        label.TextColor3 = Color3.fromRGB(245,245,245)
+        label.Font = Enum.Font.GothamBold
+        label.TextSize = 11
+        label.TextXAlignment = Enum.TextXAlignment.Right
+        label.ZIndex = 5
+        label.Parent = row
+
+        local manage = Instance.new("TextButton")
+        manage.Size = UDim2.new(0, 92, 0, 32)
+        manage.Position = UDim2.new(0, 8, 0.5, -16)
+        manage.BackgroundColor3 = CurrentThemeColor
+        manage.Text = "كتم / طرد"
+        manage.TextColor3 = Color3.new(1,1,1)
+        manage.Font = Enum.Font.GothamBold
+        manage.TextSize = 10
+        manage.ZIndex = 5
+        manage.Parent = row
+        Instance.new("UICorner", manage).CornerRadius = UDim.new(0, 7)
+        manage.Activated:Connect(function() openModerationChoice(target) end)
+        order = order + 1
+    end
+
+    if #activeUsers == 0 then
+        local empty = Instance.new("TextLabel")
+        empty.Size = UDim2.new(1, 0, 0, 42)
+        empty.BackgroundTransparency = 1
+        empty.Text = "ما فيه مستخدمون نشطون تقدر تديرهم حالياً."
+        empty.TextColor3 = Color3.fromRGB(190,190,200)
+        empty.Font = Enum.Font.Gotham
+        empty.TextSize = 11
+        empty.LayoutOrder = 1
+        empty.ZIndex = 4
+        empty.Parent = list
+    end
+
+    task.defer(function()
+        if list and list.Parent then list.CanvasSize = UDim2.new(0, 0, 0, layout.AbsoluteContentSize.Y + 12) end
+    end)
+end
+
+local StickerOpened = false
+for i, item in ipairs(StickerRegistry) do
+    local StkBtn = Instance.new("ImageButton")
+    StkBtn.Image = item.ID
+    StkBtn.BackgroundColor3 = SecondaryBG
+    StkBtn.ImageColor3 = Color3.fromRGB(255, 255, 255)
+    StkBtn.ScaleType = Enum.ScaleType.Fit
+    StkBtn.ZIndex = 50
+    StkBtn.Parent = StickerLayout.Parent
+    
+    local SBCorn = Instance.new("UICorner")
+    SBCorn.CornerRadius = UDim.new(0, 6)
+    SBCorn.Parent = StkBtn
+    
+    StkBtn.Activated:Connect(function()
+        StickerOpened = false
+        local closeTween = TweenService:Create(StickerPanel, TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+            Position = UDim2.new(0, 15, 1, 10)
+        })
+        closeTween:Play()
+        closeTween.Completed:Connect(function()
+            if not StickerOpened then StickerPanel.Visible = false end
+        end)
+        sendSecretMessage(item.ID)
+    end)
+end
+
+task.delay(0.1, function() 
+    StickerScroller.CanvasSize = UDim2.new(0, 0, 0, StickerLayout.AbsoluteContentSize.Y + 10)
+end)
+
+ImageMenuBtn.Activated:Connect(function()
+    if not StickerOpened then
+        StickerOpened = true
+        StickerPanel.Visible = true
+        StickerPanel.Position = UDim2.new(0, 15, 1, 10)
+        TweenService:Create(StickerPanel, TweenInfo.new(0.3, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+            Position = UDim2.new(0, 15, 1, -238)
+        }):Play()
+    else
+        StickerOpened = false
+        local closeTween = TweenService:Create(StickerPanel, TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+            Position = UDim2.new(0, 15, 1, 10)
+        })
+        closeTween:Play()
+        closeTween.Completed:Connect(function()
+            if not StickerOpened then StickerPanel.Visible = false end
+        end)
+    end
+end)
+
+local lastTypingSent = 0
+TextBox:GetPropertyChangedSignal("Text"):Connect(function()
+    if TextBox.Text ~= "" and (tick() - lastTypingSent) > 2 then
+        lastTypingSent = tick()
+        task.spawn(function()
+            pcall(function()
+                request_func({Url = "https://riserchat-b8295-default-rtdb.asia-southeast1.firebasedatabase.app/SecretTyping/"..LocalPlayer.UserId..".json", Method = "POST", Headers = {["Content-Type"] = "application/json"}, Body = HttpService:JSONEncode({Name = LocalPlayer.DisplayName, Time = os.time()})})
+            end)
+        end)
+    end
+end)
+
+local function ApplyTheme(newColor)
+    CurrentThemeColor = newColor
+    for _, obj in ipairs(ThemeObjects.Backgrounds) do
+        if obj and obj.Parent then obj.BackgroundColor3 = newColor end
+    end
+    for _, obj in ipairs(ThemeObjects.Strokes) do
+        if obj and obj.Parent then obj.Color = newColor end
+    end
+    for _, obj in ipairs(ThemeObjects.Texts) do
+        if obj and obj.Parent then obj.TextColor3 = newColor end
+    end
+    if ChatContentFrame.Visible then
+        ChatTabBtn.TextColor3 = newColor
+    elseif PrivateContentFrame.Visible then
+        PrivateTabBtn.TextColor3 = newColor
+    elseif ThemeContentFrame.Visible then
+        ThemeTabBtn.TextColor3 = newColor
+    elseif TopContentFrame.Visible then
+        TopTabBtn.TextColor3 = newColor
+    elseif ProfileContentFrame.Visible then
+        ProfileTabBtn.TextColor3 = newColor
+    elseif AdminContentFrame and AdminContentFrame.Visible and AdminTabBtn then
+        AdminTabBtn.TextColor3 = newColor
+    end
+    for _, item in ipairs(MainFrame:GetChildren()) do
+        if item.Name == "AmbientBubble" and item:IsA("TextLabel") then
+            item.TextColor3 = newColor
+        end
+    end
+end
+
+for i, theme in ipairs(AvailableThemes) do
+    local ColorBtn = Instance.new("TextButton")
+    ColorBtn.BackgroundColor3 = theme.Color
+    ColorBtn.Text = ""
+    ColorBtn.ZIndex = 50
+    ColorBtn.Parent = ThemeDisplay
+    
+    local CCorner = Instance.new("UICorner")
+    CCorner.CornerRadius = UDim.new(0, 12)
+    CCorner.Parent = ColorBtn
+    
+    local NameLbl = Instance.new("TextLabel")
+    NameLbl.Size = UDim2.new(1, 0, 0, 15)
+    NameLbl.Position = UDim2.new(0, 0, 1, -15)
+    NameLbl.BackgroundTransparency = 1
+    NameLbl.Text = theme.Name
+    NameLbl.TextColor3 = Color3.fromRGB(255,255,255)
+    NameLbl.Font = Enum.Font.GothamBold
+    NameLbl.TextSize = 8
+    NameLbl.ZIndex = 51
+    NameLbl.Parent = ColorBtn
+    
+    ColorBtn.Activated:Connect(function()
+        ApplyTheme(theme.Color)
+    end)
+end
+
+local function refreshPrivatePlayers()
+    for _, child in ipairs(PrivatePlayersDisplay:GetChildren()) do
+        if child ~= PrivatePlayersLayout and child ~= PrivatePlayersHint then child:Destroy() end
+    end
+
+    local active = {}
+    local currentJobId = tostring(game.JobId or "")
+    for userId, presence in pairs(PresenceCache) do
+        if type(presence) == "table"
+            and tostring(userId) ~= tostring(LocalPlayer.UserId)
+            and tostring(presence.Username or "") ~= ""
+            and tostring(presence.SessionToken or "") ~= ""
+            and tostring(presence.JobId or "") == currentJobId
+            and (os.time() - (tonumber(presence.Time) or 0)) <= 12 then
+            table.insert(active, {
+                UserId = tonumber(userId) or userId,
+                Username = tostring(presence.Username),
+                DisplayName = tostring(presence.DisplayName or presence.Username)
+            })
+        end
+    end
+
+    table.sort(active, function(a, b)
+        return string.lower(a.DisplayName) < string.lower(b.DisplayName)
+    end)
+
+    local order = 1
+    for _, playerInfo in ipairs(active) do
+        local playerButton = Instance.new("TextButton")
+        playerButton.Name = "PrivatePlayer_" .. tostring(playerInfo.UserId)
+        playerButton.Size = UDim2.new(1, 0, 0, 46)
+        playerButton.BackgroundColor3 = SecondaryBG
+        playerButton.BorderSizePixel = 0
+        playerButton.Text = "  ●  " .. playerInfo.DisplayName .. "   @" .. playerInfo.Username .. "   ›"
+        playerButton.TextColor3 = Color3.fromRGB(245, 245, 245)
+        playerButton.Font = Enum.Font.GothamMedium
+        playerButton.TextSize = 11
+        playerButton.TextXAlignment = Enum.TextXAlignment.Right
+        playerButton.LayoutOrder = order
+        playerButton.ZIndex = 4
+        playerButton.Parent = PrivatePlayersDisplay
+        Instance.new("UICorner", playerButton).CornerRadius = UDim.new(0, 8)
+
+        local dot = Instance.new("Frame")
+        dot.Size = UDim2.new(0, 7, 0, 7)
+        dot.Position = UDim2.new(0, 12, 0.5, -3)
+        dot.BackgroundColor3 = Color3.fromRGB(60, 220, 110)
+        dot.BorderSizePixel = 0
+        dot.ZIndex = 5
+        dot.Parent = playerButton
+        Instance.new("UICorner", dot).CornerRadius = UDim.new(1, 0)
+
+        playerButton.Activated:Connect(function()
+            openPrivateChat(playerInfo.UserId, playerInfo.DisplayName)
+        end)
+        order = order + 1
+    end
+
+    if #active == 0 then
+        local none = Instance.new("TextLabel")
+        none.Name = "NoActivePrivatePlayers"
+        none.Size = UDim2.new(1, 0, 0, 42)
+        none.BackgroundTransparency = 1
+        none.Text = "ما فيه أحد ثاني مشغّل TAX CHAT في هذا السيرفر حالياً."
+        none.TextColor3 = Color3.fromRGB(190, 190, 200)
+        none.Font = Enum.Font.Gotham
+        none.TextSize = 11
+        none.LayoutOrder = 1
+        none.ZIndex = 4
+        none.Parent = PrivatePlayersDisplay
+    end
+
+    task.defer(function()
+        PrivatePlayersDisplay.CanvasSize = UDim2.new(0, 0, 0, PrivatePlayersLayout.AbsoluteContentSize.Y + 8)
+    end)
+end
+
+local function SwitchTab(tab)
+    ChatTabBtn.TextColor3 = (tab == "Chat") and CurrentThemeColor or Color3.fromRGB(150, 150, 160)
+    PrivateTabBtn.TextColor3 = (tab == "Private") and CurrentThemeColor or Color3.fromRGB(150, 150, 160)
+    ThemeTabBtn.TextColor3 = (tab == "Theme") and CurrentThemeColor or Color3.fromRGB(150, 150, 160)
+    TopTabBtn.TextColor3 = (tab == "Top") and CurrentThemeColor or Color3.fromRGB(150, 150, 160)
+    ProfileTabBtn.TextColor3 = (tab == "Profile") and CurrentThemeColor or Color3.fromRGB(150, 150, 160)
+    if AdminTabBtn then AdminTabBtn.TextColor3 = (tab == "Admin") and CurrentThemeColor or Color3.fromRGB(150, 150, 160) end
+
+    ChatContentFrame.Visible = (tab == "Chat")
+    if tab ~= "Chat" and AudioPicker then AudioPicker.Visible = false end
+    PrivateContentFrame.Visible = (tab == "Private")
+    ThemeContentFrame.Visible = (tab == "Theme")
+    TopContentFrame.Visible = (tab == "Top")
+    ProfileContentFrame.Visible = (tab == "Profile")
+    if AdminContentFrame then AdminContentFrame.Visible = (tab == "Admin") end
+    if tab == "Top" then buildLeaderboard() end
+    if tab == "Admin" and type(buildAdminPanel) == "function" then buildAdminPanel() end
+    if tab == "Private" and type(refreshPrivatePlayers) == "function" then refreshPrivatePlayers() end
+end
+
+ChatTabBtn.Activated:Connect(function() SwitchTab("Chat") end)
+PrivateTabBtn.Activated:Connect(function() SwitchTab("Private") end)
+ThemeTabBtn.Activated:Connect(function() SwitchTab("Theme") end)
+TopTabBtn.Activated:Connect(function() SwitchTab("Top") end)
+ProfileTabBtn.Activated:Connect(function() SwitchTab("Profile") end)
+if AdminTabBtn then AdminTabBtn.Activated:Connect(function() SwitchTab("Admin") end) end
+
+local profileColorChoices = {
+    {Color = "#FF1493", Label = "وردي"}, {Color = "#FF4040", Label = "أحمر"},
+    {Color = "#FFD700", Label = "ذهبي"}, {Color = "#39FF14", Label = "أخضر"},
+    {Color = "#00D5FF", Label = "سماوي"}, {Color = "#4169E1", Label = "أزرق"},
+    {Color = "#B35DFF", Label = "بنفسجي"}, {Color = "#FFFFFF", Label = "أبيض"},
+    {Color = "#FF9A3D", Label = "برتقالي"}, {Color = "#00C896", Label = "نعناعي"}
+}
+local profileEmojiChoices = {"✖", "🔥", "😎", "💀", "❤️", "👑", "⚡", "🌙", "🐉", "🥶", "✨", "🎮", "🦋", "🎀", "🩷", "🪽", "🌷", "🧸", "🐰", "💗", "🪄", "💎", "🪷", "🐾", "🍓", "🫧", "🦢", "🌺"}
+local function refreshProfilePreview()
+    local name = tostring(LocalPlayer.DisplayName or LocalPlayer.Name)
+    local prefix = (MyProfileStyle.EmojiStart and MyProfileStyle.EmojiStart ~= "") and (MyProfileStyle.EmojiStart .. " ") or ""
+    local suffix = (MyProfileStyle.EmojiEnd and MyProfileStyle.EmojiEnd ~= "") and (" " .. MyProfileStyle.EmojiEnd) or ""
+    ProfileNamePreview.Text = prefix .. name .. suffix
+    local hex = selectedProfileColor:gsub("#", "")
+    local r = tonumber(hex:sub(1,2),16) or 255
+    local g = tonumber(hex:sub(3,4),16) or 255
+    local b = tonumber(hex:sub(5,6),16) or 255
+    if MyProfileStyle.Rainbow then
+        local hue = (os.clock() * 0.22) % 1
+        ProfileNamePreview.TextColor3 = Color3.fromHSV(hue, 1, 1)
+    else
+        ProfileNamePreview.TextColor3 = Color3.fromRGB(r,g,b)
+    end
+end
+
+local RainbowButton = Instance.new("TextButton")
+RainbowButton.Name = "RainbowNameButton"
+RainbowButton.Size = UDim2.new(0, 190, 0, 30)
+RainbowButton.Position = UDim2.new(0, 12, 0, 174)
+RainbowButton.BackgroundColor3 = Color3.fromRGB(110, 45, 175)
+RainbowButton.Text = "🌈 RGB: إيقاف"
+RainbowButton.TextColor3 = Color3.fromRGB(255,255,255)
+RainbowButton.Font = Enum.Font.GothamBold
+RainbowButton.TextSize = 12
+RainbowButton.ZIndex = 5
+RainbowButton.Parent = ProfileContentFrame
+Instance.new("UICorner", RainbowButton).CornerRadius = UDim.new(0, 7)
+
+local function setRainbowEnabled(enabled)
+    MyProfileStyle.Rainbow = enabled == true
+    RainbowButton.Text = MyProfileStyle.Rainbow and "🌈 RGB: تشغيل" or "🌈 RGB: إيقاف"
+    RainbowButton.BackgroundColor3 = MyProfileStyle.Rainbow and Color3.fromRGB(150, 65, 220) or Color3.fromRGB(75, 55, 95)
+    local localKey = tostring(LocalPlayer.UserId)
+    ProfileCache[localKey] = ProfileCache[localKey] or {}
+    ProfileCache[localKey].NameColor = MyProfileStyle.NameColor or selectedProfileColor
+    ProfileCache[localKey].EmojiStart = MyProfileStyle.EmojiStart or ""
+    ProfileCache[localKey].EmojiEnd = MyProfileStyle.EmojiEnd or ""
+    ProfileCache[localKey].Rainbow = MyProfileStyle.Rainbow
+    refreshProfilePreview()
+end
+RainbowButton.Activated:Connect(function()
+    setRainbowEnabled(not MyProfileStyle.Rainbow)
+end)
+setRainbowEnabled(MyProfileStyle.Rainbow == true)
+task.spawn(function()
+    local localKey = tostring(LocalPlayer.UserId)
+    local started = os.clock()
+    while ProfileStyleLoading[localKey] and os.clock() - started < 8 do task.wait(0.1) end
+    local loadedStyle = ProfileCache[localKey]
+    if loadedStyle then
+        MyProfileStyle.Rainbow = loadedStyle.Rainbow == true
+        setRainbowEnabled(MyProfileStyle.Rainbow)
+    end
+end)
+task.spawn(function()
+    while ProfileContentFrame and ProfileContentFrame.Parent do
+        if MyProfileStyle.Rainbow then refreshProfilePreview() end
+        task.wait(0.12)
+    end
+end)
+
+local EmojiStartSelect = Instance.new("TextButton")
+EmojiStartSelect.Name = "EmojiStartSelect"
+EmojiStartSelect.Size = UDim2.new(0, 135, 0, 26)
+EmojiStartSelect.Position = UDim2.new(0, 12, 0, 232)
+EmojiStartSelect.BackgroundColor3 = CurrentThemeColor
+EmojiStartSelect.Text = "إيموجي البداية"
+EmojiStartSelect.TextColor3 = Color3.new(1,1,1)
+EmojiStartSelect.Font = Enum.Font.GothamBold
+EmojiStartSelect.TextSize = 10
+EmojiStartSelect.ZIndex = 5
+EmojiStartSelect.Parent = ProfileContentFrame
+Instance.new("UICorner", EmojiStartSelect).CornerRadius = UDim.new(0, 6)
+
+local EmojiEndSelect = Instance.new("TextButton")
+EmojiEndSelect.Name = "EmojiEndSelect"
+EmojiEndSelect.Size = UDim2.new(0, 135, 0, 26)
+EmojiEndSelect.Position = UDim2.new(0, 155, 0, 232)
+EmojiEndSelect.BackgroundColor3 = SecondaryBG
+EmojiEndSelect.Text = "إيموجي النهاية"
+EmojiEndSelect.TextColor3 = Color3.new(1,1,1)
+EmojiEndSelect.Font = Enum.Font.GothamBold
+EmojiEndSelect.TextSize = 10
+EmojiEndSelect.ZIndex = 5
+EmojiEndSelect.Parent = ProfileContentFrame
+Instance.new("UICorner", EmojiEndSelect).CornerRadius = UDim.new(0, 6)
+
+local function setEmojiSlot(slot)
+    selectedEmojiSlot = slot
+    EmojiStartSelect.BackgroundColor3 = slot == "Start" and CurrentThemeColor or SecondaryBG
+    EmojiEndSelect.BackgroundColor3 = slot == "End" and CurrentThemeColor or SecondaryBG
+end
+EmojiStartSelect.Activated:Connect(function() setEmojiSlot("Start") end)
+EmojiEndSelect.Activated:Connect(function() setEmojiSlot("End") end)
+setEmojiSlot("Start")
+
+for _, choice in ipairs(profileColorChoices) do
+    local colorButton = Instance.new("TextButton")
+    colorButton.BackgroundColor3 = Color3.fromRGB(
+        tonumber(choice.Color:sub(2,3),16),
+        tonumber(choice.Color:sub(4,5),16),
+        tonumber(choice.Color:sub(6,7),16)
+    )
+    colorButton.Text = ""
+    colorButton.ZIndex = 5
+    colorButton.Parent = ProfileColorGrid
+    Instance.new("UICorner", colorButton).CornerRadius = UDim.new(0, 6)
+    colorButton.Activated:Connect(function()
+        selectedProfileColor = choice.Color
+        MyProfileStyle.NameColor = choice.Color
+        MyProfileStyle.Rainbow = false
+        setRainbowEnabled(false)
+        refreshProfilePreview()
+    end)
+end
+
+for _, emoji in ipairs(profileEmojiChoices) do
+    local emojiButton = Instance.new("TextButton")
+    emojiButton.BackgroundColor3 = SecondaryBG
+    emojiButton.Text = emoji
+    emojiButton.TextSize = 20
+    emojiButton.Font = Enum.Font.Gotham
+    emojiButton.ZIndex = 5
+    emojiButton.Parent = ProfileEmojiGrid
+    Instance.new("UICorner", emojiButton).CornerRadius = UDim.new(0, 6)
+    emojiButton.Activated:Connect(function()
+        local chosen = emoji == "✖" and "" or emoji
+        if selectedEmojiSlot == "Start" then
+            MyProfileStyle.EmojiStart = chosen
+        else
+            MyProfileStyle.EmojiEnd = chosen
+        end
+        selectedProfileEmoji = chosen
+        refreshProfilePreview()
+    end)
+end
+
+SaveProfileBtn.Activated:Connect(function()
+    MyProfileStyle.NameColor = selectedProfileColor
+    MyProfileStyle.Emoji = selectedProfileEmoji
+    MyProfileStyle.EmojiStart = MyProfileStyle.EmojiStart or ""
+    MyProfileStyle.EmojiEnd = MyProfileStyle.EmojiEnd or ""
+    MyProfileStyle.Rainbow = MyProfileStyle.Rainbow == true
+    MyProfileStyle.EmojiPosition = "Both"
+    SaveProfileBtn.Text = "⏳ جاري الحفظ..."
+    SaveProfileBtn.Active = false
+    task.spawn(function()
+        local success = saveMyProfileStyle()
+        SaveProfileBtn.Active = true
+        SaveProfileBtn.Text = success and "✓ تم الحفظ" or "تعذر الحفظ - حاول مجدداً"
+        if success then
+            refreshProfilePreview()
+            task.delay(2, function()
+                if SaveProfileBtn and SaveProfileBtn.Parent then SaveProfileBtn.Text = "💾 حفظ التخصيص" end
+            end)
+        end
+    end)
+end)
+
+refreshProfilePreview()
+
+SendBtn.Activated:Connect(function()
+    if TextBox.Text ~= "" then sendSecretMessage(TextBox.Text) end
+end)
+TextBox.FocusLost:Connect(function(enterPressed)
+    if enterPressed and TextBox.Text ~= "" then sendSecretMessage(TextBox.Text) end
+end)
+
+UserInputService.InputBegan:Connect(function(input, gp)
+    if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+        if ContextMenu.Visible then ContextMenu.Visible = false end
+    end
+end)
+
+-- Drag support: move the main chat window by its header and move the TAX toggle itself.
+local function makeDraggable(target, dragHandle)
+    local dragging = false
+    local dragInput = nil
+    local dragStart = nil
+    local startPosition = nil
+
+    dragHandle.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            dragging = true
+            dragStart = input.Position
+            startPosition = target.Position
+            dragInput = input
+        end
+    end)
+
+    dragHandle.InputChanged:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+            dragInput = input
+        end
+    end)
+
+    UserInputService.InputChanged:Connect(function(input)
+        if dragging and (input == dragInput or input.UserInputType == Enum.UserInputType.MouseMovement) then
+            local delta = input.Position - dragStart
+            target.Position = UDim2.new(
+                startPosition.X.Scale, startPosition.X.Offset + delta.X,
+                startPosition.Y.Scale, startPosition.Y.Offset + delta.Y
+            )
+        end
+    end)
+
+    UserInputService.InputEnded:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            dragging = false
+            dragInput = nil
+        end
+    end)
+end
+
+makeDraggable(MainFrame, Header)
+-- VerticalToggle has its own drag-and-click handler above.
+
+--====================================================
+-- REALTIME BACKGROUND CHANNEL POLLING
+--====================================================
+task.spawn(function()
+    local startupMessages = {}
+    pcall(function()
+        local res = request_func({ Url = FirebaseURL, Method = "GET" })
+        if res and res.StatusCode == 200 and res.Body ~= "null" then
+            local allMessages = HttpService:JSONDecode(res.Body)
+            if type(allMessages) == "table" then
+                startupMessages = allMessages
+                for id, _ in pairs(allMessages) do
+                    renderedMessageIds[tostring(id)] = true
+                end
+            end
+        end
+    end)
+
+    -- Announce this player only if this server-session join record is not already present.
+    local function announcePlayerJoined(player)
+        if not player then return end
+        -- Stable key per player per live server: rerunning the script won't create
+        -- another join notice for the same player in this server.
+        local serverSessionId = game.JobId
+        if not serverSessionId or serverSessionId == "" then
+            serverSessionId = tostring(game.PlaceId) .. "_" .. tostring(game.PlaceVersion)
+        end
+        local joinId = "join_" .. tostring(player.UserId) .. "_" .. tostring(serverSessionId)
+        local joinPayload = HttpService:JSONEncode({
+            Sender = player.Name,
+            Username = player.Name,
+            Text = player.Name .. " دخل الشات",
+            Timestamp = os.time(),
+            UserId = player.UserId,
+            IsSystem = true,
+            EventType = "PlayerJoined"
+        })
+        -- Prevent duplicate join announcements when the script is rerun.
+        if startupMessages[joinId] then return end
+
+        task.spawn(function()
+            pcall(function()
+                local putUrl = string.gsub(FirebaseURL, "%.json$", "/" .. joinId .. ".json")
+                local response = request_func({
+                    Url = putUrl,
+                    Method = "PUT",
+                    Headers = { ["Content-Type"] = "application/json" },
+                    Body = joinPayload
+                })
+                if response and response.StatusCode and response.StatusCode >= 400 then
+                    error("Firebase returned HTTP " .. tostring(response.StatusCode))
+                end
+            end)
+        end)
+    end
+
+    announcePlayerJoined(LocalPlayer)
+
+    -- نشر رمز جلسة فريد؛ يتغير عند خروج اللاعب وعودته.
+    local function publishPresence()
+        pcall(function()
+            local url = string.gsub(FirebasePresenceURL, "%.json$", "/" .. tostring(LocalPlayer.UserId) .. ".json")
+            request_func({Url = url, Method = "PUT", Headers = { ["Content-Type"] = "application/json" }, Body = HttpService:JSONEncode({Username = LocalPlayer.Name, DisplayName = LocalPlayer.DisplayName, SessionToken = LocalChatSessionToken, Time = os.time(), JobId = game.JobId, PlaceId = game.PlaceId})})
+        end)
+    end
+    publishPresence()
+
+    IsFullyLoaded = true
+    local messageFetchRunning = false
+    local lastPresencePublish = 0
+    local lastModerationRefresh = 0
+    while task.wait(0.8) do
+        if os.clock() - lastPresencePublish >= 4 then
+            lastPresencePublish = os.clock()
+            publishPresence()
+        end
+        if os.clock() - lastModerationRefresh >= 2.4 then
+            lastModerationRefresh = os.clock()
+            pcall(function()
+                local moderationResponse = request_func({Url = FirebaseModerationURL, Method = "GET"})
+                if moderationResponse and moderationResponse.StatusCode == 200 and moderationResponse.Body and moderationResponse.Body ~= "null" then
+                    local moderationData = HttpService:JSONDecode(moderationResponse.Body)
+                    if type(moderationData) == "table" then ModerationCache = moderationData end
+                end
+                local presenceResponse = request_func({Url = FirebasePresenceURL, Method = "GET"})
+                if presenceResponse and presenceResponse.StatusCode == 200 and presenceResponse.Body and presenceResponse.Body ~= "null" then
+                    local presenceData = HttpService:JSONDecode(presenceResponse.Body)
+                    if type(presenceData) == "table" then
+                        PresenceCache = presenceData
+                        if PrivateContentFrame.Visible then refreshPrivatePlayers() end
+                        if AdminContentFrame and AdminContentFrame.Visible and type(buildAdminPanel) == "function" then buildAdminPanel() end
+                    end
+                end
+            end)
+        end
+        local localBlocked, localAction = isCurrentUserBlocked()
+        if localBlocked and localAction == "KICK" and not IsChatKicked then
+            IsChatKicked = true
+            addMessageToUI(nil, "تم طردك من TAX CHAT في هذه الجلسة.", nil, true)
+            MainFrame.Visible = false
+            VerticalToggle.Visible = false
+        elseif (not localBlocked or localAction ~= "KICK") and IsChatKicked then
+            IsChatKicked = false
+            MainFrame.Visible = true
+            VerticalToggle.Visible = true
+            addMessageToUI(nil, "تم إلغاء الطرد؛ يمكنك استخدام TAX CHAT مجدداً.", nil, true)
+        end
+        if not messageFetchRunning then
+            messageFetchRunning = true
+            task.spawn(function()
+                pcall(function()
+                    local res = request_func({ Url = FirebaseURL, Method = "GET" })
+                    if res and res.StatusCode == 200 and res.Body and res.Body ~= "null" then
+                        local allMessages = HttpService:JSONDecode(res.Body)
+                        if type(allMessages) == "table" then
+                            local newMessages = {}
+                            for id, msg in pairs(allMessages) do
+                                -- Ignore malformed entries and reserve each ID before rendering.
+                                if type(msg) == "table"
+                                    and type(msg.Sender) == "string"
+                                    and type(msg.Text) == "string"
+                                    and not renderedMessageIds[tostring(id)] then
+                                    local moderation = ModerationCache[tostring(msg.UserId or "")]
+                                    local blockedForSession = moderationApplies(moderation, msg.SessionToken)
+                                    if not blockedForSession then
+                                        msg.FirebaseID = tostring(id)
+                                        table.insert(newMessages, msg)
+                                    else
+                                        renderedMessageIds[tostring(id)] = true
+                                    end
+                                end
+                            end
+                            table.sort(newMessages, function(a, b)
+                                return (tonumber(a.Timestamp) or 0) < (tonumber(b.Timestamp) or 0)
+                            end)
+                            for _, msg in ipairs(newMessages) do
+                                local isJoinEvent = msg.IsSystem == true or msg.EventType == "PlayerJoined"
+                                local wasRendered
+                                if isJoinEvent then
+                                    wasRendered = addMessageToUI(nil, msg.Text, nil, true, nil, msg.FirebaseID)
+                                else
+                                    wasRendered = addMessageToUI(
+                                        msg.Sender, msg.Text, msg.UserId, false, msg.Username, msg.FirebaseID
+                                    )
+                                    if wasRendered and tostring(msg.UserId) ~= tostring(LocalPlayer.UserId) then
+                                        if not uiToggled then
+                                            unreadMessageCount = unreadMessageCount + 1
+                                            updateUnreadBadge()
+                                        end
+                                        sendNotification(msg.Sender, msg.Text, msg.UserId)
+                                    end
+                                end
+                            end
+                        end
+                    end
+                end)
+                messageFetchRunning = false
+            end)
+        end
+
+        task.spawn(function()
+            local success, t_res = pcall(function() return request_func({ Url = FirebaseTypingURL, Method = "GET" }) end)
+            if success and t_res and t_res.StatusCode == 200 and t_res.Body ~= "null" then
+                local typers = HttpService:JSONDecode(t_res.Body)
+                local currentTypers = {}
+                for uid, data in pairs(typers) do
+                    if tostring(uid) ~= tostring(LocalPlayer.UserId) and (os.time() - (data.Time or 0)) <= 4 then
+                        table.insert(currentTypers, data.Name)
+                    end
+                end
+                TypingLabel.Text = #currentTypers > 0 and (table.concat(currentTypers, ", ") .. (#currentTypers > 1 and " يكتبون الآن..." or " يكتب الآن...")) or ""
+            end
+        end)
+    end
+end)
+
+-- تحديث قائمة اللاعبين داخل صفحة المطورين تلقائياً.
+task.spawn(function()
+    while task.wait(6) do
+        if isDeveloper() and TopContentFrame.Visible then
+            buildLeaderboard()
+        end
+    end
+end)
+
+task.spawn(function()
+    startSamuraiGlow()
+    local bgm = Instance.new("Sound")
+    bgm.SoundId = "rbxassetid://" .. PHONK_ID
+    bgm.Volume = MUSIC_VOLUME
+    bgm.Looped = true
+    bgm.Parent = LoadScreenGui
+    bgm:Play()
+    
+    TweenService:Create(Blur, TweenInfo.new(1.2), {Size = 24}):Play()
+    TweenService:Create(Overlay, TweenInfo.new(1.2), {BackgroundTransparency = 0.8}):Play()
+    TweenService:Create(AvatarImage, TweenInfo.new(1.2), {ImageTransparency = 0}):Play()
+    playCoreSfx("rbxasset://sounds/switch.mp3", 0.3, 1)
+    
+    typeWrite(Status, "جارٍ تشغيل النظام...", 0.03)
+    task.wait(0.2)
+    typeWrite(Status, "جارٍ التحقق...", 0.03)
+    task.wait(0.2)
+    typeWrite(Status, "جارٍ تحميل الرسائل...", 0.03)
+    task.wait(0.2)
+    typeWrite(Status, "مرحباً، " .. PlayerName:upper() .. " ⚔️", 0.02)
+    playCoreSfx("rbxasset://sounds/switch.mp3", 0.4, 1)
+    task.wait(0.5)
+    
+    local fadeInfo = TweenInfo.new(1.4, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+    if rgbConnection then rgbConnection:Disconnect() end
+    
+    TweenService:Create(bgm, fadeInfo, {Volume = 0}):Play()
+    TweenService:Create(LoadingFrame, fadeInfo, {BackgroundTransparency = 1}):Play()
+    TweenService:Create(BackGlow, fadeInfo, {BackgroundTransparency = 1}):Play()
+    TweenService:Create(AvatarFrame, fadeInfo, {BackgroundTransparency = 1}):Play()
+    TweenService:Create(AvatarImage, fadeInfo, {ImageTransparency = 1}):Play()
+    TweenService:Create(LoadingStroke, fadeInfo, {Transparency = 1}):Play()
+    TweenService:Create(InnerGlassBorder, fadeInfo, {Transparency = 1}):Play()
+    TweenService:Create(GlowStroke, fadeInfo, {Transparency = 1}):Play()
+    TweenService:Create(AvatarStroke, fadeInfo, {Transparency = 1}):Play()
+    TweenService:Create(LoadTitle, fadeInfo, {TextTransparency = 1, TextStrokeTransparency = 1}):Play()
+    TweenService:Create(Status, fadeInfo, {TextTransparency = 1, TextStrokeTransparency = 1}):Play()
+    TweenService:Create(Blur, fadeInfo, {Size = 0}):Play()
+    TweenService:Create(Overlay, fadeInfo, {BackgroundTransparency = 1}):Play()
+    TweenService:Create(HaxCredits, fadeInfo, {TextTransparency = 1}):Play()
+    task.wait(1.4)
+    
+    LoadScreenGui:Destroy()
+    Blur:Destroy()
+    buildLeaderboard()
+    
+    ScreenGui.Enabled = true
+    addMessageToUI(nil, "تم الاتصال بـ TAX CHAT بنجاح! 💬", nil, true)
+    startModernBackgroundBubbles()
+end)
